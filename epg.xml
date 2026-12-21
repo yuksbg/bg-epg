@@ -83274,12 +83274,303 @@
     <title lang="bg">Невероятният свят на Гъмбол</title>
     <desc lang="bg">Филм, САЩ, 2015, Анимация. Когато г-ца Симиън заплашва че ще изгони...</desc>
   </programme>
-  <programme start="20261224065500 +0200" channel="cartoon-network">
+  <programme start="20261224065500 +0200" stop="20261224070500 +0200" channel="cartoon-network">
     <title lang="bg">Великолепният чуден свят на Гъмбол</title>
     <desc lang="bg">Гъмбол и Пени трябва да останат заедно до...</desc>
     <date>2025</date>
     <category lang="bg">Филм</category>
     <country lang="bg">Великобритания</country>
+  </programme>
+  <programme start="20261224070500 +0200" stop="20261224072500 +0200" channel="cartoon-network">
+    <title lang="bg">Великолепният чуден свят на Гъмбол</title>
+    <desc lang="bg">Дарвин иска да си върне романтичното писмо,...</desc>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Великобритания</country>
+  </programme>
+  <programme start="20261224072500 +0200" stop="20261224073500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2014, Анимация. След като непоправимият лъжец Клейтън казва на...</desc>
+  </programme>
+  <programme start="20261224073500 +0200" stop="20261224075500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2014, Анимация. Ченгето Донът показва на Гъмбол и Дарвин че...</desc>
+  </programme>
+  <programme start="20261224075500 +0200" stop="20261224080500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2014, Анимация. Гъмбол и Анаис трябва да намерят лек за...</desc>
+  </programme>
+  <programme start="20261224080500 +0200" stop="20261224082000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2014, Анимация. В Деня на майката децата подлагат майките си...</desc>
+  </programme>
+  <programme start="20261224082000 +0200" stop="20261224083500 +0200" channel="cartoon-network">
+    <title lang="bg">Великолепният чуден свят на Гъмбол</title>
+    <desc lang="bg">Никол иска семейството ? да си направи нова...</desc>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Великобритания</country>
+  </programme>
+  <programme start="20261224083500 +0200" stop="20261224085000 +0200" channel="cartoon-network">
+    <title lang="bg">Великолепният чуден свят на Гъмбол</title>
+    <desc lang="bg">Семейство Уотърсън трябва да заведат Анаис до...</desc>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Великобритания</country>
+  </programme>
+  <programme start="20261224085000 +0200" stop="20261224090000 +0200" channel="cartoon-network">
+    <title lang="bg">Малки Титани: В готовност!</title>
+    <desc lang="bg">Филм, САЩ, 2014, Анимация. Контрол Фрийк хваща Титаните в капана на...</desc>
+  </programme>
+  <programme start="20261224090000 +0200" stop="20261224092000 +0200" channel="cartoon-network">
+    <title lang="bg">Малки Титани: В готовност!</title>
+    <desc lang="bg">Филм, САЩ, 2014, Анимация. Малки титани в готовност е един комедиен...</desc>
+  </programme>
+  <programme start="20261224092000 +0200" stop="20261224092500 +0200" channel="cartoon-network">
+    <title lang="bg">Пълна Драмарама</title>
+    <desc lang="bg">Когато градът изпитва недостиг на тоалетна хартия,...</desc>
+    <date>2021</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Канада</country>
+  </programme>
+  <programme start="20261224092500 +0200" stop="20261224094500 +0200" channel="cartoon-network">
+    <title lang="bg">Пълна Драмарама</title>
+    <desc lang="bg">Харолд открива тайния план на новия папагал на Шеф и...</desc>
+    <date>2021</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Канада</country>
+  </programme>
+  <programme start="20261224094500 +0200" stop="20261224095500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2014, Анимация. Когато Гъмбол и Дарвин установяват, че Анаис е...</desc>
+  </programme>
+  <programme start="20261224095500 +0200" stop="20261224101500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2014, Анимация. Когато Гъмбол и Дарвин са помолени да изнесат...</desc>
+  </programme>
+  <programme start="20261224101500 +0200" stop="20261224102500 +0200" channel="cartoon-network">
+    <title lang="bg">Лана Лонгбиърд</title>
+    <desc lang="bg">Лана помага на призрака на Мили да изпълни списъка си...</desc>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Канада</country>
+  </programme>
+  <programme start="20261224102500 +0200" stop="20261224104000 +0200" channel="cartoon-network">
+    <title lang="bg">Лана Лонгбиърд</title>
+    <desc lang="bg">Лана е на крачка да спечели награда на Гилдията, но...</desc>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Канада</country>
+  </programme>
+  <programme start="20261224104000 +0200" stop="20261224105000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2014, Анимация. Гъмбол отваря черупката на Пени и открива...</desc>
+  </programme>
+  <programme start="20261224105000 +0200" stop="20261224110500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2014, Анимация. След като Гъмбол и Дарвин са помолени да се...</desc>
+  </programme>
+  <programme start="20261224110500 +0200" stop="20261224112000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2014, Анимация. Дарвин ревнува за отношенията между Гъмбол и...</desc>
+  </programme>
+  <programme start="20261224112000 +0200" stop="20261224113000 +0200" channel="cartoon-network">
+    <title lang="bg">Великолепният чуден свят на Гъмбол</title>
+    <desc lang="bg">Момчетата са на път да разкрият истината за...</desc>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Великобритания</country>
+  </programme>
+  <programme start="20261224113000 +0200" stop="20261224115000 +0200" channel="cartoon-network">
+    <title lang="bg">Великолепният чуден свят на Гъмбол</title>
+    <desc lang="bg">Добре дошли отново в Елмор, където...</desc>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Великобритания</country>
+  </programme>
+  <programme start="20261224115000 +0200" stop="20261224120000 +0200" channel="cartoon-network">
+    <title lang="bg">Време за приключения: Странични мисии</title>
+    <desc lang="bg">Фин и Джейк работят с робота-камион на Сладкодъвка...</desc>
+    <date>2026</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224120000 +0200" stop="20261224122000 +0200" channel="cartoon-network">
+    <title lang="bg">Време за приключения: Странични мисии</title>
+    <desc lang="bg">Фин и Джейк намират количка без двигател и Джейк я...</desc>
+    <date>2026</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224122000 +0200" stop="20261224123000 +0200" channel="cartoon-network">
+    <title lang="bg">Парк шоу</title>
+    <desc lang="bg">След като виждат реклама за турнир с награда прототип на...</desc>
+    <date>2012</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224123000 +0200" stop="20261224124500 +0200" channel="cartoon-network">
+    <title lang="bg">Парк шоу</title>
+    <desc lang="bg">Мордекай и Ригби се опитват да надхитрят Бенсън като...</desc>
+    <date>2012</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224124500 +0200" stop="20261224125500 +0200" channel="cartoon-network">
+    <title lang="bg">Малки Титани: В готовност!</title>
+    <desc lang="bg">Филм, САЩ, 2021, Анимация. Титаните научават, че Т Кулата е имала...</desc>
+  </programme>
+  <programme start="20261224125500 +0200" stop="20261224131000 +0200" channel="cartoon-network">
+    <title lang="bg">Малки Титани: В готовност!</title>
+    <desc lang="bg">Филм, САЩ, 2021, Анимация. Киборг и Зверчето спорят кой е по-добрият...</desc>
+  </programme>
+  <programme start="20261224131000 +0200" stop="20261224132500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2015, Анимация. Запознайте се със семейство Уотърсън: Майка,...</desc>
+  </programme>
+  <programme start="20261224132500 +0200" stop="20261224134000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2015, Анимация. Гъмбол и Дарвин опитват да се откъснат от...</desc>
+  </programme>
+  <programme start="20261224134000 +0200" stop="20261224135000 +0200" channel="cartoon-network">
+    <title lang="bg">Шантави рисунки - мисунки</title>
+    <desc lang="bg">Фогхорн е уморен да хвалят кучето, че пази плевнята от...</desc>
+    <date>2021</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224135000 +0200" stop="20261224140000 +0200" channel="cartoon-network">
+    <title lang="bg">Шантави рисунки - мисунки</title>
+    <desc lang="bg">Йосемити Сам е моторизиран ловец на глави, убеден, че...</desc>
+    <date>2021</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224140000 +0200" stop="20261224141500 +0200" channel="cartoon-network">
+    <title lang="bg">Шантави рисунки - мисунки</title>
+    <desc lang="bg">Туити отива в Гранд каньон, а Силвестър тръгва след...</desc>
+    <date>2022</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224141500 +0200" stop="20261224142500 +0200" channel="cartoon-network">
+    <title lang="bg">Великолепният чуден свят на Гъмбол</title>
+    <desc lang="bg">Момчетата са на път да разкрият истината за...</desc>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Великобритания</country>
+  </programme>
+  <programme start="20261224142500 +0200" stop="20261224144500 +0200" channel="cartoon-network">
+    <title lang="bg">Великолепният чуден свят на Гъмбол</title>
+    <desc lang="bg">Добре дошли отново в Елмор, където...</desc>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Великобритания</country>
+  </programme>
+  <programme start="20261224144500 +0200" stop="20261224145500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2015, Анимация. Гъмбол и Дарвин опитват да открият поне едно...</desc>
+  </programme>
+  <programme start="20261224145500 +0200" stop="20261224150500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2015, Анимация. Запознайте се със семейство Уотърсън: Майка,...</desc>
+  </programme>
+  <programme start="20261224150500 +0200" stop="20261224152000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2016, Анимация. Запознайте се със семейство Уотърсън: Майка,...</desc>
+  </programme>
+  <programme start="20261224152000 +0200" stop="20261224153500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2016, Анимация. Запознайте се със семейство Уотърсън: Майка,...</desc>
+  </programme>
+  <programme start="20261224153500 +0200" stop="20261224155000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2016, Анимация. Запознайте се със семейство Уотърсън: Майка,...</desc>
+  </programme>
+  <programme start="20261224155000 +0200" stop="20261224160000 +0200" channel="cartoon-network">
+    <title lang="bg">Лана Лонгбиърд</title>
+    <desc lang="bg">Когато чукът на Андар се чупи, той решава да се...</desc>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Канада</country>
+  </programme>
+  <programme start="20261224160000 +0200" stop="20261224162000 +0200" channel="cartoon-network">
+    <title lang="bg">Лана Лонгбиърд</title>
+    <desc lang="bg">12-годишната Лана плава из Десетте кралства със своя...</desc>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Канада</country>
+  </programme>
+  <programme start="20261224162000 +0200" stop="20261224164000 +0200" channel="cartoon-network">
+    <title lang="bg">Мъници в Шантаверситета</title>
+    <desc lang="bg">Бъстър има заешки късмет, но той го напуска и Акме Уни е...</desc>
+    <date>2024</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224164000 +0200" stop="20261224170100 +0200" channel="cartoon-network">
+    <title lang="bg">Мъници в Шантаверситета</title>
+    <desc lang="bg">Бъстър има заешки късмет, но той го напуска и Акме Уни е...</desc>
+    <date>2024</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224170100 +0200" stop="20261224170500 +0200" channel="cartoon-network">
+    <title lang="bg">Шантави рисунки - мисунки</title>
+    <desc lang="bg">Докато Туити се пързаля върху замръзнало езеро, а...</desc>
+    <date>2020</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224170500 +0200" stop="20261224171500 +0200" channel="cartoon-network">
+    <title lang="bg">Шантави рисунки - мисунки</title>
+    <desc lang="bg">Бъгс Бъни играе баскетбол. Порки Пиг придава нов смисъл...</desc>
+    <date>2021</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224171500 +0200" stop="20261224172500 +0200" channel="cartoon-network">
+    <title lang="bg">Време за приключения</title>
+    <desc lang="bg">Фин и Джейк се натъкват на видеодневника на цар Студ и...</desc>
+    <date>2011</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224172500 +0200" stop="20261224174000 +0200" channel="cartoon-network">
+    <title lang="bg">Време за приключения</title>
+    <desc lang="bg">Фин и Джейк продължават да гледат видеодневника на цар...</desc>
+    <date>2011</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20261224174000 +0200" stop="20261224181000 +0200" channel="cartoon-network">
+    <title lang="bg">Крейг край реката</title>
+    <desc lang="bg">Филм, САЩ, 2021, Анимация. Крейг се завръща край реката след дългата...</desc>
+  </programme>
+  <programme start="20261224181000 +0200" stop="20261224182000 +0200" channel="cartoon-network">
+    <title lang="bg">Великолепният чуден свят на Гъмбол</title>
+    <desc lang="bg">Когато научават, че Коледа се отменя, защото...</desc>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Великобритания</country>
+  </programme>
+  <programme start="20261224182000 +0200" stop="20261224183000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Филм, САЩ, 2012, Анимация. Дядо Коледа идва в града. За жалост е блъснат...</desc>
+  </programme>
+  <programme start="20261224183000 +0200" stop="20261224184000 +0200" channel="cartoon-network">
+    <title lang="bg">Пълна Драмарама</title>
+    <desc lang="bg">Децата погрешка унищожават коледната елха на Шеф и,...</desc>
+    <date>2021</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Канада</country>
+  </programme>
+  <programme start="20261224184000 +0200" channel="cartoon-network">
+    <title lang="bg">Пълна Драмарама</title>
+    <desc lang="bg">Децата погрешка унищожават коледната елха на Шеф и,...</desc>
+    <date>2021</date>
+    <category lang="bg">Филм</category>
+    <country lang="bg">Канада</country>
   </programme>
   <programme start="20261220001300 +0200" stop="20261220003600 +0200" channel="disney-junior">
     <title lang="bg">SuperKitties</title>
