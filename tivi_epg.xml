@@ -1109,6 +1109,15 @@
     <title lang="bg">Кучешки патрул: Операция Коледа</title>
     <title>Dog Patrol: Operation Santa Paws</title>
     <desc lang="bg">Самюел, приятелите му и вярното му куче Атина трябва да се впуснат в приключението на живота си и да премерят сили с бос на мафията, за да разгадаят загадките на Оскар и да помогнат на Атина да спаси Коледа за целия град.</desc>
+    <credits>
+      <director>Josh Webber</director>
+      <actor role="Sheriff Jacobs">Куба Гудинг Джуниър</actor>
+      <actor role="Samuel Jacobs">Paxton Kubitz</actor>
+      <actor role="Vanessa">Kylie Marshall</actor>
+      <actor role="Alphonso">Santiago Ramirez</actor>
+      <actor role="Oscar Golden">Richard Portnow</actor>
+      <actor role="Agent Matters">Mars Callahan</actor>
+    </credits>
     <date>2025</date>
     <category lang="bg">Семеен</category>
     <category lang="bg">Приключение</category>
@@ -20670,6 +20679,15 @@
     <title lang="bg">Екшън до края на света: Ба'ал: Богът на бурите</title>
     <title>Ba'al</title>
     <desc lang="bg">Световноизвестен археолог трябва да събуди отново бога на бурите Баал, като събере четири древни амулета, разпръснати по света. С откриването на всеки амулет яростта на Баал заплашва да унищожи всичко по пътя си с най-мощната буря, която човечеството някога е виждало.</desc>
+    <credits>
+      <director>Пол Зилер</director>
+      <actor role="Helm">Джереми Лондон</actor>
+      <actor role="Carol">Stefanie von Pfetten</actor>
+      <actor role="Stanford">Scott Hylands</actor>
+      <actor role="Kittrick">Michael Kopsa</actor>
+      <actor role="Pena">Lexa Doig</actor>
+      <actor role="Risko">David James Lewis</actor>
+    </credits>
     <date>2008</date>
     <category lang="bg">Фантастика</category>
     <category lang="bg">Фентъзи</category>
@@ -30646,6 +30664,15 @@
     <title lang="bg">Кучешки патрул: Операция Коледа</title>
     <title>Dog Patrol: Operation Santa Paws</title>
     <desc lang="bg">Самюел, приятелите му и вярното му куче Атина трябва да се впуснат в приключението на живота си и да премерят сили с бос на мафията, за да разгадаят загадките на Оскар и да помогнат на Атина да спаси Коледа за целия град.</desc>
+    <credits>
+      <director>Josh Webber</director>
+      <actor role="Sheriff Jacobs">Куба Гудинг Джуниър</actor>
+      <actor role="Samuel Jacobs">Paxton Kubitz</actor>
+      <actor role="Vanessa">Kylie Marshall</actor>
+      <actor role="Alphonso">Santiago Ramirez</actor>
+      <actor role="Oscar Golden">Richard Portnow</actor>
+      <actor role="Agent Matters">Mars Callahan</actor>
+    </credits>
     <date>2025</date>
     <category lang="bg">Семеен</category>
     <category lang="bg">Приключение</category>
@@ -55876,6 +55903,10 @@
     <title lang="bg">Гробниците на египетските жрици</title>
     <title>Tombs of Egyptian Priestesses</title>
     <desc lang="bg">Екип археолози открива неизвестен досега некропол, който разкрива времето, когато Египет е бил управляван от принцеси, известни като Божиите съпруги на Амон.</desc>
+    <credits>
+      <director>Катерина Турони</director>
+      <actor role="Self - Narrator">Жанет Робинсън</actor>
+    </credits>
     <date>2024</date>
     <category lang="bg">Документален</category>
     <length units="minutes">54</length>
@@ -56235,6 +56266,10 @@
     <title lang="bg">Гробниците на египетските жрици</title>
     <title>Tombs of Egyptian Priestesses</title>
     <desc lang="bg">Екип археолози открива неизвестен досега некропол, който разкрива времето, когато Египет е бил управляван от принцеси, известни като Божиите съпруги на Амон.</desc>
+    <credits>
+      <director>Катерина Турони</director>
+      <actor role="Self - Narrator">Жанет Робинсън</actor>
+    </credits>
     <date>2024</date>
     <category lang="bg">Документален</category>
     <length units="minutes">54</length>
@@ -56445,6 +56480,10 @@
     <title lang="bg">Гробниците на египетските жрици</title>
     <title>Tombs of Egyptian Priestesses</title>
     <desc lang="bg">Екип археолози открива неизвестен досега некропол, който разкрива времето, когато Египет е бил управляван от принцеси, известни като Божиите съпруги на Амон.</desc>
+    <credits>
+      <director>Катерина Турони</director>
+      <actor role="Self - Narrator">Жанет Робинсън</actor>
+    </credits>
     <date>2024</date>
     <category lang="bg">Документален</category>
     <length units="minutes">54</length>
@@ -73455,6 +73494,10 @@
     <title lang="bg">Арктика</title>
     <title>Arctic: Our Frozen Planet</title>
     <desc lang="bg">На самия връх на земното кълбо се простира величествено ледено царство. Но външността лъже... Това място не е застинало във времето. То е динамична екосистема и от хиляди години коренните му жители и дивите животни намират начини да оцеляват и да живеят в хармония с тези сурови условия.</desc>
+    <credits>
+      <director>Рейчъл Скот</director>
+      <actor role="Narrator">Бенедикт Къмбърбач</actor>
+    </credits>
     <date>2023</date>
     <category lang="bg">Документален</category>
     <length units="minutes">42</length>
@@ -75067,6 +75110,10 @@
     <title lang="bg">Арктика</title>
     <title>Arctic: Our Frozen Planet</title>
     <desc lang="bg">На самия връх на земното кълбо се простира величествено ледено царство. Но външността лъже... Това място не е застинало във времето. То е динамична екосистема и от хиляди години коренните му жители и дивите животни намират начини да оцеляват и да живеят в хармония с тези сурови условия.</desc>
+    <credits>
+      <director>Рейчъл Скот</director>
+      <actor role="Narrator">Бенедикт Къмбърбач</actor>
+    </credits>
     <date>2023</date>
     <category lang="bg">Документален</category>
     <length units="minutes">42</length>
@@ -75204,6 +75251,10 @@
     <title lang="bg">Арктика</title>
     <title>Arctic: Our Frozen Planet</title>
     <desc lang="bg">На самия връх на земното кълбо се простира величествено ледено царство. Но външността лъже... Това място не е застинало във времето. То е динамична екосистема и от хиляди години коренните му жители и дивите животни намират начини да оцеляват и да живеят в хармония с тези сурови условия.</desc>
+    <credits>
+      <director>Рейчъл Скот</director>
+      <actor role="Narrator">Бенедикт Къмбърбач</actor>
+    </credits>
     <date>2023</date>
     <category lang="bg">Документален</category>
     <length units="minutes">42</length>
@@ -89791,6 +89842,14 @@
     <title lang="bg">Кейти Форд: Животът е един</title>
     <title>Katie Fforde - Du lebst nur einmal</title>
     <desc lang="bg">Режисьор: Хелмут Мецгер. В ролите: Саския Вестер, Бирте...</desc>
+    <credits>
+      <director>Хелмут Мецгер</director>
+      <actor role="Rosie Goldschmitt">Саския Вестер</actor>
+      <actor role="Marla Goldschmitt">Birte Hanusrichter</actor>
+      <actor role="Janosch Wieler">Thomas Limpinsel</actor>
+      <actor role="Ole Hansen">Kai Albrecht</actor>
+      <actor role="Issi Goldschmitt">Lilly Wiedemann</actor>
+    </credits>
     <date>2021</date>
     <category lang="bg">Романтика</category>
     <category lang="bg">Драма</category>
@@ -89805,6 +89864,15 @@
     <title lang="bg">Нора Робъртс: Полунощ в стаята на сенките</title>
     <title>Nora Roberts' Midnight Bayou</title>
     <desc lang="bg">Новата собственичка на плантационно имение в Ню Орлиънс, за което се носи слух, че е обитавано от духове, разкрива шокираща тайна, пазена повече от 100 години.</desc>
+    <credits>
+      <director>Ралф Хемекер</director>
+      <actor role="Declan Fitzpatrick">Джери О'Конъл</actor>
+      <actor role="Lena Simone">Lauren Stamile</actor>
+      <actor role="Lilibeth Simone">Isabella Hofmann</actor>
+      <actor role="Lucian Manet">Алън Ричсън</actor>
+      <actor role="Odette Simone">Фей Дънауей</actor>
+      <actor role="Josephine Manet">Ashley LeConte Campbell</actor>
+    </credits>
     <date>2009</date>
     <category lang="bg">Драма</category>
     <category lang="bg">Романс</category>
@@ -90382,6 +90450,15 @@
     <title lang="bg">Нора Робъртс: Как ангелите плачат</title>
     <title>Nora Roberts' Tribute</title>
     <desc lang="bg">Бивша звезда дете купува къщата на баба си, за да я спаси от разруха, но надеждата ѝ за спокойствие скоро е помрачена от тревожни сънища за прочутата ѝ баба, починала в къщата преди повече от 30 години, както се предполага, от свръхдоза.</desc>
+    <credits>
+      <director>Martha Coolidge</director>
+      <actor role="Cilla McGowan">Британи Мърфи</actor>
+      <actor role="Ford Sawyer">Jason Lewis</actor>
+      <actor role="Steve Chensky">Christian Oliver</actor>
+      <actor role="Cathy Morrow">Diana Scarwid</actor>
+      <actor role="Mrs. Hennessey">Типи Хедрен</actor>
+      <actor role="Janet Hardy">Tiffany Morgan</actor>
+    </credits>
     <date>2009</date>
     <category lang="bg">Драма</category>
     <category lang="bg">Телевизионен филм</category>
@@ -111296,6 +111373,12 @@
     <title lang="bg">Троли: Дом, сладък дом</title>
     <title>Trollie: Home Sweet Home</title>
     <desc lang="bg">Десетгодишният Макс прекарва Коледа със семейството си в къщата на баба си Мими в планината. Мими му разказва истории за тролове, елфи и приказни създания. Макс вярва на историите ѝ и всичките му братовчеди му се подиграват. Един ден Макс се разхожда по замръзналото езеро, но ледът се пропуква и той пада в ледената вода. Спасява го трол.</desc>
+    <credits>
+      <director>Герт Ембрехтс</director>
+      <actor>Richard de Ruijter</actor>
+      <actor>Kees Boot</actor>
+      <actor>Tjebbo Gerritsma</actor>
+    </credits>
     <date>2016</date>
     <category lang="bg">Семеен</category>
     <category lang="bg">Фентъзи</category>
@@ -112134,6 +112217,15 @@
     <title lang="bg">Кoледaтa нa Тoмaс Кинкейд</title>
     <title>Christmas Cottage</title>
     <desc lang="bg">Когато коледата се нуждае от чудо, той ще го нарисува. Том и брат му се връщат в родния град за празниците. Момчетата откриват, че майка им е на път да загуби къщата, в която живее. За да й помогнат, те решават да се хванат на работа.</desc>
+    <credits>
+      <director>Майкъл Кампъс</director>
+      <actor role="Thomas Kinkade">Джаред Падалеки</actor>
+      <actor role="Maryanne Kinkade">Марша Гей Хардън</actor>
+      <actor role="Glen">Питър О'Тул</actor>
+      <actor role="Ernie">Крис Елиът</actor>
+      <actor role="Vesta">Charlotte Rae</actor>
+      <actor role="Sidney">Ed Asner</actor>
+    </credits>
     <date>2008</date>
     <category lang="bg">Драма</category>
     <category lang="bg">Романс</category>
@@ -112376,6 +112468,15 @@
     <title lang="bg">Изгубено писмо</title>
     <title>Signed, Sealed, Delivered: The Vows We Have Made</title>
     <desc lang="bg">Докато Шейн и Оливър се подготвят за сватбата си, екипът помага на болно момче да се събере отново с изгубен приятел. Нов служител може да даде отговора, от който Рита и Норман се нуждаят, за да създадат семейство.</desc>
+    <credits>
+      <director>Линда-Лиса Хейтър</director>
+      <actor role="Oliver O'Toole">Ерик Мабиъс</actor>
+      <actor role="Shane McInerney">Kristin Booth</actor>
+      <actor role="Rita Haywith">Yan-Kay Crystal Lowe</actor>
+      <actor role="Norman Dorman">Geoff Gustafson</actor>
+      <actor role="Tom">Justin Lacey</actor>
+      <actor role="Hazel">Jill Morrison</actor>
+    </credits>
     <date>2021</date>
     <category lang="bg">Комедия</category>
     <category lang="bg">Телевизионен филм</category>
@@ -113607,6 +113708,15 @@
     <title lang="bg">Вайпър: Специален отряд</title>
     <title>Viper</title>
     <desc lang="bg">След ядрена катастрофа елитен отряд войници е изпратен в обречена зона, за да унищожи лаборатория за биологични оръжия.</desc>
+    <credits>
+      <director>Марк Фърми</director>
+      <actor role="Cole 'Viper' Vinson">Peter Facinelli</actor>
+      <actor role="Hank Reynolds">Neal McDonough</actor>
+      <actor role="Trey 'Wolf' Johnson">Джонатан Рийс Майърс</actor>
+      <actor role="Dr. Langford">Локлин Мънро</actor>
+      <actor>Стивън Дорф</actor>
+      <actor role="Jim Brave Bear">Nathaniel Arcand</actor>
+    </credits>
     <date>2026</date>
     <category lang="bg">Екшън</category>
     <category lang="bg">Научна-фантастика</category>
