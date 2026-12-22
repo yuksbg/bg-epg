@@ -1107,11 +1107,23 @@
   </programme>
   <programme start="20261224161000 +0200" stop="20261224180000 +0200" channel="tivi.2">
     <title lang="bg">Кучешки патрул: Операция Коледа</title>
-    <desc lang="bg">Режисьор: Джош Уебър. В ролите: Куба Гудинг...</desc>
+    <title>Dog Patrol: Operation Santa Paws</title>
+    <desc lang="bg">Самюел, приятелите му и вярното му куче Атина трябва да се впуснат в приключението на живота си и да премерят сили с бос на мафията, за да разгадаят загадките на Оскар и да помогнат на Атина да спаси Коледа за целия град.</desc>
     <date>2025</date>
     <category lang="bg">Семеен</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Драма</category>
+    <length units="minutes">83</length>
+    <icon src="https://tvprograma.0config.eu/poster/kucheshki-patrul-operatsiya-koleda" />
     <url>https://tvprograma.0config.eu/shows/kucheshki-patrul-operatsiya-koleda/</url>
+    <episode-num system="imdb.com">title/tt15699652</episode-num>
     <premiere />
+    <star-rating system="IMDb">
+      <value>4.3/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.3/10</value>
+    </star-rating>
   </programme>
   <programme start="20261224180000 +0200" stop="20261224185500 +0200" channel="tivi.2">
     <title lang="bg">Стани богат</title>
@@ -20656,10 +20668,24 @@
   </programme>
   <programme start="20261227200000 +0200" stop="20261227220000 +0200" channel="tivi.27">
     <title lang="bg">Екшън до края на света: Ба'ал: Богът на бурите</title>
-    <desc lang="bg">Режисьор: Пол Зилер. В ролите: Джереми Лондон, Щефани...</desc>
+    <title>Ba'al</title>
+    <desc lang="bg">Световноизвестен археолог трябва да събуди отново бога на бурите Баал, като събере четири древни амулета, разпръснати по света. С откриването на всеки амулет яростта на Баал заплашва да унищожи всичко по пътя си с най-мощната буря, която човечеството някога е виждало.</desc>
     <date>2008</date>
     <category lang="bg">Фантастика</category>
+    <category lang="bg">Фентъзи</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Телевизионен филм</category>
+    <category lang="bg">Екшън</category>
+    <length units="minutes">90</length>
+    <icon src="https://tvprograma.0config.eu/poster/ekshan-do-kraya-na-sveta-ba-al-bogat-na-burite" />
     <url>https://tvprograma.0config.eu/shows/ekshan-do-kraya-na-sveta-ba-al-bogat-na-burite/</url>
+    <episode-num system="imdb.com">title/tt1122761</episode-num>
+    <star-rating system="IMDb">
+      <value>3.7/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>4.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261227220000 +0200" stop="20261228000000 +0200" channel="tivi.27">
     <title lang="bg">Такси 5</title>
@@ -30618,11 +30644,23 @@
   </programme>
   <programme start="20261224161000 +0200" stop="20261224180000 +0200" channel="tivi.32">
     <title lang="bg">Кучешки патрул: Операция Коледа</title>
-    <desc lang="bg">Режисьор: Джош Уебър. В ролите: Куба Гудинг...</desc>
+    <title>Dog Patrol: Operation Santa Paws</title>
+    <desc lang="bg">Самюел, приятелите му и вярното му куче Атина трябва да се впуснат в приключението на живота си и да премерят сили с бос на мафията, за да разгадаят загадките на Оскар и да помогнат на Атина да спаси Коледа за целия град.</desc>
     <date>2025</date>
     <category lang="bg">Семеен</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Драма</category>
+    <length units="minutes">83</length>
+    <icon src="https://tvprograma.0config.eu/poster/kucheshki-patrul-operatsiya-koleda" />
     <url>https://tvprograma.0config.eu/shows/kucheshki-patrul-operatsiya-koleda/</url>
+    <episode-num system="imdb.com">title/tt15699652</episode-num>
     <premiere />
+    <star-rating system="IMDb">
+      <value>4.3/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.3/10</value>
+    </star-rating>
   </programme>
   <programme start="20261224180000 +0200" stop="20261224185500 +0200" channel="tivi.32">
     <title lang="bg">Стани богат</title>
@@ -55836,10 +55874,18 @@
   </programme>
   <programme start="20261224032000 +0200" stop="20261224043000 +0200" channel="tivi.49">
     <title lang="bg">Гробниците на египетските жрици</title>
-    <desc lang="bg">Режисьор: Катерина Турони. В ролите: Жанет Робинсън. Египетски...</desc>
+    <title>Tombs of Egyptian Priestesses</title>
+    <desc lang="bg">Екип археолози открива неизвестен досега некропол, който разкрива времето, когато Египет е бил управляван от принцеси, известни като Божиите съпруги на Амон.</desc>
     <date>2024</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">54</length>
+    <icon src="https://tvprograma.0config.eu/poster/grobnitsite-na-egipetskite-zhritsi" />
     <url>https://tvprograma.0config.eu/shows/grobnitsite-na-egipetskite-zhritsi/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt35514295</episode-num>
+    <star-rating system="IMDb">
+      <value>7.1/10</value>
+    </star-rating>
   </programme>
   <programme start="20261224043000 +0200" stop="20261224053500 +0200" channel="tivi.49">
     <title lang="bg">Долината на царете: Откриване на тайна гробница</title>
@@ -56187,10 +56233,18 @@
   </programme>
   <programme start="20261226002000 +0200" stop="20261226013000 +0200" channel="tivi.49">
     <title lang="bg">Гробниците на египетските жрици</title>
-    <desc lang="bg">Режисьор: Катерина Турони. В ролите: Жанет Робинсън. Египетски...</desc>
+    <title>Tombs of Egyptian Priestesses</title>
+    <desc lang="bg">Екип археолози открива неизвестен досега некропол, който разкрива времето, когато Египет е бил управляван от принцеси, известни като Божиите съпруги на Амон.</desc>
     <date>2024</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">54</length>
+    <icon src="https://tvprograma.0config.eu/poster/grobnitsite-na-egipetskite-zhritsi" />
     <url>https://tvprograma.0config.eu/shows/grobnitsite-na-egipetskite-zhritsi/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt35514295</episode-num>
+    <star-rating system="IMDb">
+      <value>7.1/10</value>
+    </star-rating>
   </programme>
   <programme start="20261226013000 +0200" stop="20261226022500 +0200" channel="tivi.49">
     <title lang="bg">Древна справедливост</title>
@@ -56389,10 +56443,18 @@
   </programme>
   <programme start="20261227035000 +0200" stop="20261227045500 +0200" channel="tivi.49">
     <title lang="bg">Гробниците на египетските жрици</title>
-    <desc lang="bg">Режисьор: Катерина Турони. В ролите: Жанет Робинсън. Египетски...</desc>
+    <title>Tombs of Egyptian Priestesses</title>
+    <desc lang="bg">Екип археолози открива неизвестен досега некропол, който разкрива времето, когато Египет е бил управляван от принцеси, известни като Божиите съпруги на Амон.</desc>
     <date>2024</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">54</length>
+    <icon src="https://tvprograma.0config.eu/poster/grobnitsite-na-egipetskite-zhritsi" />
     <url>https://tvprograma.0config.eu/shows/grobnitsite-na-egipetskite-zhritsi/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt35514295</episode-num>
+    <star-rating system="IMDb">
+      <value>7.1/10</value>
+    </star-rating>
   </programme>
   <programme start="20261227045500 +0200" stop="20261227060500 +0200" channel="tivi.49">
     <title lang="bg">Статуята на свободата</title>
@@ -73391,10 +73453,21 @@
   </programme>
   <programme start="20261222092500 +0200" stop="20261222102500 +0200" channel="tivi.59">
     <title lang="bg">Арктика</title>
-    <desc lang="bg">Режисьор: Рейчъл Скот. В ролите: Benedict...</desc>
+    <title>Arctic: Our Frozen Planet</title>
+    <desc lang="bg">На самия връх на земното кълбо се простира величествено ледено царство. Но външността лъже... Това място не е застинало във времето. То е динамична екосистема и от хиляди години коренните му жители и дивите животни намират начини да оцеляват и да живеят в хармония с тези сурови условия.</desc>
     <date>2023</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">42</length>
+    <icon src="https://tvprograma.0config.eu/poster/arktika" />
     <url>https://tvprograma.0config.eu/shows/arktika/</url>
     <country lang="bg">Обединено кралство</country>
+    <episode-num system="imdb.com">title/tt27426092</episode-num>
+    <star-rating system="IMDb">
+      <value>8.0/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261222102500 +0200" stop="20261222113500 +0200" channel="tivi.59">
     <title lang="bg">Атънбъро и чудото на яйцата</title>
@@ -74992,10 +75065,21 @@
   </programme>
   <programme start="20261226215000 +0200" stop="20261226224500 +0200" channel="tivi.59">
     <title lang="bg">Арктика</title>
-    <desc lang="bg">Режисьор: Рейчъл Скот. В ролите: Benedict...</desc>
+    <title>Arctic: Our Frozen Planet</title>
+    <desc lang="bg">На самия връх на земното кълбо се простира величествено ледено царство. Но външността лъже... Това място не е застинало във времето. То е динамична екосистема и от хиляди години коренните му жители и дивите животни намират начини да оцеляват и да живеят в хармония с тези сурови условия.</desc>
     <date>2023</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">42</length>
+    <icon src="https://tvprograma.0config.eu/poster/arktika" />
     <url>https://tvprograma.0config.eu/shows/arktika/</url>
     <country lang="bg">Обединено кралство</country>
+    <episode-num system="imdb.com">title/tt27426092</episode-num>
+    <star-rating system="IMDb">
+      <value>8.0/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261226224500 +0200" stop="20261227000000 +0200" channel="tivi.59">
     <title lang="bg">Шпионин в снега</title>
@@ -75118,10 +75202,21 @@
   </programme>
   <programme start="20261227090500 +0200" stop="20261227100500 +0200" channel="tivi.59">
     <title lang="bg">Арктика</title>
-    <desc lang="bg">Режисьор: Рейчъл Скот. В ролите: Benedict...</desc>
+    <title>Arctic: Our Frozen Planet</title>
+    <desc lang="bg">На самия връх на земното кълбо се простира величествено ледено царство. Но външността лъже... Това място не е застинало във времето. То е динамична екосистема и от хиляди години коренните му жители и дивите животни намират начини да оцеляват и да живеят в хармония с тези сурови условия.</desc>
     <date>2023</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">42</length>
+    <icon src="https://tvprograma.0config.eu/poster/arktika" />
     <url>https://tvprograma.0config.eu/shows/arktika/</url>
     <country lang="bg">Обединено кралство</country>
+    <episode-num system="imdb.com">title/tt27426092</episode-num>
+    <star-rating system="IMDb">
+      <value>8.0/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261227100500 +0200" stop="20261227110500 +0200" channel="tivi.59">
     <title lang="bg">Тайният свят на звуците с Дейвид Атънбъроу</title>
@@ -89694,17 +89789,36 @@
   </programme>
   <programme start="20261226120000 +0200" stop="20261226140000 +0200" channel="tivi.87">
     <title lang="bg">Кейти Форд: Животът е един</title>
+    <title>Katie Fforde - Du lebst nur einmal</title>
     <desc lang="bg">Режисьор: Хелмут Мецгер. В ролите: Саския Вестер, Бирте...</desc>
     <date>2021</date>
     <category lang="bg">Романтика</category>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Романс</category>
+    <icon src="https://tvprograma.0config.eu/poster/keyti-ford-zhivotat-e-edin" />
     <url>https://tvprograma.0config.eu/shows/keyti-ford-zhivotat-e-edin/</url>
+    <star-rating system="TMDB">
+      <value>5.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261226140000 +0200" stop="20261226160000 +0200" channel="tivi.87">
     <title lang="bg">Нора Робъртс: Полунощ в стаята на сенките</title>
-    <desc lang="bg">Режисьор: Ралф Хемекер. В ролите: Джери О'Конъл, Лорън...</desc>
+    <title>Nora Roberts' Midnight Bayou</title>
+    <desc lang="bg">Новата собственичка на плантационно имение в Ню Орлиънс, за което се носи слух, че е обитавано от духове, разкрива шокираща тайна, пазена повече от 100 години.</desc>
     <date>2009</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Романс</category>
+    <category lang="bg">Телевизионен филм</category>
+    <length units="minutes">120</length>
+    <icon src="https://tvprograma.0config.eu/poster/nora-robarts-polunosht-v-stayata-na-senkite" />
     <url>https://tvprograma.0config.eu/shows/nora-robarts-polunosht-v-stayata-na-senkite/</url>
+    <episode-num system="imdb.com">title/tt1320347</episode-num>
+    <star-rating system="IMDb">
+      <value>5.7/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.3/10</value>
+    </star-rating>
   </programme>
   <programme start="20261226160000 +0200" stop="20261226180000 +0200" channel="tivi.87">
     <title lang="bg">Хванат за Коледа</title>
@@ -90266,10 +90380,22 @@
   </programme>
   <programme start="20261227230000 +0200" stop="20261228010000 +0200" channel="tivi.87">
     <title lang="bg">Нора Робъртс: Как ангелите плачат</title>
-    <desc lang="bg">Режисьор: Марта Кулидж. В ролите: Британи Мърфи, Джейсън...</desc>
+    <title>Nora Roberts' Tribute</title>
+    <desc lang="bg">Бивша звезда дете купува къщата на баба си, за да я спаси от разруха, но надеждата ѝ за спокойствие скоро е помрачена от тревожни сънища за прочутата ѝ баба, починала в къщата преди повече от 30 години, както се предполага, от свръхдоза.</desc>
     <date>2009</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Телевизионен филм</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">88</length>
+    <icon src="https://tvprograma.0config.eu/poster/nora-robarts-kak-angelite-plachat" />
     <url>https://tvprograma.0config.eu/shows/nora-robarts-kak-angelite-plachat/</url>
+    <episode-num system="imdb.com">title/tt1343115</episode-num>
+    <star-rating system="IMDb">
+      <value>5.4/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20261228010000 +0200" stop="20261228023500 +0200" channel="tivi.87">
     <title lang="bg">Годината без Дядо Коледа</title>
@@ -111168,10 +111294,20 @@
   </programme>
   <programme start="20261222055500 +0200" stop="20261222073000 +0200" channel="tivi.615">
     <title lang="bg">Троли: Дом, сладък дом</title>
-    <desc lang="bg">Режисьор: Герт Ембрехтс. В ролите: Лео Вилемс, Олга...</desc>
+    <title>Trollie: Home Sweet Home</title>
+    <desc lang="bg">Десетгодишният Макс прекарва Коледа със семейството си в къщата на баба си Мими в планината. Мими му разказва истории за тролове, елфи и приказни създания. Макс вярва на историите ѝ и всичките му братовчеди му се подиграват. Един ден Макс се разхожда по замръзналото езеро, но ледът се пропуква и той пада в ледената вода. Спасява го трол.</desc>
     <date>2016</date>
     <category lang="bg">Семеен</category>
+    <category lang="bg">Фентъзи</category>
+    <icon src="https://tvprograma.0config.eu/poster/troli-dom-sladak-dom" />
     <url>https://tvprograma.0config.eu/shows/troli-dom-sladak-dom/</url>
+    <episode-num system="imdb.com">title/tt6240850</episode-num>
+    <star-rating system="IMDb">
+      <value>5.6/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.2/10</value>
+    </star-rating>
   </programme>
   <programme start="20261222073000 +0200" stop="20261222091000 +0200" channel="tivi.615">
     <title lang="bg">Всичко, което искам за Коледа: Вълшебната машина на времето</title>
@@ -111996,10 +112132,22 @@
   </programme>
   <programme start="20261224180500 +0200" stop="20261224195500 +0200" channel="tivi.615">
     <title lang="bg">Кoледaтa нa Тoмaс Кинкейд</title>
-    <desc lang="bg">Режисьор: Майкъл Кампъс. В ролите: Джаред Падалеки, Марша...</desc>
+    <title>Christmas Cottage</title>
+    <desc lang="bg">Когато коледата се нуждае от чудо, той ще го нарисува. Том и брат му се връщат в родния град за празниците. Момчетата откриват, че майка им е на път да загуби къщата, в която живее. За да й помогнат, те решават да се хванат на работа.</desc>
     <date>2008</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Романс</category>
+    <category lang="bg">Семеен</category>
+    <length units="minutes">109</length>
+    <icon src="https://tvprograma.0config.eu/poster/koledata-na-tomas-kinkeyd" />
     <url>https://tvprograma.0config.eu/shows/koledata-na-tomas-kinkeyd/</url>
+    <episode-num system="imdb.com">title/tt0999872</episode-num>
+    <star-rating system="IMDb">
+      <value>6.3/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.3/10</value>
+    </star-rating>
   </programme>
   <programme start="20261224195500 +0200" stop="20261224215500 +0200" channel="tivi.615">
     <title lang="bg">Весела Коледа</title>
@@ -112226,10 +112374,23 @@
   </programme>
   <programme start="20261225100500 +0200" stop="20261225114000 +0200" channel="tivi.615">
     <title lang="bg">Изгубено писмо</title>
-    <desc lang="bg">Режисьор: Линда-Лиса Хейтър. В ролите: Ерик Мейбиъс,...</desc>
+    <title>Signed, Sealed, Delivered: The Vows We Have Made</title>
+    <desc lang="bg">Докато Шейн и Оливър се подготвят за сватбата си, екипът помага на болно момче да се събере отново с изгубен приятел. Нов служител може да даде отговора, от който Рита и Норман се нуждаят, за да създадат семейство.</desc>
     <date>2021</date>
     <category lang="bg">Комедия</category>
+    <category lang="bg">Телевизионен филм</category>
+    <category lang="bg">Романс</category>
+    <category lang="bg">Мистерия</category>
+    <length units="minutes">84</length>
+    <icon src="https://tvprograma.0config.eu/poster/izgubeno-pismo" />
     <url>https://tvprograma.0config.eu/shows/izgubeno-pismo/</url>
+    <episode-num system="imdb.com">title/tt15214870</episode-num>
+    <star-rating system="IMDb">
+      <value>8.0/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.1/10</value>
+    </star-rating>
   </programme>
   <programme start="20261225114000 +0200" stop="20261225132000 +0200" channel="tivi.615">
     <title lang="bg">Ледени момичета</title>
@@ -113444,10 +113605,22 @@
   </programme>
   <programme start="20261228194000 +0200" stop="20261228211500 +0200" channel="tivi.615">
     <title lang="bg">Вайпър: Специален отряд</title>
-    <desc lang="bg">Режисьор: Марк Фърми. В ролите: Джонатан Рис Майърс, Питър...</desc>
+    <title>Viper</title>
+    <desc lang="bg">След ядрена катастрофа елитен отряд войници е изпратен в обречена зона, за да унищожи лаборатория за биологични оръжия.</desc>
     <date>2026</date>
     <category lang="bg">Екшън</category>
+    <category lang="bg">Научна-фантастика</category>
+    <category lang="bg">Трилър</category>
+    <length units="minutes">87</length>
+    <icon src="https://tvprograma.0config.eu/poster/vaypar-spetsialen-otryad" />
     <url>https://tvprograma.0config.eu/shows/vaypar-spetsialen-otryad/</url>
+    <episode-num system="imdb.com">title/tt32083365</episode-num>
+    <star-rating system="IMDb">
+      <value>6.3/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.3/10</value>
+    </star-rating>
   </programme>
   <programme start="20261228211500 +0200" stop="20261228230000 +0200" channel="tivi.615">
     <title lang="bg">Мисия Вавилон</title>

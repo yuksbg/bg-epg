@@ -31191,11 +31191,19 @@
   </programme>
   <programme start="20261224161000 +0200" stop="20261224180000 +0200" channel="btv">
     <title lang="bg">Кучешки патрул: Операция Коледа</title>
-    <desc lang="bg">Режисьор: Джош Уебър. В ролите: Куба Гудинг...</desc>
+    <title>Dog Patrol: Operation Santa Paws</title>
+    <desc lang="bg">Самюел, приятелите му и вярното му куче Атина трябва да се впуснат в приключението на живота си и да премерят сили с бос на мафията, за да разгадаят загадките на Оскар и да помогнат на Атина да спаси Коледа за целия град.</desc>
     <date>2025</date>
     <category lang="bg">Семеен</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Драма</category>
+    <length units="minutes">83</length>
+    <icon src="https://tvprograma.0config.eu/poster/kucheshki-patrul-operatsiya-koleda"/>
     <url>https://tvprograma.0config.eu/shows/kucheshki-patrul-operatsiya-koleda/</url>
+    <episode-num system="imdb.com">title/tt15699652</episode-num>
     <premiere/>
+    <star-rating system="IMDb"><value>4.3/10</value></star-rating>
+    <star-rating system="TMDB"><value>5.3/10</value></star-rating>
   </programme>
   <programme start="20261224180000 +0200" stop="20261224185500 +0200" channel="btv">
     <title lang="bg">Стани богат</title>
@@ -35001,10 +35009,20 @@
   </programme>
   <programme start="20261227200000 +0200" stop="20261227220000 +0200" channel="btv-action">
     <title lang="bg">Екшън до края на света: Ба'ал: Богът на бурите</title>
-    <desc lang="bg">Режисьор: Пол Зилер. В ролите: Джереми Лондон, Щефани...</desc>
+    <title>Ba'al</title>
+    <desc lang="bg">Световноизвестен археолог трябва да събуди отново бога на бурите Баал, като събере четири древни амулета, разпръснати по света. С откриването на всеки амулет яростта на Баал заплашва да унищожи всичко по пътя си с най-мощната буря, която човечеството някога е виждало.</desc>
     <date>2008</date>
     <category lang="bg">Фантастика</category>
+    <category lang="bg">Фентъзи</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Телевизионен филм</category>
+    <category lang="bg">Екшън</category>
+    <length units="minutes">90</length>
+    <icon src="https://tvprograma.0config.eu/poster/ekshan-do-kraya-na-sveta-ba-al-bogat-na-burite"/>
     <url>https://tvprograma.0config.eu/shows/ekshan-do-kraya-na-sveta-ba-al-bogat-na-burite/</url>
+    <episode-num system="imdb.com">title/tt1122761</episode-num>
+    <star-rating system="IMDb"><value>3.7/10</value></star-rating>
+    <star-rating system="TMDB"><value>4.0/10</value></star-rating>
   </programme>
   <programme start="20261227220000 +0200" stop="20261228000000 +0200" channel="btv-action">
     <title lang="bg">Такси 5</title>
@@ -46612,17 +46630,30 @@
   </programme>
   <programme start="20261226120000 +0200" stop="20261226140000 +0200" channel="btv-story">
     <title lang="bg">Кейти Форд: Животът е един</title>
+    <title>Katie Fforde - Du lebst nur einmal</title>
     <desc lang="bg">Режисьор: Хелмут Мецгер. В ролите: Саския Вестер, Бирте...</desc>
     <date>2021</date>
     <category lang="bg">Романтика</category>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Романс</category>
+    <icon src="https://tvprograma.0config.eu/poster/keyti-ford-zhivotat-e-edin"/>
     <url>https://tvprograma.0config.eu/shows/keyti-ford-zhivotat-e-edin/</url>
+    <star-rating system="TMDB"><value>5.0/10</value></star-rating>
   </programme>
   <programme start="20261226140000 +0200" stop="20261226160000 +0200" channel="btv-story">
     <title lang="bg">Нора Робъртс: Полунощ в стаята на сенките</title>
-    <desc lang="bg">Режисьор: Ралф Хемекер. В ролите: Джери О'Конъл, Лорън...</desc>
+    <title>Nora Roberts' Midnight Bayou</title>
+    <desc lang="bg">Новата собственичка на плантационно имение в Ню Орлиънс, за което се носи слух, че е обитавано от духове, разкрива шокираща тайна, пазена повече от 100 години.</desc>
     <date>2009</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Романс</category>
+    <category lang="bg">Телевизионен филм</category>
+    <length units="minutes">120</length>
+    <icon src="https://tvprograma.0config.eu/poster/nora-robarts-polunosht-v-stayata-na-senkite"/>
     <url>https://tvprograma.0config.eu/shows/nora-robarts-polunosht-v-stayata-na-senkite/</url>
+    <episode-num system="imdb.com">title/tt1320347</episode-num>
+    <star-rating system="IMDb"><value>5.7/10</value></star-rating>
+    <star-rating system="TMDB"><value>5.3/10</value></star-rating>
   </programme>
   <programme start="20261226160000 +0200" stop="20261226180000 +0200" channel="btv-story">
     <title lang="bg">Хванат за Коледа</title>
@@ -47108,10 +47139,18 @@
   </programme>
   <programme start="20261227230000 +0200" stop="20261228010000 +0200" channel="btv-story">
     <title lang="bg">Нора Робъртс: Как ангелите плачат</title>
-    <desc lang="bg">Режисьор: Марта Кулидж. В ролите: Британи Мърфи, Джейсън...</desc>
+    <title>Nora Roberts' Tribute</title>
+    <desc lang="bg">Бивша звезда дете купува къщата на баба си, за да я спаси от разруха, но надеждата ѝ за спокойствие скоро е помрачена от тревожни сънища за прочутата ѝ баба, починала в къщата преди повече от 30 години, както се предполага, от свръхдоза.</desc>
     <date>2009</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Телевизионен филм</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">88</length>
+    <icon src="https://tvprograma.0config.eu/poster/nora-robarts-kak-angelite-plachat"/>
     <url>https://tvprograma.0config.eu/shows/nora-robarts-kak-angelite-plachat/</url>
+    <episode-num system="imdb.com">title/tt1343115</episode-num>
+    <star-rating system="IMDb"><value>5.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>5.9/10</value></star-rating>
   </programme>
   <programme start="20261228010000 +0200" stop="20261228023500 +0200" channel="btv-story">
     <title lang="bg">Годината без Дядо Коледа</title>
@@ -76467,10 +76506,17 @@
   </programme>
   <programme start="20261221132000 +0200" stop="20261221145000 +0200" channel="cinemax">
     <title lang="bg">Великата прозявка в историята</title>
+    <title>خمیازهٔ بزرگ</title>
     <sub-title lang="bg">Драма, Иран</sub-title>
-    <desc lang="bg">Режисьор: Аляр Расти. В ролите: Мохамад Агебати,...</desc>
+    <desc lang="bg">Мъж сънува сандък със злато, който го чака в края на пещера. Възпрепятстван от религиозното си убеждение, че не му е позволено сам да тръгне да го търси, той привлича на помощ невярващ и двамата се отправят на дълго пътуване из Иран в търсене на чудо. Скоро търсенето на съкровището изкушава и хората, които срещат по пътя си. Алегоричният пробив на Алияр Расти превръща едно пътешествие в игра на криеница между вярата и човешката слабост.</desc>
     <date>2024</date>
+    <category lang="bg">Драма</category>
+    <length units="minutes">93</length>
+    <icon src="https://tvprograma.0config.eu/poster/velikata-prozyavka-v-istoriyata"/>
     <url>https://tvprograma.0config.eu/shows/velikata-prozyavka-v-istoriyata/</url>
+    <episode-num system="imdb.com">title/tt31016912</episode-num>
+    <star-rating system="IMDb"><value>5.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.7/10</value></star-rating>
   </programme>
   <programme start="20261221145000 +0200" stop="20261221162000 +0200" channel="cinemax">
     <title lang="bg">Последният евреин</title>
@@ -76571,10 +76617,19 @@
   </programme>
   <programme start="20261221234500 +0200" stop="20261222012000 +0200" channel="cinemax">
     <title lang="bg">Последната битка на Елън Коул</title>
-    <desc lang="bg">Режисьор: Дерек Лий. В ролите: Лин Шей, Лиз Карибел Сиера,...</desc>
+    <title>The Last Stand of Ellen Cole</title>
+    <desc lang="bg">Когато безскрупулен предприемач прибягва до крайни мерки, за да изгони опърничава наемателка, която пречи на новия му проект, той не взема предвид, че тази привидно безобидна възрастна жена е обучен убиец и ще направи всичко, за да защити любимия си дом.</desc>
     <date>2024</date>
+    <category lang="bg">Екшън</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Уестърн</category>
+    <length units="minutes">92</length>
+    <icon src="https://tvprograma.0config.eu/poster/poslednata-bitka-na-elan-koul"/>
     <url>https://tvprograma.0config.eu/shows/poslednata-bitka-na-elan-koul/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt15682498</episode-num>
+    <star-rating system="IMDb"><value>6.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.1/10</value></star-rating>
   </programme>
   <programme start="20261222012000 +0200" stop="20261222033000 +0200" channel="cinemax">
     <title lang="bg">Хронологията на водата</title>
@@ -76625,11 +76680,17 @@
   </programme>
   <programme start="20261222050500 +0200" stop="20261222070000 +0200" channel="cinemax">
     <title lang="bg">Португалската къща</title>
-    <desc lang="bg">Режисьор: Авелина Прат. В ролите: Маноло Соло,...</desc>
+    <title>Una quinta portuguesa</title>
+    <desc lang="bg">Изчезването на съпругата му оставя Фернандо, тих учител по география, напълно съсипан. Изгубил посоката си, той приема самоличността на друг мъж и става градинар в португалско имение. Там завързва неочаквано приятелство със собственика и навлиза в нов живот, който не е негов.</desc>
     <date>2025</date>
     <category lang="bg">Драма</category>
+    <length units="minutes">114</length>
+    <icon src="https://tvprograma.0config.eu/poster/portugalskata-kashta"/>
     <url>https://tvprograma.0config.eu/shows/portugalskata-kashta/</url>
     <country lang="bg">Испания</country>
+    <episode-num system="imdb.com">title/tt28090350</episode-num>
+    <star-rating system="IMDb"><value>6.9/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.6/10</value></star-rating>
   </programme>
   <programme start="20261222070000 +0200" stop="20261222083000 +0200" channel="cinemax">
     <title lang="bg">Последният евреин</title>
@@ -76890,11 +76951,18 @@
   </programme>
   <programme start="20261223051500 +0200" stop="20261223070000 +0200" channel="cinemax">
     <title lang="bg">Непознати земи</title>
-    <desc lang="bg">Режисьор: Елена Оксман. В ролите: Ейша Кейт Дилън,...</desc>
+    <title>Outerlands</title>
+    <desc lang="bg">Кас работи като детегледачка, сервитьор и продавач на парти наркотици, за да свързва двата края и да плаща за мъничкия си апартамент в Сан Франциско. След еднократна авантюра с колежката си Кали, по която си пада, Кас се съгласява да се грижи за 11-годишната ѝ дъщеря Ари, докато Кали е извън града. Но дните минават без вест от Кали, а между Кас и Ари се заражда близост, която връща Кас към трудното детство и болката, от която бяга.</desc>
     <date>2025</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Мистерия</category>
+    <length units="minutes">100</length>
+    <icon src="https://tvprograma.0config.eu/poster/nepoznati-zemi"/>
     <url>https://tvprograma.0config.eu/shows/nepoznati-zemi/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt35319790</episode-num>
+    <star-rating system="IMDb"><value>5.6/10</value></star-rating>
+    <star-rating system="TMDB"><value>3.2/10</value></star-rating>
   </programme>
   <programme start="20261223070000 +0200" stop="20261223083500 +0200" channel="cinemax">
     <title lang="bg">Ботанистът</title>
@@ -76994,11 +77062,17 @@
   </programme>
   <programme start="20261223154000 +0200" stop="20261223172000 +0200" channel="cinemax">
     <title lang="bg">Раждането</title>
-    <desc lang="bg">Режисьор: Пау Тейксидор. В ролите: София Милан,...</desc>
+    <title>Alumbramiento</title>
+    <desc lang="bg">Испания, 1982 г. Мариса решава да заведе дъщеря си в Мадрид, за да намери решение на проблема с нежеланата ѝ бременност. Лусия се озовава в Пенягранде – възпитателен дом за бременни тийнейджърки. Там тя завързва силни приятелства с другите момичета и научава ужасната истина, че още нероденото ѝ дете ще ѝ бъде отнето.</desc>
     <date>2024</date>
     <category lang="bg">Драма</category>
+    <length units="minutes">101</length>
+    <icon src="https://tvprograma.0config.eu/poster/razhdaneto"/>
     <url>https://tvprograma.0config.eu/shows/razhdaneto/</url>
     <country lang="bg">Испания</country>
+    <episode-num system="imdb.com">title/tt18969840</episode-num>
+    <star-rating system="IMDb"><value>5.8/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.6/10</value></star-rating>
   </programme>
   <programme start="20261223172000 +0200" stop="20261223190500 +0200" channel="cinemax">
     <title lang="bg">Радостта</title>
@@ -77127,19 +77201,32 @@
   </programme>
   <programme start="20261224051500 +0200" stop="20261224070000 +0200" channel="cinemax">
     <title lang="bg">Какво е да бъдеш нормален</title>
-    <desc lang="bg">Режисьор: Флориан Почлатко. В ролите: Луиза-Селин...</desc>
+    <title>How to Be Normal and the Oddness of the Other World</title>
+    <desc lang="bg">Току-що излязла от психиатрична болница, Пиа се връща да живее при родителите си, за да подреди живота си. Разкъсвана между нова работа, любовна мъка, психотропни лекарства и обществена стигма, тя се озовава в свят, в който всичко изглежда извън контрол.</desc>
     <date>2025</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">102</length>
+    <icon src="https://tvprograma.0config.eu/poster/kakvo-e-da-badesh-normalen"/>
     <url>https://tvprograma.0config.eu/shows/kakvo-e-da-badesh-normalen/</url>
     <country lang="bg">Австрия</country>
+    <episode-num system="imdb.com">title/tt31807192</episode-num>
+    <star-rating system="IMDb"><value>6.7/10</value></star-rating>
+    <star-rating system="TMDB"><value>4.2/10</value></star-rating>
   </programme>
   <programme start="20261224070000 +0200" stop="20261224084000 +0200" channel="cinemax">
     <title lang="bg">Раждането</title>
-    <desc lang="bg">Режисьор: Пау Тейксидор. В ролите: София Милан,...</desc>
+    <title>Alumbramiento</title>
+    <desc lang="bg">Испания, 1982 г. Мариса решава да заведе дъщеря си в Мадрид, за да намери решение на проблема с нежеланата ѝ бременност. Лусия се озовава в Пенягранде – възпитателен дом за бременни тийнейджърки. Там тя завързва силни приятелства с другите момичета и научава ужасната истина, че още нероденото ѝ дете ще ѝ бъде отнето.</desc>
     <date>2024</date>
     <category lang="bg">Драма</category>
+    <length units="minutes">101</length>
+    <icon src="https://tvprograma.0config.eu/poster/razhdaneto"/>
     <url>https://tvprograma.0config.eu/shows/razhdaneto/</url>
     <country lang="bg">Испания</country>
+    <episode-num system="imdb.com">title/tt18969840</episode-num>
+    <star-rating system="IMDb"><value>5.8/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.6/10</value></star-rating>
   </programme>
   <programme start="20261224084000 +0200" stop="20261224085500 +0200" channel="cinemax">
     <title lang="bg">Чистачка</title>
@@ -78375,11 +78462,17 @@
   </programme>
   <programme start="20261221051500 +0200" stop="20261221070000 +0200" channel="cinemax-2">
     <title lang="bg">Бляскав живот</title>
-    <desc lang="bg">Режисьор: Жоао Розеш. В ролите: Франсишко Мело,...</desc>
+    <title>A Vida Luminosa</title>
+    <desc lang="bg">Пролет е в Лисабон и Николау навършва 24 години, но не празнува. Той живее в дома на родителите си, заложник на неосъществената си мечта да стане музикант и измъчван от идеализирания образ на бившата си приятелка, която го е напуснала преди година и никога не се е върнала. Николау се чувства неспособен да продължи напред и да изгради собствен живот. Захваща се с различни временни работи до деня, в който открива, че майка му е също толкова неудовлетворена от живота, колкото и той. Николау е разтърсен, но не се пречупва.</desc>
     <date>2025</date>
     <category lang="bg">Драма</category>
+    <length units="minutes">106</length>
+    <icon src="https://tvprograma.0config.eu/poster/blyaskav-zhivot"/>
     <url>https://tvprograma.0config.eu/shows/blyaskav-zhivot/</url>
     <country lang="bg">Португалия</country>
+    <episode-num system="imdb.com">title/tt33424589</episode-num>
+    <star-rating system="IMDb"><value>6.0/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.2/10</value></star-rating>
   </programme>
   <programme start="20261221070000 +0200" stop="20261221085000 +0200" channel="cinemax-2">
     <title lang="bg">Черно куче</title>
@@ -78542,11 +78635,17 @@
   </programme>
   <programme start="20261222005000 +0200" stop="20261222030000 +0200" channel="cinemax-2">
     <title lang="bg">Обичай ме нежно</title>
-    <desc lang="bg">Режисьор: Анна Касенаве Камбе. В ролите: Вики...</desc>
+    <title>Love Me Tender</title>
+    <desc lang="bg">В края на лятото Клеманс казва на бившия си съпруг, че е имала връзки с жени. Животът ѝ се преобръща, когато той завежда дело, за да я лиши от родителските права над сина им. За Клеманс започва дългогодишна борба да защити правото си да бъде майка и жена, свободна да прави собствен избор.</desc>
     <date>2025</date>
     <category lang="bg">Драма</category>
+    <length units="minutes">134</length>
+    <icon src="https://tvprograma.0config.eu/poster/obichay-me-nezhno"/>
     <url>https://tvprograma.0config.eu/shows/obichay-me-nezhno/</url>
     <country lang="bg">Франция</country>
+    <episode-num system="imdb.com">title/tt35354686</episode-num>
+    <star-rating system="IMDb"><value>6.7/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.7/10</value></star-rating>
   </programme>
   <programme start="20261222030000 +0200" stop="20261222044500 +0200" channel="cinemax-2">
     <title lang="bg">Зима в Сокчо</title>
@@ -78770,11 +78869,20 @@
   </programme>
   <programme start="20261222213000 +0200" stop="20261222231000 +0200" channel="cinemax-2">
     <title lang="bg">Пупел от Коминения град: Заветната часовникова кула</title>
-    <desc lang="bg">Режисьор: Юсуке Хирота.</desc>
+    <title>映画 えんとつ町のプペル 〜約束の時計台〜</title>
+    <desc lang="bg">След като губи приятеля си Пупел, младият Любичи попада в тайнствен свят, където часовникът на една кула е спрял на 11:59. За да се върне у дома, той трябва да го пусне отново и да намери смелост да повярва отново.</desc>
     <date>2026</date>
     <category lang="bg">Анимация</category>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Фентъзи</category>
+    <category lang="bg">Приключение</category>
+    <length units="minutes">98</length>
+    <icon src="https://tvprograma.0config.eu/poster/pupel-ot-komineniya-grad-zavetnata-chasovnikova-kula"/>
     <url>https://tvprograma.0config.eu/shows/pupel-ot-komineniya-grad-zavetnata-chasovnikova-kula/</url>
     <country lang="bg">Япония</country>
+    <episode-num system="imdb.com">title/tt39371353</episode-num>
+    <star-rating system="IMDb"><value>6.6/10</value></star-rating>
+    <star-rating system="TMDB"><value>5.8/10</value></star-rating>
   </programme>
   <programme start="20261222231000 +0200" stop="20261223011000 +0200" channel="cinemax-2">
     <title lang="bg">Мейсун</title>
@@ -78928,11 +79036,20 @@
   </programme>
   <programme start="20261223141500 +0200" stop="20261223162000 +0200" channel="cinemax-2">
     <title lang="bg">Бандата на амазонките</title>
-    <desc lang="bg">Режисьор: Мелиса Дрижар. В ролите: Лина Худри,...</desc>
+    <title>Le Gang des Amazones</title>
+    <desc lang="bg">Началото на 90-те години в Южна Франция. Кати, Елен, Лоранс и Карол са най-добри приятелки от детството. Вече навършили двайсет години, те се сблъскват с трудности и ограничени възможности в слънчевия си малък роден град. Въпреки тежките обстоятелства запазват устойчивия си и жизнерадостен дух и се подкрепят през възходите и паденията на живота. Но животът им се променя драматично, когато Елен, самотна майка на три деца, внезапно получава известие, че социалните ѝ помощи са намалени, което застрашава способността ѝ да издържа семейството си. Съкрушени от тази несправедливост и чувствайки се безсилни пред обществените неравенства, петте жени са обзети от силно желание да променят хода на живота си. Те вземат шокиращото решение да оберат банка и скоро извършват поредица от все по-дръзки обири.</desc>
     <date>2025</date>
     <category lang="bg">Криминале</category>
+    <category lang="bg">Трилър</category>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Криминален</category>
+    <length units="minutes">126</length>
+    <icon src="https://tvprograma.0config.eu/poster/bandata-na-amazonkite"/>
     <url>https://tvprograma.0config.eu/shows/bandata-na-amazonkite/</url>
     <country lang="bg">Франция</country>
+    <episode-num system="imdb.com">title/tt34477899</episode-num>
+    <star-rating system="IMDb"><value>6.2/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.3/10</value></star-rating>
   </programme>
   <programme start="20261223162000 +0200" stop="20261223180000 +0200" channel="cinemax-2">
     <title lang="bg">Заедно, това е всичко</title>
@@ -79090,10 +79207,18 @@
   </programme>
   <programme start="20261224051500 +0200" stop="20261224070000 +0200" channel="cinemax-2">
     <title lang="bg">Откъдето идва вятърът</title>
+    <title>وين ياخذنا الريح</title>
     <sub-title lang="bg">Тунис</sub-title>
-    <desc lang="bg">Режисьор: Амер Гуелати. В ролите: Ея Белага, Слим Бакар,...</desc>
+    <desc lang="bg">Алиса, непокорна 19-годишна девойка, и нейният приятел Мехди – срамежлив и затворен 23-годишен младеж – използват въображението си, за да избягат от безперспективната си действителност. Когато научават за състезание в Южна Тунис, което може да им даде възможност да избягат истински, те решават да тръгнат на път въпреки препятствията.</desc>
     <date>2025</date>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">99</length>
+    <icon src="https://tvprograma.0config.eu/poster/otkadeto-idva-vyatarat"/>
     <url>https://tvprograma.0config.eu/shows/otkadeto-idva-vyatarat/</url>
+    <episode-num system="imdb.com">title/tt31392191</episode-num>
+    <star-rating system="IMDb"><value>6.8/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.6/10</value></star-rating>
   </programme>
   <programme start="20261224070000 +0200" stop="20261224083500 +0200" channel="cinemax-2">
     <title lang="bg">Заедно, това е всичко</title>
@@ -79212,11 +79337,19 @@
   </programme>
   <programme start="20261224161000 +0200" stop="20261224175500 +0200" channel="cinemax-2">
     <title lang="bg">Великата арка</title>
-    <desc lang="bg">Режисьор: Стефан Демустие. В ролите: Клаес...</desc>
+    <title>L'Inconnu de la Grande Arche</title>
+    <desc lang="bg">През 1982 г. френският президент Франсоа Митеран обявява международен архитектурен конкурс за най-амбициозния проект на своя мандат: Голямата арка в модерния парижки квартал Дефанс, разположена в съседство с Лувъра и Триумфалната арка. Въпреки всички трудности Ото фон Спрекелсен, датски архитект, печели конкурса. За една нощ този 53-годишен мъж, непознат във Франция, пристига в Париж и оглавява „фараонския“ проект. Монументът е замислен като въплъщение и символ на идеите на хуманизма, а не на военни победи. Спрекелсен възнамерява да построи Голямата арка точно както си я е представял, но идеите му скоро се сблъскват с реални ограничения и политически превратности.</desc>
     <date>2025</date>
     <category lang="bg">Биографичен</category>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Исторически</category>
+    <length units="minutes">104</length>
+    <icon src="https://tvprograma.0config.eu/poster/velikata-arka"/>
     <url>https://tvprograma.0config.eu/shows/velikata-arka/</url>
     <country lang="bg">Франция</country>
+    <episode-num system="imdb.com">title/tt32398150</episode-num>
+    <star-rating system="IMDb"><value>6.9/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.9/10</value></star-rating>
   </programme>
   <programme start="20261224175500 +0200" stop="20261224194000 +0200" channel="cinemax-2">
     <title lang="bg">Октомврийско небе</title>
@@ -79540,11 +79673,18 @@
   </programme>
   <programme start="20261225213000 +0200" stop="20261225231500 +0200" channel="cinemax-2">
     <title lang="bg">Нови пари</title>
+    <title>Uus raha</title>
     <sub-title lang="bg">Комедия, Естония</sub-title>
-    <desc lang="bg">Режисьор: Райн Рану. В ролите: Март...</desc>
+    <desc lang="bg">ИТ специалистът Таави и съпругата му Лийса, която е учителка, внезапно се изправят пред въпроса какво да правят, когато една сутрин в банковата им сметка се озовава абсурдно голяма сума – нито повече, нито по-малко от 50 милиона евро.</desc>
     <date>2025</date>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">100</length>
+    <icon src="https://tvprograma.0config.eu/poster/novi-pari"/>
     <url>https://tvprograma.0config.eu/shows/novi-pari/</url>
+    <episode-num system="imdb.com">title/tt37923632</episode-num>
     <premiere/>
+    <star-rating system="IMDb"><value>6.3/10</value></star-rating>
+    <star-rating system="TMDB"><value>4.3/10</value></star-rating>
   </programme>
   <programme start="20261225231500 +0200" stop="20261226011500 +0200" channel="cinemax-2">
     <title lang="bg">Беднякът милионер</title>
@@ -79607,11 +79747,18 @@
   </programme>
   <programme start="20261226041000 +0200" stop="20261226052500 +0200" channel="cinemax-2">
     <title lang="bg">Слънце никога повече</title>
-    <desc lang="bg">Режисьор: Давид Йованович. В ролите: Душан Йович,...</desc>
+    <title>Sunce nikad više</title>
+    <desc lang="bg">Вид, баща, изправен пред надвисналата заплаха от мина за желязна руда на няколко корпорации близо до дома му, открива сили и надежда благодарение на въображението на малкия си син, което преплита оптимизъм, приказки и мистицизъм с мрачната им действителност.</desc>
     <date>2024</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Фентъзи</category>
+    <length units="minutes">72</length>
+    <icon src="https://tvprograma.0config.eu/poster/slantse-nikoga-poveche"/>
     <url>https://tvprograma.0config.eu/shows/slantse-nikoga-poveche/</url>
     <country lang="bg">Сърбия</country>
+    <episode-num system="imdb.com">title/tt14557146</episode-num>
+    <star-rating system="IMDb"><value>6.2/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.0/10</value></star-rating>
   </programme>
   <programme start="20261226052500 +0200" stop="20261226070000 +0200" channel="cinemax-2">
     <title lang="bg">Малката обич</title>
@@ -79694,10 +79841,17 @@
   </programme>
   <programme start="20261226105500 +0200" stop="20261226124000 +0200" channel="cinemax-2">
     <title lang="bg">Нови пари</title>
+    <title>Uus raha</title>
     <sub-title lang="bg">Комедия, Естония</sub-title>
-    <desc lang="bg">Режисьор: Райн Рану. В ролите: Март Пиус, Стефи...</desc>
+    <desc lang="bg">ИТ специалистът Таави и съпругата му Лийса, която е учителка, внезапно се изправят пред въпроса какво да правят, когато една сутрин в банковата им сметка се озовава абсурдно голяма сума – нито повече, нито по-малко от 50 милиона евро.</desc>
     <date>2025</date>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">100</length>
+    <icon src="https://tvprograma.0config.eu/poster/novi-pari"/>
     <url>https://tvprograma.0config.eu/shows/novi-pari/</url>
+    <episode-num system="imdb.com">title/tt37923632</episode-num>
+    <star-rating system="IMDb"><value>6.3/10</value></star-rating>
+    <star-rating system="TMDB"><value>4.3/10</value></star-rating>
   </programme>
   <programme start="20261226124000 +0200" stop="20261226142000 +0200" channel="cinemax-2">
     <title lang="bg">Лош късмет</title>
@@ -79871,11 +80025,19 @@
   </programme>
   <programme start="20261227012000 +0200" stop="20261227030500 +0200" channel="cinemax-2">
     <title lang="bg">Великата арка</title>
-    <desc lang="bg">Режисьор: Стефан Демустие. В ролите: Клаес...</desc>
+    <title>L'Inconnu de la Grande Arche</title>
+    <desc lang="bg">През 1982 г. френският президент Франсоа Митеран обявява международен архитектурен конкурс за най-амбициозния проект на своя мандат: Голямата арка в модерния парижки квартал Дефанс, разположена в съседство с Лувъра и Триумфалната арка. Въпреки всички трудности Ото фон Спрекелсен, датски архитект, печели конкурса. За една нощ този 53-годишен мъж, непознат във Франция, пристига в Париж и оглавява „фараонския“ проект. Монументът е замислен като въплъщение и символ на идеите на хуманизма, а не на военни победи. Спрекелсен възнамерява да построи Голямата арка точно както си я е представял, но идеите му скоро се сблъскват с реални ограничения и политически превратности.</desc>
     <date>2025</date>
     <category lang="bg">Биографичен</category>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Исторически</category>
+    <length units="minutes">104</length>
+    <icon src="https://tvprograma.0config.eu/poster/velikata-arka"/>
     <url>https://tvprograma.0config.eu/shows/velikata-arka/</url>
     <country lang="bg">Франция</country>
+    <episode-num system="imdb.com">title/tt32398150</episode-num>
+    <star-rating system="IMDb"><value>6.9/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.9/10</value></star-rating>
   </programme>
   <programme start="20261227030500 +0200" stop="20261227043500 +0200" channel="cinemax-2">
     <title lang="bg">Пропадналият</title>
@@ -79970,11 +80132,19 @@
   </programme>
   <programme start="20261227130000 +0200" stop="20261227144500 +0200" channel="cinemax-2">
     <title lang="bg">Великата арка</title>
-    <desc lang="bg">Режисьор: Стефан Демустие. В ролите: Клаес...</desc>
+    <title>L'Inconnu de la Grande Arche</title>
+    <desc lang="bg">През 1982 г. френският президент Франсоа Митеран обявява международен архитектурен конкурс за най-амбициозния проект на своя мандат: Голямата арка в модерния парижки квартал Дефанс, разположена в съседство с Лувъра и Триумфалната арка. Въпреки всички трудности Ото фон Спрекелсен, датски архитект, печели конкурса. За една нощ този 53-годишен мъж, непознат във Франция, пристига в Париж и оглавява „фараонския“ проект. Монументът е замислен като въплъщение и символ на идеите на хуманизма, а не на военни победи. Спрекелсен възнамерява да построи Голямата арка точно както си я е представял, но идеите му скоро се сблъскват с реални ограничения и политически превратности.</desc>
     <date>2025</date>
     <category lang="bg">Биографичен</category>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Исторически</category>
+    <length units="minutes">104</length>
+    <icon src="https://tvprograma.0config.eu/poster/velikata-arka"/>
     <url>https://tvprograma.0config.eu/shows/velikata-arka/</url>
     <country lang="bg">Франция</country>
+    <episode-num system="imdb.com">title/tt32398150</episode-num>
+    <star-rating system="IMDb"><value>6.9/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.9/10</value></star-rating>
   </programme>
   <programme start="20261227144500 +0200" stop="20261227161000 +0200" channel="cinemax-2">
     <title lang="bg">Германия</title>
@@ -80080,11 +80250,19 @@
   </programme>
   <programme start="20261227233000 +0200" stop="20261228012000 +0200" channel="cinemax-2">
     <title lang="bg">Светлина, която никога не угасва</title>
-    <desc lang="bg">Режисьор: Лаури-Мати Парпей. В ролите: Самуел...</desc>
+    <title>Jossain on valo joka ei sammu</title>
+    <desc lang="bg">След нервен срив успешният класически флейтист Паули се завръща в малкия си роден град. Подновява връзката си със старата си съученичка Иирис и се увлича по експерименталната музика. Паули, който винаги се е стремял към съвършенство, е привлечен от нейната хаотична енергия и намира утеха в звуковите им експерименти.</desc>
     <date>2025</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Музика</category>
+    <length units="minutes">108</length>
+    <icon src="https://tvprograma.0config.eu/poster/svetlina-koyato-nikoga-ne-ugasva"/>
     <url>https://tvprograma.0config.eu/shows/svetlina-koyato-nikoga-ne-ugasva/</url>
     <country lang="bg">Финландия</country>
+    <episode-num system="imdb.com">title/tt28865633</episode-num>
+    <star-rating system="IMDb"><value>7.1/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.3/10</value></star-rating>
   </programme>
   <programme start="20261228012000 +0200" stop="20261228031500 +0200" channel="cinemax-2">
     <title lang="bg">Кьолн 75</title>
@@ -122590,11 +122768,19 @@
   </programme>
   <programme start="20261221163000 +0200" stop="20261221175500 +0200" channel="filmbox">
     <title lang="bg">Истинска усмивка</title>
-    <desc lang="bg">Режисьор: Хуан Райос. В ролите: Хуан Мануел...</desc>
+    <title>La sonrisa verdadera</title>
+    <desc lang="bg">Вълнуващата действителност на незрящо момче с аутизъм, което приема живота с усмивка.</desc>
     <date>2015</date>
     <category lang="bg">Семеен</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Документален</category>
+    <length units="minutes">82</length>
+    <icon src="https://tvprograma.0config.eu/poster/istinska-usmivka"/>
     <url>https://tvprograma.0config.eu/shows/istinska-usmivka/</url>
     <country lang="bg">Испания</country>
+    <episode-num system="imdb.com">title/tt4394452</episode-num>
+    <star-rating system="IMDb"><value>7.7/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.0/10</value></star-rating>
   </programme>
   <programme start="20261221175500 +0200" stop="20261221194000 +0200" channel="filmbox">
     <title lang="bg">Адът на 63-та</title>
@@ -135087,11 +135273,18 @@
   </programme>
   <programme start="20261221050000 +0200" stop="20261221070000 +0200" channel="hbo">
     <title lang="bg">Звукорежисьорът</title>
-    <desc lang="bg">Режисьор: Франк ван Пасел. В ролите: Джеф...</desc>
+    <title>Radioman</title>
+    <desc lang="bg">Май 1940 г. Докато Европа трепери на прага на войната, два живота се пресичат в легендарната брюкселска сграда „Флаже“, туптящото сърце на националното радио. Елза, млада актриса, която дебютира в радиотеатъра, среща Бере, талантлив звукорежисьор с вълшебен слух. Тя е очарована от разказването на истории, а той намира утеха в звука. Срещата им разпалва любов, която се осмелява да съществува отвъд надвисналата сянка на времето си.</desc>
     <date>2025</date>
     <category lang="bg">Исторически</category>
+    <category lang="bg">Драма</category>
+    <length units="minutes">118</length>
+    <icon src="https://tvprograma.0config.eu/poster/zvukorezhisyorat"/>
     <url>https://tvprograma.0config.eu/shows/zvukorezhisyorat/</url>
     <country lang="bg">Белгия</country>
+    <episode-num system="imdb.com">title/tt22872358</episode-num>
+    <star-rating system="IMDb"><value>6.8/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.6/10</value></star-rating>
   </programme>
   <programme start="20261221070000 +0200" stop="20261221083500 +0200" channel="hbo">
     <title lang="bg">Агент 00К9</title>
@@ -135359,10 +135552,19 @@
   </programme>
   <programme start="20261222022000 +0200" stop="20261222035000 +0200" channel="hbo">
     <title lang="bg">Сису 2: Пътят към отмъщението</title>
-    <desc lang="bg">Режисьор: Ялмари Хеландер. В ролите: Йорма Томила,...</desc>
+    <title>Sisu 2</title>
+    <desc lang="bg">Връщайки се в дома, където семейството му е било жестоко избито по време на войната, „човекът, който отказва да умре“ го разглобява, натоварва на камион и решава да го изгради отново на безопасно място в тяхна чест. Но когато командирът от Червената армия, убил семейството му, се завръща, решен да довърши започнатото, започва безмилостно и впечатляващо преследване през страната — битка на живот и смърт.</desc>
     <date>2025</date>
+    <category lang="bg">Екшън</category>
+    <category lang="bg">Военен</category>
+    <category lang="bg">Трилър</category>
+    <length units="minutes">89</length>
+    <icon src="https://tvprograma.0config.eu/poster/sisu-2-patyat-kam-otmashtenieto"/>
     <url>https://tvprograma.0config.eu/shows/sisu-2-patyat-kam-otmashtenieto/</url>
     <country lang="bg">Финландия</country>
+    <episode-num system="imdb.com">title/tt31844586</episode-num>
+    <star-rating system="IMDb"><value>6.7/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.3/10</value></star-rating>
   </programme>
   <programme start="20261222035000 +0200" stop="20261222054000 +0200" channel="hbo">
     <title lang="bg">Лабиринтът: Невъзможно бягство</title>
@@ -135730,11 +135932,18 @@
   </programme>
   <programme start="20261223070000 +0200" stop="20261223084500 +0200" channel="hbo">
     <title lang="bg">Лятно училище, 2001-ва</title>
-    <desc lang="bg">Режисьор: Дужан Дуонг. В ролите: Хоанг Ан Доан, До...</desc>
+    <title>Letní škola, 2001</title>
+    <desc lang="bg">Тийнейджър се завръща при семейството си след години раздяла, белязан от това, че е бил изпратен във Виетнам, докато по-малкият му брат е останал в Чехия. След събирането той се сблъсква с отчужден баща, майка, която отчаяно се опитва да поправи миналото, и брат, на когото му е трудно да споделя вниманието. Едно хаотично лято ги изправя пред предела на силите им, когато по-малкият брат пада от покрив. Сред недоразумения и неловки семейни отношения те разбират, че понякога изцелението започва, когато позволиш на пукнатините да се покажат.</desc>
     <date>2025</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Семеен</category>
+    <length units="minutes">103</length>
+    <icon src="https://tvprograma.0config.eu/poster/lyatno-uchilishte-2001-va"/>
     <url>https://tvprograma.0config.eu/shows/lyatno-uchilishte-2001-va/</url>
     <country lang="bg">Чехия</country>
+    <episode-num system="imdb.com">title/tt37534718</episode-num>
+    <star-rating system="IMDb"><value>6.8/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.6/10</value></star-rating>
   </programme>
   <programme start="20261223084500 +0200" stop="20261223091500 +0200" channel="hbo">
     <title lang="bg">В кадър</title>
@@ -135812,11 +136021,21 @@
   </programme>
   <programme start="20261223124500 +0200" stop="20261223142500 +0200" channel="hbo">
     <title lang="bg">Пазителят на дракони</title>
-    <desc lang="bg">Режисьор: Салвадор Симо.</desc>
+    <title>Guardiana de dragones (Dragonkeeper)</title>
+    <desc lang="bg">По едноименната книжна поредица, издавана и на български! Действието на Пазителя на дракони се развива през мрачен период на магическия и величествен Китай. Драконите, някогашни приятели и мъдри съюзници на хората, от години биват преследвани и затваряни в железни тъмници. В крепост в планинските райони невинно и жадуващо свобода сираче на име Пинг помага на последния жив дракон да избяга от плен и се присъединява към него в търсене на най-ценния му дар: последното драконово яйце, откраднато от зъл магьосник, който иска силата му, за да стане безсмъртен. Преследвани от армиите на императора, двамата се отправят на пътешествие из древен Китай, по време на което се учат да израстват: тя – от хилядолетната му мъдрост, а той – от детската й неопитност; и да се доверяват един на друг, за да победят страховития магьосник и да спасят драконовия род...</desc>
     <date>2024</date>
     <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Екшън</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Фентъзи</category>
+    <length units="minutes">99</length>
+    <icon src="https://tvprograma.0config.eu/poster/pazitelyat-na-drakoni"/>
     <url>https://tvprograma.0config.eu/shows/pazitelyat-na-drakoni/</url>
     <country lang="bg">Испания</country>
+    <episode-num system="imdb.com">title/tt7093904</episode-num>
+    <star-rating system="IMDb"><value>5.8/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.6/10</value></star-rating>
   </programme>
   <programme start="20261223142500 +0200" stop="20261223161000 +0200" channel="hbo">
     <title lang="bg">Ах. Колко. Забавно</title>
@@ -138282,11 +138501,17 @@
   </programme>
   <programme start="20261223134500 +0200" stop="20261223152000 +0200" channel="hbo-2">
     <title lang="bg">После ще видим</title>
-    <desc lang="bg">Режисьор: Джовани Калварузо. В ролите: Фабрицио...</desc>
+    <title>E poi si vede</title>
+    <desc lang="bg">Три къщи, трима младежи, една и съща цел: да спечелят конкурса за работа в правната служба на общината. Федерико, който е завършил право само за да угоди на баща си съветник, се надява на неговата препоръка. Фабрицио, юрист на хартия, но непрактикуващ, се опитва да премине поредния конкурс, а пред Лука всички врати винаги са били отворени. Мечтата на живота ще се сбъдне само за един от тях, докато събитията не поемат в неочаквана посока.</desc>
     <date>2025</date>
     <category lang="bg">Комедия</category>
+    <length units="minutes">97</length>
+    <icon src="https://tvprograma.0config.eu/poster/posle-shte-vidim"/>
     <url>https://tvprograma.0config.eu/shows/posle-shte-vidim/</url>
     <country lang="bg">Италия</country>
+    <episode-num system="imdb.com">title/tt31896244</episode-num>
+    <star-rating system="IMDb"><value>6.1/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.0/10</value></star-rating>
   </programme>
   <programme start="20261223152000 +0200" stop="20261223170500 +0200" channel="hbo-2">
     <title lang="bg">Фокус</title>
@@ -139700,10 +139925,19 @@
   </programme>
   <programme start="20261227125000 +0200" stop="20261227143000 +0200" channel="hbo-2">
     <title lang="bg">Съвършена душа</title>
-    <desc lang="bg">Режисьор: Алис Виал. В ролите: Магали Лепин Блондо,...</desc>
+    <title>L'Âme idéale</title>
+    <desc lang="bg">Елза е лекарка, която крие от света, че вижда мъртвите и може да им помогне да преминат отвъд. Убедена, че дарбата ѝ кара хората да я отхвърлят, тя се е отказала от любовта и се е посветила на работата си в самота. До деня, в който среща Оскар – мъртвец, който не знае, че е мъртъв...</desc>
     <date>2025</date>
+    <category lang="bg">Фентъзи</category>
+    <category lang="bg">Романс</category>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">98</length>
+    <icon src="https://tvprograma.0config.eu/poster/savarshena-dusha"/>
     <url>https://tvprograma.0config.eu/shows/savarshena-dusha/</url>
     <country lang="bg">Франция</country>
+    <episode-num system="imdb.com">title/tt35526093</episode-num>
+    <star-rating system="IMDb"><value>6.8/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.0/10</value></star-rating>
   </programme>
   <programme start="20261227143000 +0200" stop="20261227160500 +0200" channel="hbo-2">
     <title lang="bg">Елинор Велика</title>
@@ -140368,11 +140602,17 @@
   </programme>
   <programme start="20261221070000 +0200" stop="20261221084000 +0200" channel="hbo-3">
     <title lang="bg">Пожарите</title>
-    <desc lang="bg">Режисьор: Угла Хауксдотир. В ролите: Ингвар...</desc>
+    <title>Eldarnir</title>
+    <desc lang="bg">Изтъкнатата вулканоложка Анна Арнардотир е изправена пред две бедствия едновременно: вулканично изригване, което застрашава безопасността на столицата, и любовна афера, която може да разруши брака ѝ.</desc>
     <date>2025</date>
     <category lang="bg">Трилър</category>
+    <length units="minutes">105</length>
+    <icon src="https://tvprograma.0config.eu/poster/pozharite"/>
     <url>https://tvprograma.0config.eu/shows/pozharite/</url>
     <country lang="bg">Исландия</country>
+    <episode-num system="imdb.com">title/tt31272500</episode-num>
+    <star-rating system="IMDb"><value>5.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.1/10</value></star-rating>
   </programme>
   <programme start="20261221084000 +0200" stop="20261221101500 +0200" channel="hbo-3">
     <title lang="bg">Диджей Ахмет</title>
@@ -140835,10 +141075,19 @@
   </programme>
   <programme start="20261222070000 +0200" stop="20261222084000 +0200" channel="hbo-3">
     <title lang="bg">Съвършена душа</title>
-    <desc lang="bg">Режисьор: Алис Виал. В ролите: Магали Лепин Блондо,...</desc>
+    <title>L'Âme idéale</title>
+    <desc lang="bg">Елза е лекарка, която крие от света, че вижда мъртвите и може да им помогне да преминат отвъд. Убедена, че дарбата ѝ кара хората да я отхвърлят, тя се е отказала от любовта и се е посветила на работата си в самота. До деня, в който среща Оскар – мъртвец, който не знае, че е мъртъв...</desc>
     <date>2025</date>
+    <category lang="bg">Фентъзи</category>
+    <category lang="bg">Романс</category>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">98</length>
+    <icon src="https://tvprograma.0config.eu/poster/savarshena-dusha"/>
     <url>https://tvprograma.0config.eu/shows/savarshena-dusha/</url>
     <country lang="bg">Франция</country>
+    <episode-num system="imdb.com">title/tt35526093</episode-num>
+    <star-rating system="IMDb"><value>6.8/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.0/10</value></star-rating>
   </programme>
   <programme start="20261222084000 +0200" stop="20261222102500 +0200" channel="hbo-3">
     <title lang="bg">Четири писма за любовта</title>
@@ -143960,11 +144209,17 @@
   </programme>
   <programme start="20261228183000 +0200" stop="20261228200500 +0200" channel="hbo-3">
     <title lang="bg">После ще видим</title>
-    <desc lang="bg">Режисьор: Джовани Калварузо. В ролите: Фабрицио...</desc>
+    <title>E poi si vede</title>
+    <desc lang="bg">Три къщи, трима младежи, една и съща цел: да спечелят конкурса за работа в правната служба на общината. Федерико, който е завършил право само за да угоди на баща си съветник, се надява на неговата препоръка. Фабрицио, юрист на хартия, но непрактикуващ, се опитва да премине поредния конкурс, а пред Лука всички врати винаги са били отворени. Мечтата на живота ще се сбъдне само за един от тях, докато събитията не поемат в неочаквана посока.</desc>
     <date>2025</date>
     <category lang="bg">Комедия</category>
+    <length units="minutes">97</length>
+    <icon src="https://tvprograma.0config.eu/poster/posle-shte-vidim"/>
     <url>https://tvprograma.0config.eu/shows/posle-shte-vidim/</url>
     <country lang="bg">Италия</country>
+    <episode-num system="imdb.com">title/tt31896244</episode-num>
+    <star-rating system="IMDb"><value>6.1/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.0/10</value></star-rating>
   </programme>
   <programme start="20261228200500 +0200" stop="20261228220000 +0200" channel="hbo-3">
     <title lang="bg">Материалисти</title>
@@ -165370,10 +165625,16 @@
   </programme>
   <programme start="20261222055500 +0200" stop="20261222073000 +0200" channel="moviestar">
     <title lang="bg">Троли: Дом, сладък дом</title>
-    <desc lang="bg">Режисьор: Герт Ембрехтс. В ролите: Лео Вилемс, Олга...</desc>
+    <title>Trollie: Home Sweet Home</title>
+    <desc lang="bg">Десетгодишният Макс прекарва Коледа със семейството си в къщата на баба си Мими в планината. Мими му разказва истории за тролове, елфи и приказни създания. Макс вярва на историите ѝ и всичките му братовчеди му се подиграват. Един ден Макс се разхожда по замръзналото езеро, но ледът се пропуква и той пада в ледената вода. Спасява го трол.</desc>
     <date>2016</date>
     <category lang="bg">Семеен</category>
+    <category lang="bg">Фентъзи</category>
+    <icon src="https://tvprograma.0config.eu/poster/troli-dom-sladak-dom"/>
     <url>https://tvprograma.0config.eu/shows/troli-dom-sladak-dom/</url>
+    <episode-num system="imdb.com">title/tt6240850</episode-num>
+    <star-rating system="IMDb"><value>5.6/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.2/10</value></star-rating>
   </programme>
   <programme start="20261222073000 +0200" stop="20261222091000 +0200" channel="moviestar">
     <title lang="bg">Всичко, което искам за Коледа: Вълшебната машина на времето</title>
@@ -166086,10 +166347,18 @@
   </programme>
   <programme start="20261224180500 +0200" stop="20261224195500 +0200" channel="moviestar">
     <title lang="bg">Кoледaтa нa Тoмaс Кинкейд</title>
-    <desc lang="bg">Режисьор: Майкъл Кампъс. В ролите: Джаред Падалеки, Марша...</desc>
+    <title>Christmas Cottage</title>
+    <desc lang="bg">Когато коледата се нуждае от чудо, той ще го нарисува. Том и брат му се връщат в родния град за празниците. Момчетата откриват, че майка им е на път да загуби къщата, в която живее. За да й помогнат, те решават да се хванат на работа.</desc>
     <date>2008</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Романс</category>
+    <category lang="bg">Семеен</category>
+    <length units="minutes">109</length>
+    <icon src="https://tvprograma.0config.eu/poster/koledata-na-tomas-kinkeyd"/>
     <url>https://tvprograma.0config.eu/shows/koledata-na-tomas-kinkeyd/</url>
+    <episode-num system="imdb.com">title/tt0999872</episode-num>
+    <star-rating system="IMDb"><value>6.3/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.3/10</value></star-rating>
   </programme>
   <programme start="20261224195500 +0200" stop="20261224215500 +0200" channel="moviestar">
     <title lang="bg">Весела Коледа</title>
@@ -166284,10 +166553,19 @@
   </programme>
   <programme start="20261225100500 +0200" stop="20261225114000 +0200" channel="moviestar">
     <title lang="bg">Изгубено писмо</title>
-    <desc lang="bg">Режисьор: Линда-Лиса Хейтър. В ролите: Ерик Мейбиъс,...</desc>
+    <title>Signed, Sealed, Delivered: The Vows We Have Made</title>
+    <desc lang="bg">Докато Шейн и Оливър се подготвят за сватбата си, екипът помага на болно момче да се събере отново с изгубен приятел. Нов служител може да даде отговора, от който Рита и Норман се нуждаят, за да създадат семейство.</desc>
     <date>2021</date>
     <category lang="bg">Комедия</category>
+    <category lang="bg">Телевизионен филм</category>
+    <category lang="bg">Романс</category>
+    <category lang="bg">Мистерия</category>
+    <length units="minutes">84</length>
+    <icon src="https://tvprograma.0config.eu/poster/izgubeno-pismo"/>
     <url>https://tvprograma.0config.eu/shows/izgubeno-pismo/</url>
+    <episode-num system="imdb.com">title/tt15214870</episode-num>
+    <star-rating system="IMDb"><value>8.0/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.1/10</value></star-rating>
   </programme>
   <programme start="20261225114000 +0200" stop="20261225132000 +0200" channel="moviestar">
     <title lang="bg">Ледени момичета</title>
@@ -167330,10 +167608,18 @@
   </programme>
   <programme start="20261228194000 +0200" stop="20261228211500 +0200" channel="moviestar">
     <title lang="bg">Вайпър: Специален отряд</title>
-    <desc lang="bg">Режисьор: Марк Фърми. В ролите: Джонатан Рис Майърс, Питър...</desc>
+    <title>Viper</title>
+    <desc lang="bg">След ядрена катастрофа елитен отряд войници е изпратен в обречена зона, за да унищожи лаборатория за биологични оръжия.</desc>
     <date>2026</date>
     <category lang="bg">Екшън</category>
+    <category lang="bg">Научна-фантастика</category>
+    <category lang="bg">Трилър</category>
+    <length units="minutes">87</length>
+    <icon src="https://tvprograma.0config.eu/poster/vaypar-spetsialen-otryad"/>
     <url>https://tvprograma.0config.eu/shows/vaypar-spetsialen-otryad/</url>
+    <episode-num system="imdb.com">title/tt32083365</episode-num>
+    <star-rating system="IMDb"><value>6.3/10</value></star-rating>
+    <star-rating system="TMDB"><value>5.3/10</value></star-rating>
   </programme>
   <programme start="20261228211500 +0200" stop="20261228230000 +0200" channel="moviestar">
     <title lang="bg">Мисия Вавилон</title>
@@ -202813,11 +203099,18 @@
   </programme>
   <programme start="20261226000000 +0200" stop="20261226020000 +0200" channel="nostalgia">
     <title lang="bg">Официалната версия</title>
-    <desc lang="bg">Режисьор: Луис Пуенсо. В ролите: Норма Алеандро,...</desc>
+    <title>La historia oficial</title>
+    <desc lang="bg">Буенос Айрес, Аржентина, 1983 г. В последните бурни дни на военната диктатура Алисия, гимназиална учителка по история, започва да задава неудобни въпроси за тъмното минало около произхода на осиновената си дъщеря Габи.</desc>
     <date>1985</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Исторически</category>
+    <length units="minutes">112</length>
+    <icon src="https://tvprograma.0config.eu/poster/ofitsialnata-versiya"/>
     <url>https://tvprograma.0config.eu/shows/ofitsialnata-versiya/</url>
     <country lang="bg">Аржентина</country>
+    <episode-num system="imdb.com">title/tt0089276</episode-num>
+    <star-rating system="IMDb"><value>7.7/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.5/10</value></star-rating>
   </programme>
   <programme start="20261226020000 +0200" stop="20261226040000 +0200" channel="nostalgia">
     <title lang="bg">Могъщата Афродита</title>
@@ -232509,8 +232802,16 @@
   </programme>
   <programme start="20261225080000 +0200" stop="20261225090000 +0200" channel="the-world">
     <title lang="bg">Арктика</title>
-    <desc lang="bg">Поемете на пътешествие из Арктика - чудноват и красив свят на ледници,...</desc>
+    <title>Arctic: Our Frozen Planet</title>
+    <desc lang="bg">На самия връх на земното кълбо се простира величествено ледено царство. Но външността лъже... Това място не е застинало във времето. То е динамична екосистема и от хиляди години коренните му жители и дивите животни намират начини да оцеляват и да живеят в хармония с тези сурови условия.</desc>
+    <date>2023</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">42</length>
+    <icon src="https://tvprograma.0config.eu/poster/arktika"/>
     <url>https://tvprograma.0config.eu/shows/arktika/</url>
+    <episode-num system="imdb.com">title/tt27426092</episode-num>
+    <star-rating system="IMDb"><value>8.0/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.0/10</value></star-rating>
   </programme>
   <programme start="20261225090000 +0200" stop="20261225094500 +0200" channel="the-world">
     <title lang="bg">Диви приключения: Китове</title>
@@ -243035,10 +243336,16 @@
   </programme>
   <programme start="20261224032000 +0200" stop="20261224043000 +0200" channel="viasat-history">
     <title lang="bg">Гробниците на египетските жрици</title>
-    <desc lang="bg">Режисьор: Катерина Турони. В ролите: Жанет Робинсън. Египетски...</desc>
+    <title>Tombs of Egyptian Priestesses</title>
+    <desc lang="bg">Екип археолози открива неизвестен досега некропол, който разкрива времето, когато Египет е бил управляван от принцеси, известни като Божиите съпруги на Амон.</desc>
     <date>2024</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">54</length>
+    <icon src="https://tvprograma.0config.eu/poster/grobnitsite-na-egipetskite-zhritsi"/>
     <url>https://tvprograma.0config.eu/shows/grobnitsite-na-egipetskite-zhritsi/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt35514295</episode-num>
+    <star-rating system="IMDb"><value>7.1/10</value></star-rating>
   </programme>
   <programme start="20261224043000 +0200" stop="20261224053500 +0200" channel="viasat-history">
     <title lang="bg">Долината на царете: Откриване на тайна гробница</title>
@@ -243386,10 +243693,16 @@
   </programme>
   <programme start="20261226002000 +0200" stop="20261226013000 +0200" channel="viasat-history">
     <title lang="bg">Гробниците на египетските жрици</title>
-    <desc lang="bg">Режисьор: Катерина Турони. В ролите: Жанет Робинсън. Египетски...</desc>
+    <title>Tombs of Egyptian Priestesses</title>
+    <desc lang="bg">Екип археолози открива неизвестен досега некропол, който разкрива времето, когато Египет е бил управляван от принцеси, известни като Божиите съпруги на Амон.</desc>
     <date>2024</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">54</length>
+    <icon src="https://tvprograma.0config.eu/poster/grobnitsite-na-egipetskite-zhritsi"/>
     <url>https://tvprograma.0config.eu/shows/grobnitsite-na-egipetskite-zhritsi/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt35514295</episode-num>
+    <star-rating system="IMDb"><value>7.1/10</value></star-rating>
   </programme>
   <programme start="20261226013000 +0200" stop="20261226022500 +0200" channel="viasat-history">
     <title lang="bg">Древна справедливост</title>
@@ -243584,10 +243897,16 @@
   </programme>
   <programme start="20261227035000 +0200" stop="20261227045500 +0200" channel="viasat-history">
     <title lang="bg">Гробниците на египетските жрици</title>
-    <desc lang="bg">Режисьор: Катерина Турони. В ролите: Жанет Робинсън. Египетски...</desc>
+    <title>Tombs of Egyptian Priestesses</title>
+    <desc lang="bg">Екип археолози открива неизвестен досега некропол, който разкрива времето, когато Египет е бил управляван от принцеси, известни като Божиите съпруги на Амон.</desc>
     <date>2024</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">54</length>
+    <icon src="https://tvprograma.0config.eu/poster/grobnitsite-na-egipetskite-zhritsi"/>
     <url>https://tvprograma.0config.eu/shows/grobnitsite-na-egipetskite-zhritsi/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt35514295</episode-num>
+    <star-rating system="IMDb"><value>7.1/10</value></star-rating>
   </programme>
   <programme start="20261227045500 +0200" stop="20261227060500 +0200" channel="viasat-history">
     <title lang="bg">Статуята на свободата</title>
@@ -246459,10 +246778,17 @@
   </programme>
   <programme start="20261222092500 +0200" stop="20261222102500 +0200" channel="viasat-nature">
     <title lang="bg">Арктика</title>
-    <desc lang="bg">Режисьор: Рейчъл Скот. В ролите: Benedict...</desc>
+    <title>Arctic: Our Frozen Planet</title>
+    <desc lang="bg">На самия връх на земното кълбо се простира величествено ледено царство. Но външността лъже... Това място не е застинало във времето. То е динамична екосистема и от хиляди години коренните му жители и дивите животни намират начини да оцеляват и да живеят в хармония с тези сурови условия.</desc>
     <date>2023</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">42</length>
+    <icon src="https://tvprograma.0config.eu/poster/arktika"/>
     <url>https://tvprograma.0config.eu/shows/arktika/</url>
     <country lang="bg">Обединено кралство</country>
+    <episode-num system="imdb.com">title/tt27426092</episode-num>
+    <star-rating system="IMDb"><value>8.0/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.0/10</value></star-rating>
   </programme>
   <programme start="20261222102500 +0200" stop="20261222113500 +0200" channel="viasat-nature">
     <title lang="bg">Атънбъро и чудото на яйцата</title>
@@ -247886,10 +248212,17 @@
   </programme>
   <programme start="20261226215000 +0200" stop="20261226224500 +0200" channel="viasat-nature">
     <title lang="bg">Арктика</title>
-    <desc lang="bg">Режисьор: Рейчъл Скот. В ролите: Benedict...</desc>
+    <title>Arctic: Our Frozen Planet</title>
+    <desc lang="bg">На самия връх на земното кълбо се простира величествено ледено царство. Но външността лъже... Това място не е застинало във времето. То е динамична екосистема и от хиляди години коренните му жители и дивите животни намират начини да оцеляват и да живеят в хармония с тези сурови условия.</desc>
     <date>2023</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">42</length>
+    <icon src="https://tvprograma.0config.eu/poster/arktika"/>
     <url>https://tvprograma.0config.eu/shows/arktika/</url>
     <country lang="bg">Обединено кралство</country>
+    <episode-num system="imdb.com">title/tt27426092</episode-num>
+    <star-rating system="IMDb"><value>8.0/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.0/10</value></star-rating>
   </programme>
   <programme start="20261226224500 +0200" stop="20261227000000 +0200" channel="viasat-nature">
     <title lang="bg">Шпионин в снега</title>
@@ -248000,10 +248333,17 @@
   </programme>
   <programme start="20261227090500 +0200" stop="20261227100500 +0200" channel="viasat-nature">
     <title lang="bg">Арктика</title>
-    <desc lang="bg">Режисьор: Рейчъл Скот. В ролите: Benedict...</desc>
+    <title>Arctic: Our Frozen Planet</title>
+    <desc lang="bg">На самия връх на земното кълбо се простира величествено ледено царство. Но външността лъже... Това място не е застинало във времето. То е динамична екосистема и от хиляди години коренните му жители и дивите животни намират начини да оцеляват и да живеят в хармония с тези сурови условия.</desc>
     <date>2023</date>
+    <category lang="bg">Документален</category>
+    <length units="minutes">42</length>
+    <icon src="https://tvprograma.0config.eu/poster/arktika"/>
     <url>https://tvprograma.0config.eu/shows/arktika/</url>
     <country lang="bg">Обединено кралство</country>
+    <episode-num system="imdb.com">title/tt27426092</episode-num>
+    <star-rating system="IMDb"><value>8.0/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.0/10</value></star-rating>
   </programme>
   <programme start="20261227100500 +0200" stop="20261227110500 +0200" channel="viasat-nature">
     <title lang="bg">Тайният свят на звуците с Дейвид Атънбъроу</title>
