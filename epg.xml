@@ -34173,8 +34173,8 @@
     <title lang="bg">Пътуване около света</title>
     <desc lang="bg">документална поредица.</desc>
     <url>https://tvprograma.0config.eu/shows/patuvane-okolo-sveta/</url>
-    <episode-num system="xmltv_ns">.8.</episode-num>
-    <episode-num system="onscreen">E09</episode-num>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+    <episode-num system="onscreen">S01E09</episode-num>
   </programme>
   <programme start="20261227180000 +0200" stop="20261227200000 +0200" channel="btv-action">
     <title lang="bg">Най-добрият американски нинджа</title>
