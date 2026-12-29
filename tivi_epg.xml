@@ -24575,7 +24575,9 @@
   </programme>
   <programme start="20270104133000 +0200" stop="20270104140000 +0200" channel="tivi.29">
     <title lang="bg">Една различна Италия 2</title>
+    <desc lang="bg">Традиции и приемственост, история и култура, природа, музика, архитектура, мода, бижута, вино, кожи, дизайн, кулинария, инструменти и загадки в пътешествие от "Една различна Италия".</desc>
     <date>2024</date>
+    <icon src="https://tvprograma.eu/image/edna-razlichna-italiya-2" />
     <url>https://tvprograma.eu/shows/edna-razlichna-italiya-2/</url>
     <country lang="bg">Италия</country>
     <episode-num system="xmltv_ns">0.0.</episode-num>
