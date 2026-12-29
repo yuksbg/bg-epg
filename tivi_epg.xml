@@ -6172,11 +6172,21 @@
     <url>https://tvprograma.eu/shows/update/</url>
     <previously-shown />
   </programme>
-  <programme start="20270104053000 +0200" channel="tivi.24">
+  <programme start="20270104053000 +0200" stop="20270104220000 +0200" channel="tivi.24">
     <title lang="bg">Бизнес старт</title>
     <desc lang="bg">най-доброто от седмицата. Всеки делничен ден 07:30 до 9:00...</desc>
     <url>https://tvprograma.eu/shows/biznes-start/</url>
     <previously-shown />
+  </programme>
+  <programme start="20270104220000 +0200" stop="20270104230000 +0200" channel="tivi.24">
+    <title lang="bg">Цитати на седмицата</title>
+    <url>https://tvprograma.eu/shows/tsitati-na-sedmitsata/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104230000 +0200" channel="tivi.24">
+    <title lang="bg">Вяра във финансите</title>
+    <desc lang="bg">док. поредица на Bloomberg</desc>
+    <url>https://tvprograma.eu/shows/vyara-vav-finansite/</url>
   </programme>
   <programme start="20261228000000 +0200" stop="20261228003000 +0200" channel="tivi.25">
     <title lang="bg">Паранормални случаи в Уелингтън</title>
@@ -20072,6 +20082,8 @@
   </programme>
   <programme start="20261231221500 +0200" stop="20261231235000 +0200" channel="tivi.28">
     <title lang="bg">Новогодишен експрес</title>
+    <desc lang="bg">Празнична новогодишна програма с участието на най-обичаните български поп-звезди от три поколения, танцови формации, инструменталисти и др. .</desc>
+    <icon src="https://tvprograma.eu/image/novogodishen-ekspres" />
     <url>https://tvprograma.eu/shows/novogodishen-ekspres/</url>
   </programme>
   <programme start="20261231235000 +0200" stop="20270101000500 +0200" channel="tivi.28">
@@ -20080,6 +20092,8 @@
   </programme>
   <programme start="20270101000500 +0200" stop="20270101004500 +0200" channel="tivi.28">
     <title lang="bg">Новогодишен експрес</title>
+    <desc lang="bg">Празнична новогодишна програма с участието на най-обичаните български поп-звезди от три поколения, танцови формации, инструменталисти и др. .</desc>
+    <icon src="https://tvprograma.eu/image/novogodishen-ekspres" />
     <url>https://tvprograma.eu/shows/novogodishen-ekspres/</url>
   </programme>
   <programme start="20270101004500 +0200" stop="20270101021500 +0200" channel="tivi.28">
@@ -20286,7 +20300,8 @@
   </programme>
   <programme start="20270101203000 +0200" stop="20270101223000 +0200" channel="tivi.28">
     <title lang="bg">Новогодишен експрес</title>
-    <desc lang="bg">празникът продължава</desc>
+    <desc lang="bg">Празнична новогодишна програма с участието на най-обичаните български поп-звезди от три поколения, танцови формации, инструменталисти и др. .</desc>
+    <icon src="https://tvprograma.eu/image/novogodishen-ekspres" />
     <url>https://tvprograma.eu/shows/novogodishen-ekspres/</url>
   </programme>
   <programme start="20270101223000 +0200" stop="20270101233000 +0200" channel="tivi.28">
@@ -20589,6 +20604,8 @@
   </programme>
   <programme start="20270102173000 +0200" stop="20270102195000 +0200" channel="tivi.28">
     <title lang="bg">Новогодишен експрес</title>
+    <desc lang="bg">Празнична новогодишна програма с участието на най-обичаните български поп-звезди от три поколения, танцови формации, инструменталисти и др. .</desc>
+    <icon src="https://tvprograma.eu/image/novogodishen-ekspres" />
     <url>https://tvprograma.eu/shows/novogodishen-ekspres/</url>
     <previously-shown />
   </programme>
@@ -23728,7 +23745,8 @@
   </programme>
   <programme start="20270103124500 +0200" stop="20270103144500 +0200" channel="tivi.29">
     <title lang="bg">Новогодишен експрес</title>
-    <desc lang="bg">празникът продължава</desc>
+    <desc lang="bg">Празнична новогодишна програма с участието на най-обичаните български поп-звезди от три поколения, танцови формации, инструменталисти и др. .</desc>
+    <icon src="https://tvprograma.eu/image/novogodishen-ekspres" />
     <url>https://tvprograma.eu/shows/novogodishen-ekspres/</url>
   </programme>
   <programme start="20270103144500 +0200" stop="20270103153000 +0200" channel="tivi.29">
@@ -25327,6 +25345,14 @@
   <programme start="20270104220000 +0200" stop="20270104230000 +0200" channel="tivi.30">
     <title lang="bg">Шетланд 5</title>
     <desc lang="bg">Създаден по романите на награждавания криминален писател Ан Кливс, Шетланд проследява детектив Джими Перес и неговия екип, докато разследват престъпления в тясно свързаната островна общност. В тази изолирана и понякога враждебна среда, екипът трябва да разчита на уникално изобретателен стил на полицейска работа.</desc>
+    <credits>
+      <actor role="DI Alison 'Tosh' McIntosh">Alison O'Donnell</actor>
+      <actor role="DC Sandy Wilson">Steven Robertson</actor>
+      <actor role="Sgt Billy McCabe">Lewis Howden</actor>
+      <actor role="DI Jimmy Perez">Douglas Henshall</actor>
+      <actor role="Cora McLean">Anne Kidd</actor>
+      <actor role="Cassie Perez">Erin Armstrong</actor>
+    </credits>
     <date>2019</date>
     <category lang="bg">Сериал</category>
     <category lang="bg">Криминален</category>
@@ -26533,6 +26559,8 @@
   </programme>
   <programme start="20261231221500 +0200" stop="20261231235000 +0200" channel="tivi.31">
     <title lang="bg">Новогодишен експрес</title>
+    <desc lang="bg">Празнична новогодишна програма с участието на най-обичаните български поп-звезди от три поколения, танцови формации, инструменталисти и др. .</desc>
+    <icon src="https://tvprograma.eu/image/novogodishen-ekspres" />
     <url>https://tvprograma.eu/shows/novogodishen-ekspres/</url>
   </programme>
   <programme start="20261231235000 +0200" stop="20270101000500 +0200" channel="tivi.31">
@@ -26541,6 +26569,8 @@
   </programme>
   <programme start="20270101000500 +0200" stop="20270101004500 +0200" channel="tivi.31">
     <title lang="bg">Новогодишен експрес</title>
+    <desc lang="bg">Празнична новогодишна програма с участието на най-обичаните български поп-звезди от три поколения, танцови формации, инструменталисти и др. .</desc>
+    <icon src="https://tvprograma.eu/image/novogodishen-ekspres" />
     <url>https://tvprograma.eu/shows/novogodishen-ekspres/</url>
   </programme>
   <programme start="20270101004500 +0200" stop="20270101025000 +0200" channel="tivi.31">
@@ -26759,7 +26789,8 @@
   </programme>
   <programme start="20270101203000 +0200" stop="20270101223000 +0200" channel="tivi.31">
     <title lang="bg">Новогодишен експрес</title>
-    <desc lang="bg">празникът продължава</desc>
+    <desc lang="bg">Празнична новогодишна програма с участието на най-обичаните български поп-звезди от три поколения, танцови формации, инструменталисти и др. .</desc>
+    <icon src="https://tvprograma.eu/image/novogodishen-ekspres" />
     <url>https://tvprograma.eu/shows/novogodishen-ekspres/</url>
   </programme>
   <programme start="20270101223000 +0200" stop="20270102001500 +0200" channel="tivi.31">
@@ -27056,6 +27087,8 @@
   </programme>
   <programme start="20270102174000 +0200" stop="20270102195000 +0200" channel="tivi.31">
     <title lang="bg">Новогодишен експрес</title>
+    <desc lang="bg">Празнична новогодишна програма с участието на най-обичаните български поп-звезди от три поколения, танцови формации, инструменталисти и др. .</desc>
+    <icon src="https://tvprograma.eu/image/novogodishen-ekspres" />
     <url>https://tvprograma.eu/shows/novogodishen-ekspres/</url>
   </programme>
   <programme start="20270102195000 +0200" stop="20270102200000 +0200" channel="tivi.31">
@@ -27739,6 +27772,14 @@
   <programme start="20270104232500 +0200" channel="tivi.31">
     <title lang="bg">Колизеум</title>
     <desc lang="bg">Поредицата пресъздава възхода и падението на Римската империя през призмата на една от най-вълнуващите и жестоки арени в историята на човечеството – Колизеума. От суровата истина за живота на гладиатора като роб воин до удивителните начини, по които римските императори използват огромния амфитеатър, за да демонстрират абсолютната си власт, „Колизеум“ предлага уникален и личен поглед към най-емблематичната империя в историята. Обхващайки няколкостотин години, поредицата се развива хронологично – от невероятния ден на откриването на арената до последните игри, проведени на нея.</desc>
+    <credits>
+      <actor role="Oxyntas">Odimegwu Okoye</actor>
+      <actor role="Memmius">Archie Rowell</actor>
+      <actor role="Mevia">Carlotta De Gregori</actor>
+      <actor role="Mevia">Tamsin</actor>
+      <actor role="Centurion">Soufiane El Khalidy</actor>
+      <actor role="Carpophorus">Vinny Moli</actor>
+    </credits>
     <date>2022</date>
     <category lang="bg">Екшън и приключение</category>
     <category lang="bg">Драма</category>
@@ -48264,6 +48305,14 @@
     <title lang="bg">Разследване на самолетни катастрофи: Специален доклад</title>
     <sub-title lang="bg">Смъртоносно разсейване</sub-title>
     <desc lang="bg">В този специален сезон на „Разследване на самолетни катастрофи“ всеки епизод разглежда няколко авиационни произшествия, между които се откриват прилики. Сред тях са двигатели, отделили се от самолетите по време на полет, несработени двойки пилоти, довели до смъртоносни катастрофи, и импровизирани кацания с трагични последици.</desc>
+    <credits>
+      <actor role="Self - Narrator (voice)">Jonathan Aris</actor>
+      <actor role="USAF Technician - 2006 (segment: USAF B-2 Bomber)">Keanu Lee Nunes</actor>
+      <actor role="Major Link (segment &quot;USAF B-2 Bomber&quot;)">Jamie Champagne</actor>
+      <actor role="USAF Investigator Carpenter (segment &quot;USAF B-2 Bomber&quot;)">Steve Cumyn</actor>
+      <actor role="USAF Engineer (segment &quot;USAF B-2 Bomber&quot;)">Edsson Morales</actor>
+      <actor role="Mission Commander Grieve (segment &quot;USAF B-2 Bomber&quot;)">Brendan J. Rowland</actor>
+    </credits>
     <date>2018</date>
     <category lang="bg">Наука</category>
     <category lang="bg">Документален</category>
@@ -55595,6 +55644,11 @@
   <programme start="20270104000000 +0200" stop="20270104010000 +0200" channel="tivi.50">
     <title lang="bg">Секачи на големи дървета</title>
     <desc lang="bg">Проследява опасната работа на дървосекача и собственик на дъскорезница Кевин Уенстоб, който заедно с екипа си стига до крайности, за да запази семейната дъскорезница и начина си на живот.</desc>
+    <credits>
+      <actor role="Self">Kevin Wenstob</actor>
+      <actor role="Self">Колман Уилнър</actor>
+      <actor role="Self">Sarah Fleming</actor>
+    </credits>
     <date>2020</date>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/sekachi-na-golemi-darveta" />
@@ -55612,6 +55666,11 @@
   <programme start="20270104010000 +0200" stop="20270104020000 +0200" channel="tivi.50">
     <title lang="bg">Секачи на големи дървета</title>
     <desc lang="bg">Проследява опасната работа на дървосекача и собственик на дъскорезница Кевин Уенстоб, който заедно с екипа си стига до крайности, за да запази семейната дъскорезница и начина си на живот.</desc>
+    <credits>
+      <actor role="Self">Kevin Wenstob</actor>
+      <actor role="Self">Колман Уилнър</actor>
+      <actor role="Self">Sarah Fleming</actor>
+    </credits>
     <date>2020</date>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/sekachi-na-golemi-darveta" />
@@ -55629,6 +55688,11 @@
   <programme start="20270104020000 +0200" stop="20270104025500 +0200" channel="tivi.50">
     <title lang="bg">Секачи на големи дървета</title>
     <desc lang="bg">Проследява опасната работа на дървосекача и собственик на дъскорезница Кевин Уенстоб, който заедно с екипа си стига до крайности, за да запази семейната дъскорезница и начина си на живот.</desc>
+    <credits>
+      <actor role="Self">Kevin Wenstob</actor>
+      <actor role="Self">Колман Уилнър</actor>
+      <actor role="Self">Sarah Fleming</actor>
+    </credits>
     <date>2020</date>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/sekachi-na-golemi-darveta" />
@@ -55646,6 +55710,11 @@
   <programme start="20270104025500 +0200" stop="20270104035500 +0200" channel="tivi.50">
     <title lang="bg">Секачи на големи дървета</title>
     <desc lang="bg">Проследява опасната работа на дървосекача и собственик на дъскорезница Кевин Уенстоб, който заедно с екипа си стига до крайности, за да запази семейната дъскорезница и начина си на живот.</desc>
+    <credits>
+      <actor role="Self">Kevin Wenstob</actor>
+      <actor role="Self">Колман Уилнър</actor>
+      <actor role="Self">Sarah Fleming</actor>
+    </credits>
     <date>2020</date>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/sekachi-na-golemi-darveta" />
@@ -55663,6 +55732,11 @@
   <programme start="20270104035500 +0200" stop="20270104045500 +0200" channel="tivi.50">
     <title lang="bg">Секачи на големи дървета</title>
     <desc lang="bg">Проследява опасната работа на дървосекача и собственик на дъскорезница Кевин Уенстоб, който заедно с екипа си стига до крайности, за да запази семейната дъскорезница и начина си на живот.</desc>
+    <credits>
+      <actor role="Self">Kevin Wenstob</actor>
+      <actor role="Self">Колман Уилнър</actor>
+      <actor role="Self">Sarah Fleming</actor>
+    </credits>
     <date>2020</date>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/sekachi-na-golemi-darveta" />
@@ -55680,6 +55754,11 @@
   <programme start="20270104045500 +0200" stop="20270104055000 +0200" channel="tivi.50">
     <title lang="bg">Секачи на големи дървета</title>
     <desc lang="bg">Проследява опасната работа на дървосекача и собственик на дъскорезница Кевин Уенстоб, който заедно с екипа си стига до крайности, за да запази семейната дъскорезница и начина си на живот.</desc>
+    <credits>
+      <actor role="Self">Kevin Wenstob</actor>
+      <actor role="Self">Колман Уилнър</actor>
+      <actor role="Self">Sarah Fleming</actor>
+    </credits>
     <date>2020</date>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/sekachi-na-golemi-darveta" />
@@ -55697,6 +55776,11 @@
   <programme start="20270104055000 +0200" stop="20270104073000 +0200" channel="tivi.50">
     <title lang="bg">Секачи на големи дървета</title>
     <desc lang="bg">Проследява опасната работа на дървосекача и собственик на дъскорезница Кевин Уенстоб, който заедно с екипа си стига до крайности, за да запази семейната дъскорезница и начина си на живот.</desc>
+    <credits>
+      <actor role="Self">Kevin Wenstob</actor>
+      <actor role="Self">Колман Уилнър</actor>
+      <actor role="Self">Sarah Fleming</actor>
+    </credits>
     <date>2020</date>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/sekachi-na-golemi-darveta" />
@@ -61892,7 +61976,7 @@
     <title lang="bg">По следите на духовете</title>
     <sub-title lang="bg">Смразена от страх</sub-title>
     <desc lang="bg">Ловците на духове пътуват до...</desc>
-    <date>2019</date>
+    <date>2020</date>
     <category lang="bg">Развлекателно</category>
     <url>https://tvprograma.eu/shows/po-sledite-na-duhovete/</url>
     <episode-num system="xmltv_ns">0.2.</episode-num>
@@ -62363,7 +62447,7 @@
       <actor role="Self - Host">Jack Osbourne</actor>
       <actor role="Self - Host">Katrina Weidman</actor>
     </credits>
-    <date>2020</date>
+    <date>2021</date>
     <category lang="bg">Развлекателно</category>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/portali-kam-ada" />
@@ -62988,7 +63072,7 @@
     <title lang="bg">По следите на духовете</title>
     <sub-title lang="bg">Смразена от страх</sub-title>
     <desc lang="bg">Ловците на духове пътуват до...</desc>
-    <date>2019</date>
+    <date>2020</date>
     <category lang="bg">Развлекателно</category>
     <url>https://tvprograma.eu/shows/po-sledite-na-duhovete/</url>
     <episode-num system="xmltv_ns">0.2.</episode-num>
@@ -63551,7 +63635,7 @@
       <actor role="Self - Host">Jack Osbourne</actor>
       <actor role="Self - Host">Katrina Weidman</actor>
     </credits>
-    <date>2020</date>
+    <date>2021</date>
     <category lang="bg">Развлекателно</category>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/portali-kam-ada" />
@@ -63590,7 +63674,7 @@
     <title lang="bg">По следите на духовете</title>
     <sub-title lang="bg">Смразена от страх</sub-title>
     <desc lang="bg">Ловците на духове пътуват до...</desc>
-    <date>2019</date>
+    <date>2020</date>
     <category lang="bg">Развлекателно</category>
     <url>https://tvprograma.eu/shows/po-sledite-na-duhovete/</url>
     <episode-num system="xmltv_ns">0.2.</episode-num>
@@ -64075,7 +64159,7 @@
       <actor role="Self - Host">Jack Osbourne</actor>
       <actor role="Self - Host">Katrina Weidman</actor>
     </credits>
-    <date>2020</date>
+    <date>2021</date>
     <category lang="bg">Развлекателно</category>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/portali-kam-ada" />
@@ -65485,7 +65569,7 @@
       <actor role="Self - Survivalist">Kylie Furneaux</actor>
       <actor role="Self - Survivalist">Jeremy McCaa</actor>
     </credits>
-    <date>2023</date>
+    <date>2024</date>
     <category lang="bg">Документален</category>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/goli-i-uplasheni" />
@@ -67350,7 +67434,7 @@
       <actor role="Self - Survivalist">Kylie Furneaux</actor>
       <actor role="Self - Survivalist">Jeremy McCaa</actor>
     </credits>
-    <date>2021</date>
+    <date>2022</date>
     <category lang="bg">Документален</category>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/goli-i-uplasheni" />
@@ -67870,7 +67954,7 @@
       <actor role="Self - Survivalist">Kylie Furneaux</actor>
       <actor role="Self - Survivalist">Jeremy McCaa</actor>
     </credits>
-    <date>2021</date>
+    <date>2022</date>
     <category lang="bg">Документален</category>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/goli-i-uplasheni" />
@@ -67895,7 +67979,7 @@
       <actor role="Self - Survivalist">Kylie Furneaux</actor>
       <actor role="Self - Survivalist">Jeremy McCaa</actor>
     </credits>
-    <date>2021</date>
+    <date>2022</date>
     <category lang="bg">Документален</category>
     <category lang="bg">Риалити</category>
     <icon src="https://tvprograma.eu/poster/goli-i-uplasheni" />
@@ -71430,6 +71514,9 @@
   <programme start="20270104112500 +0200" stop="20270104123000 +0200" channel="tivi.59">
     <title lang="bg">Речни Чудовища</title>
     <desc lang="bg">Екстремният риболовец Джеръми Уейд е по следите на риби, които имат вкус към човешката плът. Това шеметно пътешествие съчетава екшън и приключения с мистерии, напрегнато преследване и битка на волята между човека и природата.</desc>
+    <credits>
+      <actor role="Self - Presenter">Jeremy Wade</actor>
+    </credits>
     <date>2011</date>
     <category lang="bg">Документален</category>
     <category lang="bg">Екшън и приключение</category>
@@ -71521,6 +71608,9 @@
   <programme start="20270104174000 +0200" stop="20270104184500 +0200" channel="tivi.59">
     <title lang="bg">Речни Чудовища</title>
     <desc lang="bg">Екстремният риболовец Джеръми Уейд е по следите на риби, които имат вкус към човешката плът. Това шеметно пътешествие съчетава екшън и приключения с мистерии, напрегнато преследване и битка на волята между човека и природата.</desc>
+    <credits>
+      <actor role="Self - Presenter">Jeremy Wade</actor>
+    </credits>
     <date>2011</date>
     <category lang="bg">Документален</category>
     <category lang="bg">Екшън и приключение</category>
@@ -73430,7 +73520,7 @@
     <title lang="bg">Смъртоносни острови</title>
     <sub-title lang="bg">Островът на вулканите</sub-title>
     <desc lang="bg">Биологът Дейв Салмони посещава...</desc>
-    <date>2013</date>
+    <date>2014</date>
     <category lang="bg">Документален</category>
     <url>https://tvprograma.eu/shows/smartonosni-ostrovi/</url>
     <episode-num system="xmltv_ns">0.3.</episode-num>
@@ -74039,7 +74129,7 @@
     <title lang="bg">Котките от Клоу Хил</title>
     <sub-title lang="bg">Пир или глад</sub-title>
     <desc lang="bg">Запознайте се с пленителния всекидневен личен живот...</desc>
-    <date>2008</date>
+    <date>2009</date>
     <url>https://tvprograma.eu/shows/kotkite-ot-klou-hil/</url>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
@@ -74048,7 +74138,7 @@
     <title lang="bg">Котките от Клоу Хил</title>
     <sub-title lang="bg">Откачалка</sub-title>
     <desc lang="bg">Запознайте се с пленителния всекидневен личен живот на...</desc>
-    <date>2008</date>
+    <date>2009</date>
     <url>https://tvprograma.eu/shows/kotkite-ot-klou-hil/</url>
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
@@ -74142,7 +74232,7 @@
     <credits>
       <actor role="Self">Tia Torres</actor>
     </credits>
-    <date>2018</date>
+    <date>2019</date>
     <category lang="bg">Документален</category>
     <category lang="bg">Риалити</category>
     <category lang="bg">Драма</category>
@@ -82740,7 +82830,7 @@
     <episode-num system="xmltv_ns">0.11.</episode-num>
     <episode-num system="onscreen">S01E12</episode-num>
   </programme>
-  <programme start="20270103100000 +0200" stop="20270103110000 +0200" channel="tivi.79">
+  <programme start="20270103100000 +0200" stop="20270103103000 +0200" channel="tivi.79">
     <title lang="bg">Гръцките острови с Джулия Брадбъри</title>
     <desc lang="bg">Тази седмица Джулия пристига в Додеканезите -...</desc>
     <date>2019</date>
@@ -82748,6 +82838,11 @@
     <url>https://tvprograma.eu/shows/gratskite-ostrovi-s-dzhuliya-bradbari/</url>
     <episode-num system="xmltv_ns">0.4.</episode-num>
     <episode-num system="onscreen">S01E05</episode-num>
+  </programme>
+  <programme start="20270103103000 +0200" stop="20270103110000 +0200" channel="tivi.79">
+    <title lang="bg">Гръцките острови с Джулия Брадбъри</title>
+    <desc lang="bg">В последния епизод на гръцката си одисея Джулия достига своята крайна...</desc>
+    <url>https://tvprograma.eu/shows/gratskite-ostrovi-s-dzhuliya-bradbari/</url>
   </programme>
   <programme start="20270103110000 +0200" stop="20270103113000 +0200" channel="tivi.79">
     <title lang="bg">Кулинарен тур с Гийом</title>
@@ -92687,7 +92782,7 @@
     <title lang="bg">Призраци в лудницата</title>
     <sub-title lang="bg">Психиатрична клиника "Ролинг хилс"</sub-title>
     <desc lang="bg">Тази вечер...</desc>
-    <date>2016</date>
+    <date>2015</date>
     <category lang="bg">Документален</category>
     <url>https://tvprograma.eu/shows/prizratsi-v-ludnitsata/</url>
     <episode-num system="xmltv_ns">1.0.</episode-num>
@@ -92697,7 +92792,7 @@
     <title lang="bg">Призраци в лудницата</title>
     <sub-title lang="bg">Болница на американските военноморски сили</sub-title>
     <desc lang="bg">Търсачите...</desc>
-    <date>2016</date>
+    <date>2015</date>
     <category lang="bg">Документален</category>
     <url>https://tvprograma.eu/shows/prizratsi-v-ludnitsata/</url>
     <episode-num system="xmltv_ns">1.1.</episode-num>
@@ -92729,7 +92824,7 @@
     <title lang="bg">Призраци в лудницата</title>
     <sub-title lang="bg">Психиатрична клиника "Ролинг хилс"</sub-title>
     <desc lang="bg">Тази вечер...</desc>
-    <date>2016</date>
+    <date>2015</date>
     <category lang="bg">Документален</category>
     <url>https://tvprograma.eu/shows/prizratsi-v-ludnitsata/</url>
     <episode-num system="xmltv_ns">1.0.</episode-num>
@@ -92739,7 +92834,7 @@
     <title lang="bg">Призраци в лудницата</title>
     <sub-title lang="bg">Болница на американските военноморски сили</sub-title>
     <desc lang="bg">Търсачите...</desc>
-    <date>2016</date>
+    <date>2015</date>
     <category lang="bg">Документален</category>
     <url>https://tvprograma.eu/shows/prizratsi-v-ludnitsata/</url>
     <episode-num system="xmltv_ns">1.1.</episode-num>
@@ -102509,16 +102604,10 @@
     <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско, вечерно токшоу....</desc>
     <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
   </programme>
-  <programme start="20261229230000 +0200" stop="20261229235000 +0200" channel="tivi.205">
+  <programme start="20261229230000 +0200" stop="20261230004500 +0200" channel="tivi.205">
     <title lang="bg">Шоуто на сценаристите</title>
     <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се излъчва от...</desc>
     <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
-  </programme>
-  <programme start="20261229235000 +0200" stop="20261230004500 +0200" channel="tivi.205">
-    <title lang="bg">Студио Хъ</title>
-    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
-    <url>https://tvprograma.eu/shows/studio-ha/</url>
-    <previously-shown />
   </programme>
   <programme start="20261230004500 +0200" stop="20261230014000 +0200" channel="tivi.205">
     <title lang="bg">Крум Савов Live</title>
@@ -103175,11 +103264,160 @@
     <url>https://tvprograma.eu/shows/vecherta-na-ivan-kulekov/</url>
     <previously-shown />
   </programme>
-  <programme start="20270103220000 +0200" channel="tivi.205">
+  <programme start="20270103220000 +0200" stop="20270103225500 +0200" channel="tivi.205">
     <title lang="bg">Вечерното шоу на Слави Трифонов</title>
     <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
     <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
     <previously-shown />
+  </programme>
+  <programme start="20270103225500 +0200" stop="20270104002000 +0200" channel="tivi.205">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104002000 +0200" stop="20270104011500 +0200" channel="tivi.205">
+    <title lang="bg">Вечерта на Северозапада</title>
+    <desc lang="bg">"Вечерта на Северозапада" е авторско забавно телевизионно...</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-severozapada/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104011500 +0200" stop="20270104021000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104021000 +0200" stop="20270104031000 +0200" channel="tivi.205">
+    <title lang="bg">Кръг квадрат</title>
+    <desc lang="bg">"Кръг квадрат" е седмично телевизионно предаване, което се...</desc>
+    <url>https://tvprograma.eu/shows/krag-kvadrat/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104031000 +0200" stop="20270104040500 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104040500 +0200" stop="20270104045500 +0200" channel="tivi.205">
+    <title lang="bg">Вечерта на Ку-Ку Бенд</title>
+    <desc lang="bg">"Вечерта на Ку-Ку Бенд" е авторско музикално предаване....</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-ku-ku-bend/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104045500 +0200" stop="20270104055000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104055000 +0200" stop="20270104071000 +0200" channel="tivi.205">
+    <title lang="bg">Музика</title>
+    <desc lang="bg">Музикална програма</desc>
+    <url>https://tvprograma.eu/shows/muzika/</url>
+  </programme>
+  <programme start="20270104071000 +0200" stop="20270104080500 +0200" channel="tivi.205">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104080500 +0200" stop="20270104090000 +0200" channel="tivi.205">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104090000 +0200" stop="20270104095500 +0200" channel="tivi.205">
+    <title lang="bg">Вечерта на Иван Кулеков</title>
+    <desc lang="bg">"Вечерта на Иван Кулеков" е авторско журналистическо...</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-ivan-kulekov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104095500 +0200" stop="20270104105000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104105000 +0200" stop="20270104114500 +0200" channel="tivi.205">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104114500 +0200" stop="20270104123500 +0200" channel="tivi.205">
+    <title lang="bg">Tonight with Шкумбата</title>
+    <desc lang="bg">"Tonight with Шкумбата" е седмично хумористично предаване с...</desc>
+    <url>https://tvprograma.eu/shows/tonight-with-shkumbata/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104123500 +0200" stop="20270104130500 +0200" channel="tivi.205">
+    <title lang="bg">Да готвим с Ради</title>
+    <desc lang="bg">"Да готвим с Ради" е кулинарно предаване, което се излъчва...</desc>
+    <url>https://tvprograma.eu/shows/da-gotvim-s-radi/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104130500 +0200" stop="20270104140000 +0200" channel="tivi.205">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104140000 +0200" stop="20270104150000 +0200" channel="tivi.205">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104150000 +0200" stop="20270104160000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерта на Ку-Ку Бенд</title>
+    <desc lang="bg">"Вечерта на Ку-Ку Бенд" е авторско музикално предаване....</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-ku-ku-bend/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104160000 +0200" stop="20270104170000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104170000 +0200" stop="20270104183000 +0200" channel="tivi.205">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270104183000 +0200" stop="20270104190000 +0200" channel="tivi.205">
+    <title lang="bg">Да готвим с Ради</title>
+    <desc lang="bg">"Да готвим с Ради" е кулинарно предаване, което се излъчва всеки делничен...</desc>
+    <url>https://tvprograma.eu/shows/da-gotvim-s-radi/</url>
+  </programme>
+  <programme start="20270104190000 +0200" stop="20270104200000 +0200" channel="tivi.205">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ журналиста...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+  </programme>
+  <programme start="20270104200000 +0200" stop="20270104210000 +0200" channel="tivi.205">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което представя на...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+  </programme>
+  <programme start="20270104210000 +0200" stop="20270104220000 +0200" channel="tivi.205">
+    <title lang="bg">Tonight with Шкумбата</title>
+    <desc lang="bg">"Tonight with Шкумбата" е седмично хумористично предаване с водещ...</desc>
+    <url>https://tvprograma.eu/shows/tonight-with-shkumbata/</url>
+  </programme>
+  <programme start="20270104220000 +0200" stop="20270104230000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско, вечерно токшоу....</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+  </programme>
+  <programme start="20270104230000 +0200" channel="tivi.205">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се излъчва от...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
   </programme>
   <programme start="20261228003000 +0200" stop="20261228023000 +0200" channel="tivi.219">
     <title lang="bg">Шесто Чувство</title>
@@ -106219,7 +106457,322 @@
     <desc lang="bg">Поп-фолк музика. новите хитове</desc>
     <url>https://tvprograma.eu/shows/hot/</url>
   </programme>
-  <programme start="20270103231000 +0200" channel="tivi.282">
+  <programme start="20270103231000 +0200" stop="20270104000000 +0200" channel="tivi.282">
+    <title lang="bg">Party Time</title>
+    <desc lang="bg">Поп-фолк музика. лято с хитове</desc>
+    <url>https://tvprograma.eu/shows/party-time/</url>
+  </programme>
+  <programme start="20270104000000 +0200" stop="20270104001000 +0200" channel="tivi.282">
+    <title lang="bg">Картини от България</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-balgariya/</url>
+  </programme>
+  <programme start="20270104001000 +0200" stop="20270104010000 +0200" channel="tivi.282">
+    <title lang="bg">Планета хит</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/planeta-hit/</url>
+  </programme>
+  <programme start="20270104010000 +0200" stop="20270104011000 +0200" channel="tivi.282">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104011000 +0200" stop="20270104014000 +0200" channel="tivi.282">
+    <title lang="bg">Звездите на България</title>
+    <desc lang="bg">Поп-фолк музика. любими песни</desc>
+    <url>https://tvprograma.eu/shows/zvezdite-na-balgariya/</url>
+  </programme>
+  <programme start="20270104014000 +0200" stop="20270104020000 +0200" channel="tivi.282">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104020000 +0200" stop="20270104021000 +0200" channel="tivi.282">
+    <title lang="bg">Картини от света</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-sveta/</url>
+  </programme>
+  <programme start="20270104021000 +0200" stop="20270104024000 +0200" channel="tivi.282">
+    <title lang="bg">Планета Live</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/planeta-live/</url>
+  </programme>
+  <programme start="20270104024000 +0200" stop="20270104030000 +0200" channel="tivi.282">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104030000 +0200" stop="20270104031000 +0200" channel="tivi.282">
+    <title lang="bg">Златен хит</title>
+    <desc lang="bg">Поп-фолк музика. най-доброто</desc>
+    <url>https://tvprograma.eu/shows/zlaten-hit/</url>
+  </programme>
+  <programme start="20270104031000 +0200" stop="20270104034000 +0200" channel="tivi.282">
+    <title lang="bg">Класика в жанра</title>
+    <desc lang="bg">Поп-фолк музика. вечни хитове</desc>
+    <url>https://tvprograma.eu/shows/klasika-v-zhanra/</url>
+  </programme>
+  <programme start="20270104034000 +0200" stop="20270104040000 +0200" channel="tivi.282">
+    <title lang="bg">От А до Я</title>
+    <desc lang="bg">Поп-фолк музика. рецитал с хитове</desc>
+    <url>https://tvprograma.eu/shows/ot-a-do-ya/</url>
+  </programme>
+  <programme start="20270104040000 +0200" stop="20270104041000 +0200" channel="tivi.282">
+    <title lang="bg">Картини от България</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-balgariya/</url>
+  </programme>
+  <programme start="20270104041000 +0200" stop="20270104044000 +0200" channel="tivi.282">
+    <title lang="bg">От извора</title>
+    <desc lang="bg">Поп-фолк музика. българска народна музика</desc>
+    <url>https://tvprograma.eu/shows/ot-izvora/</url>
+  </programme>
+  <programme start="20270104044000 +0200" stop="20270104050000 +0200" channel="tivi.282">
+    <title lang="bg">Планета хит микс</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/planeta-hit-miks/</url>
+  </programme>
+  <programme start="20270104050000 +0200" stop="20270104051000 +0200" channel="tivi.282">
+    <title lang="bg">Златен хит</title>
+    <desc lang="bg">Поп-фолк музика. най-доброто</desc>
+    <url>https://tvprograma.eu/shows/zlaten-hit/</url>
+  </programme>
+  <programme start="20270104051000 +0200" stop="20270104054000 +0200" channel="tivi.282">
+    <title lang="bg">По ноти</title>
+    <desc lang="bg">Поп-фолк музика. избрани песни</desc>
+    <url>https://tvprograma.eu/shows/po-noti/</url>
+  </programme>
+  <programme start="20270104054000 +0200" stop="20270104060000 +0200" channel="tivi.282">
+    <title lang="bg">Плейлист</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/pleylist/</url>
+  </programme>
+  <programme start="20270104060000 +0200" stop="20270104061000 +0200" channel="tivi.282">
+    <title lang="bg">Картини от България</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-balgariya/</url>
+  </programme>
+  <programme start="20270104061000 +0200" stop="20270104064000 +0200" channel="tivi.282">
+    <title lang="bg">Ретро</title>
+    <desc lang="bg">Поп-фолк музика. вечни хитове</desc>
+    <url>https://tvprograma.eu/shows/retro/</url>
+  </programme>
+  <programme start="20270104064000 +0200" stop="20270104070000 +0200" channel="tivi.282">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104070000 +0200" stop="20270104071000 +0200" channel="tivi.282">
+    <title lang="bg">Златен хит</title>
+    <desc lang="bg">Поп-фолк музика. най-доброто</desc>
+    <url>https://tvprograma.eu/shows/zlaten-hit/</url>
+  </programme>
+  <programme start="20270104071000 +0200" stop="20270104074000 +0200" channel="tivi.282">
+    <title lang="bg">Звездите на България</title>
+    <desc lang="bg">Поп-фолк музика. любими песни</desc>
+    <url>https://tvprograma.eu/shows/zvezdite-na-balgariya/</url>
+  </programme>
+  <programme start="20270104074000 +0200" stop="20270104080000 +0200" channel="tivi.282">
+    <title lang="bg">Плейлист</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/pleylist/</url>
+  </programme>
+  <programme start="20270104080000 +0200" stop="20270104081000 +0200" channel="tivi.282">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104081000 +0200" stop="20270104084000 +0200" channel="tivi.282">
+    <title lang="bg">По ноти</title>
+    <desc lang="bg">Поп-фолк музика. избрани песни</desc>
+    <url>https://tvprograma.eu/shows/po-noti/</url>
+  </programme>
+  <programme start="20270104084000 +0200" stop="20270104090000 +0200" channel="tivi.282">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104090000 +0200" stop="20270104091000 +0200" channel="tivi.282">
+    <title lang="bg">Картини от света</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-sveta/</url>
+  </programme>
+  <programme start="20270104091000 +0200" stop="20270104094000 +0200" channel="tivi.282">
+    <title lang="bg">Планета Live</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/planeta-live/</url>
+  </programme>
+  <programme start="20270104094000 +0200" stop="20270104100000 +0200" channel="tivi.282">
+    <title lang="bg">Фен Клуб</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/fen-klub/</url>
+  </programme>
+  <programme start="20270104100000 +0200" stop="20270104104000 +0200" channel="tivi.282">
+    <title lang="bg">Party Time</title>
+    <desc lang="bg">Поп-фолк музика. лято с хитове</desc>
+    <url>https://tvprograma.eu/shows/party-time/</url>
+  </programme>
+  <programme start="20270104104000 +0200" stop="20270104110000 +0200" channel="tivi.282">
+    <title lang="bg">Планета хит микс</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/planeta-hit-miks/</url>
+  </programme>
+  <programme start="20270104110000 +0200" stop="20270104111000 +0200" channel="tivi.282">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104111000 +0200" stop="20270104114000 +0200" channel="tivi.282">
+    <title lang="bg">От А до Я</title>
+    <desc lang="bg">Поп-фолк музика. рецитал с хитове</desc>
+    <url>https://tvprograma.eu/shows/ot-a-do-ya/</url>
+  </programme>
+  <programme start="20270104114000 +0200" stop="20270104120000 +0200" channel="tivi.282">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104120000 +0200" stop="20270104121000 +0200" channel="tivi.282">
+    <title lang="bg">Картини от България</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-balgariya/</url>
+  </programme>
+  <programme start="20270104121000 +0200" stop="20270104124000 +0200" channel="tivi.282">
+    <title lang="bg">От извора</title>
+    <desc lang="bg">Поп-фолк музика. българска народна музика</desc>
+    <url>https://tvprograma.eu/shows/ot-izvora/</url>
+  </programme>
+  <programme start="20270104124000 +0200" stop="20270104130000 +0200" channel="tivi.282">
+    <title lang="bg">Хитовете на Планета Фолк - фолклорна селекция</title>
+    <desc lang="bg">Поп-фолк музика.</desc>
+    <url>https://tvprograma.eu/shows/hitovete-na-planeta-folk-folklorna-selektsiya/</url>
+  </programme>
+  <programme start="20270104130000 +0200" stop="20270104131000 +0200" channel="tivi.282">
+    <title lang="bg">Картини от света</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-sveta/</url>
+  </programme>
+  <programme start="20270104131000 +0200" stop="20270104134000 +0200" channel="tivi.282">
+    <title lang="bg">Планета Live</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/planeta-live/</url>
+  </programme>
+  <programme start="20270104134000 +0200" stop="20270104140000 +0200" channel="tivi.282">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104140000 +0200" stop="20270104141000 +0200" channel="tivi.282">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104141000 +0200" stop="20270104144000 +0200" channel="tivi.282">
+    <title lang="bg">Златните хитове на Пайнер</title>
+    <desc lang="bg">Поп-фолк музика. вечни хитове</desc>
+    <url>https://tvprograma.eu/shows/zlatnite-hitove-na-payner/</url>
+  </programme>
+  <programme start="20270104144000 +0200" stop="20270104150000 +0200" channel="tivi.282">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104150000 +0200" stop="20270104154000 +0200" channel="tivi.282">
+    <title lang="bg">Party Time</title>
+    <desc lang="bg">Поп-фолк музика. лято с хитове</desc>
+    <url>https://tvprograma.eu/shows/party-time/</url>
+  </programme>
+  <programme start="20270104154000 +0200" stop="20270104160000 +0200" channel="tivi.282">
+    <title lang="bg">Плейлист</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/pleylist/</url>
+  </programme>
+  <programme start="20270104160000 +0200" stop="20270104161000 +0200" channel="tivi.282">
+    <title lang="bg">Картини от света</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-sveta/</url>
+  </programme>
+  <programme start="20270104161000 +0200" stop="20270104164000 +0200" channel="tivi.282">
+    <title lang="bg">По ноти</title>
+    <desc lang="bg">Поп-фолк музика. избрани песни</desc>
+    <url>https://tvprograma.eu/shows/po-noti/</url>
+  </programme>
+  <programme start="20270104164000 +0200" stop="20270104170000 +0200" channel="tivi.282">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104170000 +0200" stop="20270104171000 +0200" channel="tivi.282">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104171000 +0200" stop="20270104174000 +0200" channel="tivi.282">
+    <title lang="bg">Планета Live</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/planeta-live/</url>
+  </programme>
+  <programme start="20270104174000 +0200" stop="20270104180000 +0200" channel="tivi.282">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104180000 +0200" stop="20270104184000 +0200" channel="tivi.282">
+    <title lang="bg">Party Time</title>
+    <desc lang="bg">Поп-фолк музика. лято с хитове</desc>
+    <url>https://tvprograma.eu/shows/party-time/</url>
+  </programme>
+  <programme start="20270104184000 +0200" stop="20270104190000 +0200" channel="tivi.282">
+    <title lang="bg">Плейлист</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/pleylist/</url>
+  </programme>
+  <programme start="20270104190000 +0200" stop="20270104191000 +0200" channel="tivi.282">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104191000 +0200" stop="20270104200000 +0200" channel="tivi.282">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104200000 +0200" stop="20270104201000 +0200" channel="tivi.282">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104201000 +0200" stop="20270104210000 +0200" channel="tivi.282">
+    <title lang="bg">Фен Клуб</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/fen-klub/</url>
+  </programme>
+  <programme start="20270104210000 +0200" stop="20270104211000 +0200" channel="tivi.282">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104211000 +0200" stop="20270104220000 +0200" channel="tivi.282">
+    <title lang="bg">Фен Клуб</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/fen-klub/</url>
+  </programme>
+  <programme start="20270104220000 +0200" stop="20270104221000 +0200" channel="tivi.282">
+    <title lang="bg">Златен хит</title>
+    <desc lang="bg">Поп-фолк музика. най-доброто</desc>
+    <url>https://tvprograma.eu/shows/zlaten-hit/</url>
+  </programme>
+  <programme start="20270104221000 +0200" stop="20270104230000 +0200" channel="tivi.282">
+    <title lang="bg">Фен Клуб</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/fen-klub/</url>
+  </programme>
+  <programme start="20270104230000 +0200" stop="20270104231000 +0200" channel="tivi.282">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104231000 +0200" channel="tivi.282">
     <title lang="bg">Party Time</title>
     <desc lang="bg">Поп-фолк музика. лято с хитове</desc>
     <url>https://tvprograma.eu/shows/party-time/</url>
@@ -107261,11 +107814,167 @@
     <category lang="bg">Музика</category>
     <url>https://tvprograma.eu/shows/we-love-music/</url>
   </programme>
-  <programme start="20270103230000 +0200" channel="tivi.299">
+  <programme start="20270103230000 +0200" stop="20270104000000 +0200" channel="tivi.299">
     <title lang="bg">DEJA VOICE</title>
     <desc lang="bg">Deja Voice е специалното предаване, в което пускаме най-обичаните...</desc>
     <category lang="bg">Музика</category>
     <url>https://tvprograma.eu/shows/deja-voice/</url>
+  </programme>
+  <programme start="20270104000000 +0200" stop="20270104010000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104010000 +0200" stop="20270104020000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104020000 +0200" stop="20270104030000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104030000 +0200" stop="20270104040000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104040000 +0200" stop="20270104050000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104050000 +0200" stop="20270104060000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104060000 +0200" stop="20270104070000 +0200" channel="tivi.299">
+    <title lang="bg">SNOOZA</title>
+    <desc lang="bg">Тонизиращо събуждане с най-новата и хитова музика.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/snooza/</url>
+  </programme>
+  <programme start="20270104070000 +0200" stop="20270104080000 +0200" channel="tivi.299">
+    <title lang="bg">SNOOZA</title>
+    <desc lang="bg">Тонизиращо събуждане с най-новата и хитова музика.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/snooza/</url>
+  </programme>
+  <programme start="20270104080000 +0200" stop="20270104090000 +0200" channel="tivi.299">
+    <title lang="bg">SNOOZA</title>
+    <desc lang="bg">Тонизиращо събуждане с най-новата и хитова музика.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/snooza/</url>
+  </programme>
+  <programme start="20270104090000 +0200" stop="20270104100000 +0200" channel="tivi.299">
+    <title lang="bg">SNOOZA</title>
+    <desc lang="bg">Тонизиращо събуждане с най-новата и хитова музика.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/snooza/</url>
+  </programme>
+  <programme start="20270104100000 +0200" stop="20270104110000 +0200" channel="tivi.299">
+    <title lang="bg">SNOOZA</title>
+    <desc lang="bg">Тонизиращо събуждане с най-новата и хитова музика.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/snooza/</url>
+  </programme>
+  <programme start="20270104110000 +0200" stop="20270104120000 +0200" channel="tivi.299">
+    <title lang="bg">SNOOZA</title>
+    <desc lang="bg">Тонизиращо събуждане с най-новата и хитова музика.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/snooza/</url>
+  </programme>
+  <programme start="20270104120000 +0200" stop="20270104121000 +0200" channel="tivi.299">
+    <title lang="bg">1 ARTIST 3 HITS</title>
+    <desc lang="bg">Три хита на един изпълнител. Първите два са много добре познати и...</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/1-artist-3-hits/</url>
+  </programme>
+  <programme start="20270104121000 +0200" stop="20270104131000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104131000 +0200" stop="20270104141000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104141000 +0200" stop="20270104151000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104151000 +0200" stop="20270104161000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104161000 +0200" stop="20270104171000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104171000 +0200" stop="20270104180000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104180000 +0200" stop="20270104185000 +0200" channel="tivi.299">
+    <title lang="bg">THE VOICE WISHLIST request @ The Voice TV</title>
+    <desc lang="bg">The Voice Wishlist е request предаването на The Voice TV, в което...</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/the-voice-wishlist-request-the-voice-tv/</url>
+  </programme>
+  <programme start="20270104185000 +0200" stop="20270104190000 +0200" channel="tivi.299">
+    <title lang="bg">1 ARTIST 3 HITS</title>
+    <desc lang="bg">Три хита на един изпълнител. Първите два са много добре познати и...</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/1-artist-3-hits/</url>
+  </programme>
+  <programme start="20270104190000 +0200" stop="20270104200000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104200000 +0200" stop="20270104210000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104210000 +0200" stop="20270104220000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104220000 +0200" stop="20270104230000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
+  </programme>
+  <programme start="20270104230000 +0200" channel="tivi.299">
+    <title lang="bg">WE LOVE MUSIC</title>
+    <desc lang="bg">Музикална селекция с най-големите хитове в ефира на The Voice TV.</desc>
+    <category lang="bg">Музика</category>
+    <url>https://tvprograma.eu/shows/we-love-music/</url>
   </programme>
   <programme start="20261228010500 +0200" stop="20261228025000 +0200" channel="tivi.615">
     <title lang="bg">Срещу Слънцето</title>
@@ -109846,6 +110555,15 @@
   <programme start="20270104115500 +0200" stop="20270104134500 +0200" channel="tivi.615">
     <title lang="bg">Вечерта на убийствата</title>
     <desc lang="bg">Жан, блестящ архитект, получава нова задача: да обнови разкошното имение Дагер, собственост на ексцентрично семейство начело на империя за настолни игри. Когато собственикът и глава на семейството Сезар е намерен мъртъв, всички присъстващи се превръщат в заподозрени. Изведнъж задачата на Жан се превръща в истинско разследване за разкриването на убиеца...</desc>
+    <credits>
+      <director>Никола Плескоф</director>
+      <actor role="Jeanne Chardon-Spitzer">Алис Пол</actor>
+      <actor role="Joséphine">Miou-Miou</actor>
+      <actor role="César Daguerre">Еди Мичел</actor>
+      <actor role="Théo">Pablo Pauly</actor>
+      <actor role="Salomé">Pascale Arbillot</actor>
+      <actor role="Armand">Gustave Kervern</actor>
+    </credits>
     <date>2022</date>
     <category lang="bg">Комедия</category>
     <category lang="bg">Криминален</category>
@@ -109872,6 +110590,15 @@
   <programme start="20270104153000 +0200" stop="20270104170500 +0200" channel="tivi.615">
     <title lang="bg">Брачен живот</title>
     <desc lang="bg">Много кротък женен мъж на средна възраст се влюбва в друга жена. Той решава, че разводът би унизил твърде много съпругата му, и вместо това възнамерява да я убие.</desc>
+    <credits>
+      <director>Айра Сакс</director>
+      <actor role="Richard Langley">Пиърс Броснан</actor>
+      <actor role="Harry Allen">Крис Купър</actor>
+      <actor role="Pat Allen">Патриша Кларксън</actor>
+      <actor role="Kay Nesbitt">Рейчъл Макадамс</actor>
+      <actor role="John O'Brien">Дейвид Уенъм</actor>
+      <actor role="Miss Jones">Annabel Kershaw</actor>
+    </credits>
     <date>2007</date>
     <category lang="bg">Драма</category>
     <category lang="bg">Криминален</category>
@@ -121370,7 +122097,322 @@
     <desc lang="bg">Поп-фолк музика. новите хитове</desc>
     <url>https://tvprograma.eu/shows/hot/</url>
   </programme>
-  <programme start="20270103231000 +0200" channel="tivi.901">
+  <programme start="20270103231000 +0200" stop="20270104000000 +0200" channel="tivi.901">
+    <title lang="bg">Party Time</title>
+    <desc lang="bg">Поп-фолк музика. лято с хитове</desc>
+    <url>https://tvprograma.eu/shows/party-time/</url>
+  </programme>
+  <programme start="20270104000000 +0200" stop="20270104001000 +0200" channel="tivi.901">
+    <title lang="bg">Картини от България</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-balgariya/</url>
+  </programme>
+  <programme start="20270104001000 +0200" stop="20270104010000 +0200" channel="tivi.901">
+    <title lang="bg">Планета хит</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/planeta-hit/</url>
+  </programme>
+  <programme start="20270104010000 +0200" stop="20270104011000 +0200" channel="tivi.901">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104011000 +0200" stop="20270104014000 +0200" channel="tivi.901">
+    <title lang="bg">Звездите на България</title>
+    <desc lang="bg">Поп-фолк музика. любими песни</desc>
+    <url>https://tvprograma.eu/shows/zvezdite-na-balgariya/</url>
+  </programme>
+  <programme start="20270104014000 +0200" stop="20270104020000 +0200" channel="tivi.901">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104020000 +0200" stop="20270104021000 +0200" channel="tivi.901">
+    <title lang="bg">Картини от света</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-sveta/</url>
+  </programme>
+  <programme start="20270104021000 +0200" stop="20270104024000 +0200" channel="tivi.901">
+    <title lang="bg">Планета Live</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/planeta-live/</url>
+  </programme>
+  <programme start="20270104024000 +0200" stop="20270104030000 +0200" channel="tivi.901">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104030000 +0200" stop="20270104031000 +0200" channel="tivi.901">
+    <title lang="bg">Златен хит</title>
+    <desc lang="bg">Поп-фолк музика. най-доброто</desc>
+    <url>https://tvprograma.eu/shows/zlaten-hit/</url>
+  </programme>
+  <programme start="20270104031000 +0200" stop="20270104034000 +0200" channel="tivi.901">
+    <title lang="bg">Класика в жанра</title>
+    <desc lang="bg">Поп-фолк музика. вечни хитове</desc>
+    <url>https://tvprograma.eu/shows/klasika-v-zhanra/</url>
+  </programme>
+  <programme start="20270104034000 +0200" stop="20270104040000 +0200" channel="tivi.901">
+    <title lang="bg">От А до Я</title>
+    <desc lang="bg">Поп-фолк музика. рецитал с хитове</desc>
+    <url>https://tvprograma.eu/shows/ot-a-do-ya/</url>
+  </programme>
+  <programme start="20270104040000 +0200" stop="20270104041000 +0200" channel="tivi.901">
+    <title lang="bg">Картини от България</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-balgariya/</url>
+  </programme>
+  <programme start="20270104041000 +0200" stop="20270104044000 +0200" channel="tivi.901">
+    <title lang="bg">От извора</title>
+    <desc lang="bg">Поп-фолк музика. българска народна музика</desc>
+    <url>https://tvprograma.eu/shows/ot-izvora/</url>
+  </programme>
+  <programme start="20270104044000 +0200" stop="20270104050000 +0200" channel="tivi.901">
+    <title lang="bg">Планета хит микс</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/planeta-hit-miks/</url>
+  </programme>
+  <programme start="20270104050000 +0200" stop="20270104051000 +0200" channel="tivi.901">
+    <title lang="bg">Златен хит</title>
+    <desc lang="bg">Поп-фолк музика. най-доброто</desc>
+    <url>https://tvprograma.eu/shows/zlaten-hit/</url>
+  </programme>
+  <programme start="20270104051000 +0200" stop="20270104054000 +0200" channel="tivi.901">
+    <title lang="bg">По ноти</title>
+    <desc lang="bg">Поп-фолк музика. избрани песни</desc>
+    <url>https://tvprograma.eu/shows/po-noti/</url>
+  </programme>
+  <programme start="20270104054000 +0200" stop="20270104060000 +0200" channel="tivi.901">
+    <title lang="bg">Плейлист</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/pleylist/</url>
+  </programme>
+  <programme start="20270104060000 +0200" stop="20270104061000 +0200" channel="tivi.901">
+    <title lang="bg">Картини от България</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-balgariya/</url>
+  </programme>
+  <programme start="20270104061000 +0200" stop="20270104064000 +0200" channel="tivi.901">
+    <title lang="bg">Ретро</title>
+    <desc lang="bg">Поп-фолк музика. вечни хитове</desc>
+    <url>https://tvprograma.eu/shows/retro/</url>
+  </programme>
+  <programme start="20270104064000 +0200" stop="20270104070000 +0200" channel="tivi.901">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104070000 +0200" stop="20270104071000 +0200" channel="tivi.901">
+    <title lang="bg">Златен хит</title>
+    <desc lang="bg">Поп-фолк музика. най-доброто</desc>
+    <url>https://tvprograma.eu/shows/zlaten-hit/</url>
+  </programme>
+  <programme start="20270104071000 +0200" stop="20270104074000 +0200" channel="tivi.901">
+    <title lang="bg">Звездите на България</title>
+    <desc lang="bg">Поп-фолк музика. любими песни</desc>
+    <url>https://tvprograma.eu/shows/zvezdite-na-balgariya/</url>
+  </programme>
+  <programme start="20270104074000 +0200" stop="20270104080000 +0200" channel="tivi.901">
+    <title lang="bg">Плейлист</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/pleylist/</url>
+  </programme>
+  <programme start="20270104080000 +0200" stop="20270104081000 +0200" channel="tivi.901">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104081000 +0200" stop="20270104084000 +0200" channel="tivi.901">
+    <title lang="bg">По ноти</title>
+    <desc lang="bg">Поп-фолк музика. избрани песни</desc>
+    <url>https://tvprograma.eu/shows/po-noti/</url>
+  </programme>
+  <programme start="20270104084000 +0200" stop="20270104090000 +0200" channel="tivi.901">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104090000 +0200" stop="20270104091000 +0200" channel="tivi.901">
+    <title lang="bg">Картини от света</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-sveta/</url>
+  </programme>
+  <programme start="20270104091000 +0200" stop="20270104094000 +0200" channel="tivi.901">
+    <title lang="bg">Планета Live</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/planeta-live/</url>
+  </programme>
+  <programme start="20270104094000 +0200" stop="20270104100000 +0200" channel="tivi.901">
+    <title lang="bg">Фен Клуб</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/fen-klub/</url>
+  </programme>
+  <programme start="20270104100000 +0200" stop="20270104104000 +0200" channel="tivi.901">
+    <title lang="bg">Party Time</title>
+    <desc lang="bg">Поп-фолк музика. лято с хитове</desc>
+    <url>https://tvprograma.eu/shows/party-time/</url>
+  </programme>
+  <programme start="20270104104000 +0200" stop="20270104110000 +0200" channel="tivi.901">
+    <title lang="bg">Планета хит микс</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/planeta-hit-miks/</url>
+  </programme>
+  <programme start="20270104110000 +0200" stop="20270104111000 +0200" channel="tivi.901">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104111000 +0200" stop="20270104114000 +0200" channel="tivi.901">
+    <title lang="bg">От А до Я</title>
+    <desc lang="bg">Поп-фолк музика. рецитал с хитове</desc>
+    <url>https://tvprograma.eu/shows/ot-a-do-ya/</url>
+  </programme>
+  <programme start="20270104114000 +0200" stop="20270104120000 +0200" channel="tivi.901">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104120000 +0200" stop="20270104121000 +0200" channel="tivi.901">
+    <title lang="bg">Картини от България</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-balgariya/</url>
+  </programme>
+  <programme start="20270104121000 +0200" stop="20270104124000 +0200" channel="tivi.901">
+    <title lang="bg">От извора</title>
+    <desc lang="bg">Поп-фолк музика. българска народна музика</desc>
+    <url>https://tvprograma.eu/shows/ot-izvora/</url>
+  </programme>
+  <programme start="20270104124000 +0200" stop="20270104130000 +0200" channel="tivi.901">
+    <title lang="bg">Хитовете на Планета Фолк - фолклорна селекция</title>
+    <desc lang="bg">Поп-фолк музика.</desc>
+    <url>https://tvprograma.eu/shows/hitovete-na-planeta-folk-folklorna-selektsiya/</url>
+  </programme>
+  <programme start="20270104130000 +0200" stop="20270104131000 +0200" channel="tivi.901">
+    <title lang="bg">Картини от света</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-sveta/</url>
+  </programme>
+  <programme start="20270104131000 +0200" stop="20270104134000 +0200" channel="tivi.901">
+    <title lang="bg">Планета Live</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/planeta-live/</url>
+  </programme>
+  <programme start="20270104134000 +0200" stop="20270104140000 +0200" channel="tivi.901">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104140000 +0200" stop="20270104141000 +0200" channel="tivi.901">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104141000 +0200" stop="20270104144000 +0200" channel="tivi.901">
+    <title lang="bg">Златните хитове на Пайнер</title>
+    <desc lang="bg">Поп-фолк музика. вечни хитове</desc>
+    <url>https://tvprograma.eu/shows/zlatnite-hitove-na-payner/</url>
+  </programme>
+  <programme start="20270104144000 +0200" stop="20270104150000 +0200" channel="tivi.901">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104150000 +0200" stop="20270104154000 +0200" channel="tivi.901">
+    <title lang="bg">Party Time</title>
+    <desc lang="bg">Поп-фолк музика. лято с хитове</desc>
+    <url>https://tvprograma.eu/shows/party-time/</url>
+  </programme>
+  <programme start="20270104154000 +0200" stop="20270104160000 +0200" channel="tivi.901">
+    <title lang="bg">Плейлист</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/pleylist/</url>
+  </programme>
+  <programme start="20270104160000 +0200" stop="20270104161000 +0200" channel="tivi.901">
+    <title lang="bg">Картини от света</title>
+    <desc lang="bg">Поп-фолк музика. музикална импресия</desc>
+    <url>https://tvprograma.eu/shows/kartini-ot-sveta/</url>
+  </programme>
+  <programme start="20270104161000 +0200" stop="20270104164000 +0200" channel="tivi.901">
+    <title lang="bg">По ноти</title>
+    <desc lang="bg">Поп-фолк музика. избрани песни</desc>
+    <url>https://tvprograma.eu/shows/po-noti/</url>
+  </programme>
+  <programme start="20270104164000 +0200" stop="20270104170000 +0200" channel="tivi.901">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104170000 +0200" stop="20270104171000 +0200" channel="tivi.901">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104171000 +0200" stop="20270104174000 +0200" channel="tivi.901">
+    <title lang="bg">Планета Live</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/planeta-live/</url>
+  </programme>
+  <programme start="20270104174000 +0200" stop="20270104180000 +0200" channel="tivi.901">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104180000 +0200" stop="20270104184000 +0200" channel="tivi.901">
+    <title lang="bg">Party Time</title>
+    <desc lang="bg">Поп-фолк музика. лято с хитове</desc>
+    <url>https://tvprograma.eu/shows/party-time/</url>
+  </programme>
+  <programme start="20270104184000 +0200" stop="20270104190000 +0200" channel="tivi.901">
+    <title lang="bg">Плейлист</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/pleylist/</url>
+  </programme>
+  <programme start="20270104190000 +0200" stop="20270104191000 +0200" channel="tivi.901">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104191000 +0200" stop="20270104200000 +0200" channel="tivi.901">
+    <title lang="bg">Show Time</title>
+    <desc lang="bg">Поп-фолк музика. музикална програма</desc>
+    <url>https://tvprograma.eu/shows/show-time/</url>
+  </programme>
+  <programme start="20270104200000 +0200" stop="20270104201000 +0200" channel="tivi.901">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104201000 +0200" stop="20270104210000 +0200" channel="tivi.901">
+    <title lang="bg">Фен Клуб</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/fen-klub/</url>
+  </programme>
+  <programme start="20270104210000 +0200" stop="20270104211000 +0200" channel="tivi.901">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104211000 +0200" stop="20270104220000 +0200" channel="tivi.901">
+    <title lang="bg">Фен Клуб</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/fen-klub/</url>
+  </programme>
+  <programme start="20270104220000 +0200" stop="20270104221000 +0200" channel="tivi.901">
+    <title lang="bg">Златен хит</title>
+    <desc lang="bg">Поп-фолк музика. най-доброто</desc>
+    <url>https://tvprograma.eu/shows/zlaten-hit/</url>
+  </programme>
+  <programme start="20270104221000 +0200" stop="20270104230000 +0200" channel="tivi.901">
+    <title lang="bg">Фен Клуб</title>
+    <desc lang="bg">Поп-фолк музика. нон-стоп хитове</desc>
+    <url>https://tvprograma.eu/shows/fen-klub/</url>
+  </programme>
+  <programme start="20270104230000 +0200" stop="20270104231000 +0200" channel="tivi.901">
+    <title lang="bg">Хот</title>
+    <desc lang="bg">Поп-фолк музика. новите хитове</desc>
+    <url>https://tvprograma.eu/shows/hot/</url>
+  </programme>
+  <programme start="20270104231000 +0200" channel="tivi.901">
     <title lang="bg">Party Time</title>
     <desc lang="bg">Поп-фолк музика. лято с хитове</desc>
     <url>https://tvprograma.eu/shows/party-time/</url>
