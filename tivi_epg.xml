@@ -2777,10 +2777,29 @@
   </programme>
   <programme start="20261229220000 +0200" stop="20261230001000 +0200" channel="tivi.16">
     <title lang="bg">Палавата класна</title>
-    <desc lang="bg">Режисьор: Джейк Каздан. В ролите: Phyllis Smith. Камерън Диас...</desc>
+    <desc lang="bg">Елизабет Халси е учителка, която не пише „слаб”. Тя е абсолютно неподходяща за работата си, никому не прощава и има хаплив език. Тя пие, взима наркотици и няма търпение да се омъжи и да загърби работата си в средното училище.  Когато годеникът й я зарязва, тя задейства план за покоряване на богат и красив заместник, за чиято любов си съперничи с енергичната си колежка Ейми. Междувременно трябва да отбива и настъпленията на грубия учител по физкултура. Възмутителните интриги на Елизабет и безумните им последствия ще шокират нейните ученици и колеги, а дори и нея самата.</desc>
+    <credits>
+      <director>Джейк Касдан</director>
+      <actor role="Elizabeth Halsey">Камерън Диас</actor>
+      <actor role="Scott Delacorte">Джъстин Тимбърлейк</actor>
+      <actor role="Russell Gettis">Джейсън Сийгъл</actor>
+      <actor role="Amy Squirrel">Lucy Punch</actor>
+      <actor role="Lynn Davies">Phyllis Smith</actor>
+      <actor role="Sasha Abernathy">Kaitlyn Dever</actor>
+    </credits>
     <date>2011</date>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">92</length>
+    <icon src="https://tvprograma.eu/poster/palavata-klasna" />
     <url>https://tvprograma.eu/shows/palavata-klasna/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt1284575</episode-num>
+    <star-rating system="IMDb">
+      <value>5.7/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.6/10</value>
+    </star-rating>
   </programme>
   <programme start="20261230001000 +0200" stop="20261230021000 +0200" channel="tivi.16">
     <title lang="bg">Дневникът на Бриджит Джоунс</title>
@@ -3730,10 +3749,29 @@
   </programme>
   <programme start="20270102034000 +0200" stop="20270102061000 +0200" channel="tivi.16">
     <title lang="bg">Палавата класна</title>
-    <desc lang="bg">Режисьор: Джейк Каздан. В ролите: Phyllis Smith. Камерън Диас...</desc>
+    <desc lang="bg">Елизабет Халси е учителка, която не пише „слаб”. Тя е абсолютно неподходяща за работата си, никому не прощава и има хаплив език. Тя пие, взима наркотици и няма търпение да се омъжи и да загърби работата си в средното училище.  Когато годеникът й я зарязва, тя задейства план за покоряване на богат и красив заместник, за чиято любов си съперничи с енергичната си колежка Ейми. Междувременно трябва да отбива и настъпленията на грубия учител по физкултура. Възмутителните интриги на Елизабет и безумните им последствия ще шокират нейните ученици и колеги, а дори и нея самата.</desc>
+    <credits>
+      <director>Джейк Касдан</director>
+      <actor role="Elizabeth Halsey">Камерън Диас</actor>
+      <actor role="Scott Delacorte">Джъстин Тимбърлейк</actor>
+      <actor role="Russell Gettis">Джейсън Сийгъл</actor>
+      <actor role="Amy Squirrel">Lucy Punch</actor>
+      <actor role="Lynn Davies">Phyllis Smith</actor>
+      <actor role="Sasha Abernathy">Kaitlyn Dever</actor>
+    </credits>
     <date>2011</date>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">92</length>
+    <icon src="https://tvprograma.eu/poster/palavata-klasna" />
     <url>https://tvprograma.eu/shows/palavata-klasna/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt1284575</episode-num>
+    <star-rating system="IMDb">
+      <value>5.7/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.6/10</value>
+    </star-rating>
   </programme>
   <programme start="20270102061000 +0200" stop="20270102081000 +0200" channel="tivi.16">
     <title lang="bg">Чудовища срещу извънземни</title>
@@ -3972,10 +4010,31 @@
   </programme>
   <programme start="20270102220000 +0200" stop="20270103005000 +0200" channel="tivi.16">
     <title lang="bg">Наистина любов</title>
-    <desc lang="bg">Режисьор: Ричард Къртис. В ролите: Грегър...</desc>
+    <desc lang="bg">Все повече хора споделят идеята, че живеем в свят, изпълнен с омраза и алчност - но на мен не ми изглежда така - струва ми се, че любовта е навсякъде. Със заразителен смях, с опустошителни последици - неочаквана, нежелана, необяснима, грубовата, ненадмината - любовта наистина е навсякъде около нас. За писател, скрил се в южна Франция да лекува разбитото си сърце, който открива любовта край езерото... За жена с удобен брак, която подозира, че съпругът ѝ се изплъзва...</desc>
+    <credits>
+      <director>Ричард Къртис</director>
+      <actor role="The Prime Minister">Хю Грант</actor>
+      <actor role="Harry">Алън Рикман</actor>
+      <actor role="Karen">Ема Томпсън</actor>
+      <actor role="Daniel">Лиъм Нийсън</actor>
+      <actor role="Natalie">Martine McCutcheon</actor>
+      <actor role="Jamie Bennett">Колин Фърт</actor>
+    </credits>
     <date>2003</date>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Романс</category>
+    <category lang="bg">Драма</category>
+    <length units="minutes">135</length>
+    <icon src="https://tvprograma.eu/poster/naistina-lyubov" />
     <url>https://tvprograma.eu/shows/naistina-lyubov/</url>
     <country lang="bg">Обединено кралство</country>
+    <episode-num system="imdb.com">title/tt0314331</episode-num>
+    <star-rating system="IMDb">
+      <value>7.5/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.1/10</value>
+    </star-rating>
   </programme>
   <programme start="20270103005000 +0200" stop="20270103031000 +0200" channel="tivi.16">
     <title lang="bg">Елизиум</title>
@@ -32375,30 +32434,38 @@
   </programme>
   <programme start="20270104123000 +0200" stop="20270104133000 +0200" channel="tivi.33">
     <title lang="bg">Наследство</title>
-    <desc lang="bg">Режисьор: Халил Ибрахим Джейхан, Съла...</desc>
+    <desc lang="bg">Когато Майя научава, че баща й Сам някога е бил шпионин, тя внезапно се озовава в центъра на международна конспирация. Тъй като търси отговори, Майя се превръща в мишена и трябва бързо да научи уменията на баща си.</desc>
     <credits>
-      <actor role="Andrey Prokhorov, Roman Prokhorov">Александр Балуев</actor>
-      <actor role="Stanislav Prokhorov, Nikolay Prokhorov">Александр Домогаров</actor>
-      <actor role="Liza Prokhorova">Марина Зудина</actor>
-      <actor role="Kostya, Liza's son">Даниил Белых</actor>
-      <actor role="Marina Prokhorova">Елена Дробышева</actor>
-      <actor role="Rita Prokhorova">Мария Андреева</actor>
+      <director>Нийл Бъргър</director>
+      <actor role="Maya Welch">Фийби Динивър</actor>
+      <actor role="Sam Welch">Рис Айфанс</actor>
+      <actor role="Emily">Ciara Baxendale</actor>
+      <actor role="Jess Welch">Kersti Bryan</actor>
+      <actor role="Khalil Jamal">مجد عيد</actor>
+      <actor role="Doug">Byron Clohessy</actor>
     </credits>
     <date>2024</date>
     <category lang="bg">Драма</category>
-    <category lang="bg">Мистерия</category>
-    <category lang="bg">Екшън и приключение</category>
-    <icon src="https://tvprograma.eu/poster/nasledstvo" />
-    <url>https://tvprograma.eu/shows/nasledstvo/</url>
+    <category lang="bg">Трилър</category>
+    <length units="minutes">101</length>
+    <icon src="https://tvprograma.eu/poster/nasledstvo-2024" />
+    <url>https://tvprograma.eu/shows/nasledstvo-2024/</url>
     <country lang="bg">Турция</country>
+    <episode-num system="imdb.com">title/tt31050620</episode-num>
     <premiere />
+    <star-rating system="IMDb">
+      <value>5.7/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104133000 +0200" stop="20270104150000 +0200" channel="tivi.33">
     <title lang="bg">Свободна да избира</title>
     <desc lang="bg">Режисьор: Гаурав Кана, Судханшу Пандей и...</desc>
     <date>2025</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/svobodna-da-izbira/</url>
+    <url>https://tvprograma.eu/shows/svobodna-da-izbira-2025/</url>
     <country lang="bg">Индия</country>
     <premiere />
   </programme>
@@ -32880,10 +32947,32 @@
   </programme>
   <programme start="20261228112500 +0200" stop="20261228132000 +0200" channel="tivi.34">
     <title lang="bg">Шрек Трети</title>
-    <desc lang="bg">Когато тъстът му, крал Харолд вече е тежко болен, Шрек...</desc>
+    <desc lang="bg">Когато крал Харолд е повален от болест, Шрек бива посочен за новия владетел на Далечното кралство. Но чаровният великан няма намерение да замени уютния си блатен дом и заедно с верните си приятели Магарето и Котарака в чизми поема на нова мисия – да намери единствения кръвен потомък на кралския род, Арти, и да го убеди да седне на трона.</desc>
+    <credits>
+      <director>Крис Милър</director>
+      <actor role="Shrek (voice)">Майк Майърс</actor>
+      <actor role="Donkey (voice)">Еди Мърфи</actor>
+      <actor role="Princess Fiona (voice)">Камерън Диас</actor>
+      <actor role="Puss in Boots (voice)">Антонио Бандерас</actor>
+      <actor role="Queen Lillian (voice)">Джули Андрюс</actor>
+      <actor role="Prince Artie (voice)">Джъстин Тимбърлейк</actor>
+    </credits>
     <date>2007</date>
     <category lang="bg">Анимация</category>
+    <category lang="bg">Фентъзи</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Семеен</category>
+    <length units="minutes">92</length>
+    <icon src="https://tvprograma.eu/poster/shrek-treti" />
     <url>https://tvprograma.eu/shows/shrek-treti/</url>
+    <episode-num system="imdb.com">title/tt0413267</episode-num>
+    <star-rating system="IMDb">
+      <value>6.1/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.3/10</value>
+    </star-rating>
   </programme>
   <programme start="20261228132000 +0200" stop="20261228134500 +0200" channel="tivi.34">
     <title lang="bg">Дарма и Грег</title>
@@ -33126,10 +33215,32 @@
   </programme>
   <programme start="20261228210000 +0200" stop="20261228225500 +0200" channel="tivi.34">
     <title lang="bg">Шрек завинаги</title>
-    <desc lang="bg">Румпълстилтскин изиграва изпадналия в криза на средната...</desc>
+    <desc lang="bg">Отегчен от домашния живот, Шрек прекарва времето си в раздаване на автографи върху вили за сено. Нуждаещ се от промяна, той сключва договор с Румпълстилскин - да се почувства отново като истинско огре. Но вместо това, Шрек получава една изопачена версия на Далечното Царство, в която е изпратен.</desc>
+    <credits>
+      <director>Mike Mitchell</director>
+      <actor role="Shrek (voice)">Майк Майърс</actor>
+      <actor role="Donkey (voice)">Еди Мърфи</actor>
+      <actor role="Princess Fiona (voice)">Камерън Диас</actor>
+      <actor role="Puss in Boots (voice)">Антонио Бандерас</actor>
+      <actor role="Rumpelstiltskin / Priest / Krekraw Ogre (voice)">Walt Dohrn</actor>
+      <actor role="Queen Lillian (voice)">Джули Андрюс</actor>
+    </credits>
     <date>2010</date>
     <category lang="bg">Анимация</category>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Фентъзи</category>
+    <category lang="bg">Семеен</category>
+    <length units="minutes">93</length>
+    <icon src="https://tvprograma.eu/poster/shrek-zavinagi" />
     <url>https://tvprograma.eu/shows/shrek-zavinagi/</url>
+    <episode-num system="imdb.com">title/tt0892791</episode-num>
+    <star-rating system="IMDb">
+      <value>6.4/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.4/10</value>
+    </star-rating>
   </programme>
   <programme start="20261228225500 +0200" stop="20261228235500 +0200" channel="tivi.34">
     <title lang="bg">911: Нашвил</title>
@@ -33485,17 +33596,57 @@
   </programme>
   <programme start="20261229100000 +0200" stop="20261229122500 +0200" channel="tivi.34">
     <title lang="bg">Вината в нашите звезди</title>
-    <desc lang="bg">Хейзъл и Огъстъс са двама изключителни тийнейджъри, които...</desc>
+    <desc lang="bg">Хейзъл и Огъстъс са двама изключителни тинейджъри, които споделят общо пренебрежение към конвенционалното, язвително остроумие и любов в едно незабравимо пътешествие. Тяхната връзка е още по-необикновена, като се има предвид, че те се срещат и се влюбват в група за подкрепа на болни от рак. Хейзъл се бори с тежко раково заболяване, а Огъстъс се опитва да живее пълноценно с ампутиран десен крак.</desc>
+    <credits>
+      <director>Josh Boone</director>
+      <actor role="Hazel Grace Lancaster">Шейлийн Удли</actor>
+      <actor role="Augustus Waters">Ansel Elgort</actor>
+      <actor role="Isaac">Нат Уолф</actor>
+      <actor role="Frannie Lancaster">Лора Дърн</actor>
+      <actor role="Michael Lancaster">Sam Trammell</actor>
+      <actor role="Peter van Houten">Уилям Дефо</actor>
+    </credits>
     <date>2014</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">126</length>
+    <icon src="https://tvprograma.eu/poster/vinata-v-nashite-zvezdi" />
     <url>https://tvprograma.eu/shows/vinata-v-nashite-zvezdi/</url>
+    <episode-num system="imdb.com">title/tt2582846</episode-num>
+    <star-rating system="IMDb">
+      <value>7.6/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.6/10</value>
+    </star-rating>
   </programme>
   <programme start="20261229122500 +0200" stop="20261229141500 +0200" channel="tivi.34">
     <title lang="bg">Където бродят дивите неща</title>
-    <desc lang="bg">Копнеейки за бягство и приключение, малко момче...</desc>
+    <desc lang="bg">Деветгодишният Макс решава да избяга от къщи и да преплува морето, за да стане владетел в едно вълшебно кралство, обитавано от огромни пухкави чудовища. Но да бъдеш крал съвсем не е толкова безгрижно занимание, каквото изглежда на пръв поглед!</desc>
+    <credits>
+      <director>Спайк Джоунз</director>
+      <actor role="Max">Max Records</actor>
+      <actor role="Mom">Катрин Кийнър</actor>
+      <actor role="Carol (voice)">Джеймс Гандолфини</actor>
+      <actor role="KW (voice)">Лорън Амброуз</actor>
+      <actor role="Judith (voice)">Катрин О'Хара</actor>
+      <actor role="Ira (voice)">Форест Уитакър</actor>
+    </credits>
     <date>2009</date>
     <category lang="bg">Приключенски</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Фентъзи</category>
+    <length units="minutes">97</length>
+    <icon src="https://tvprograma.eu/poster/kadeto-brodyat-divite-neshta" />
     <url>https://tvprograma.eu/shows/kadeto-brodyat-divite-neshta/</url>
+    <episode-num system="imdb.com">title/tt0386117</episode-num>
+    <star-rating system="IMDb">
+      <value>6.7/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.5/10</value>
+    </star-rating>
   </programme>
   <programme start="20261229141500 +0200" stop="20261229144000 +0200" channel="tivi.34">
     <title lang="bg">Кварталът</title>
@@ -33819,10 +33970,28 @@
   </programme>
   <programme start="20261229220000 +0200" stop="20261229235500 +0200" channel="tivi.34">
     <title lang="bg">Преследване на щастието</title>
-    <desc lang="bg">Докато се опитва да си възвърне инвестициите в скъпоструващ...</desc>
+    <desc lang="bg">Филмът представя завладяваща история, вдъхновена от живота на Крис Гарднър, търговец от Сан Франциско, който се опитва да изгради бъдеще за себе си и за 5-годишния си син Кристофър. Когато приятелката му Линда ги изоставя, Крис трябва сам да се грижи за Кристофър. Упорството му дава резултат и той получава неплатен стаж в брокерска къща, където само един от двайсетте стажанти ще получи работа.</desc>
+    <credits>
+      <director>Gabriele Muccino</director>
+      <actor role="Chris Gardner">Уил Смит</actor>
+      <actor role="Christopher">Джейдън Смит</actor>
+      <actor role="Linda">Тандиуей Нютън</actor>
+      <actor role="Jay Twistle">Brian Howe</actor>
+      <actor role="Martin Frohm">James Karen</actor>
+      <actor role="Alan Frakesh">Дан Кастеланета</actor>
+    </credits>
     <date>2006</date>
     <category lang="bg">Драма</category>
+    <length units="minutes">118</length>
+    <icon src="https://tvprograma.eu/poster/presledvane-na-shtastieto" />
     <url>https://tvprograma.eu/shows/presledvane-na-shtastieto/</url>
+    <episode-num system="imdb.com">title/tt0454921</episode-num>
+    <star-rating system="IMDb">
+      <value>8.0/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20261229235500 +0200" stop="20261230002000 +0200" channel="tivi.34">
     <title lang="bg">Всички обичат Реймънд</title>
@@ -33986,10 +34155,29 @@
   </programme>
   <programme start="20261230033000 +0200" stop="20261230042000 +0200" channel="tivi.34">
     <title lang="bg">Вината в нашите звезди</title>
-    <desc lang="bg">Хейзъл и Огъстъс са двама изключителни тийнейджъри, които...</desc>
+    <desc lang="bg">Хейзъл и Огъстъс са двама изключителни тинейджъри, които споделят общо пренебрежение към конвенционалното, язвително остроумие и любов в едно незабравимо пътешествие. Тяхната връзка е още по-необикновена, като се има предвид, че те се срещат и се влюбват в група за подкрепа на болни от рак. Хейзъл се бори с тежко раково заболяване, а Огъстъс се опитва да живее пълноценно с ампутиран десен крак.</desc>
+    <credits>
+      <director>Josh Boone</director>
+      <actor role="Hazel Grace Lancaster">Шейлийн Удли</actor>
+      <actor role="Augustus Waters">Ansel Elgort</actor>
+      <actor role="Isaac">Нат Уолф</actor>
+      <actor role="Frannie Lancaster">Лора Дърн</actor>
+      <actor role="Michael Lancaster">Sam Trammell</actor>
+      <actor role="Peter van Houten">Уилям Дефо</actor>
+    </credits>
     <date>2014</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">126</length>
+    <icon src="https://tvprograma.eu/poster/vinata-v-nashite-zvezdi" />
     <url>https://tvprograma.eu/shows/vinata-v-nashite-zvezdi/</url>
+    <episode-num system="imdb.com">title/tt2582846</episode-num>
+    <star-rating system="IMDb">
+      <value>7.6/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.6/10</value>
+    </star-rating>
   </programme>
   <programme start="20261230042000 +0200" stop="20261230044500 +0200" channel="tivi.34">
     <title lang="bg">Бон Апети</title>
@@ -34197,10 +34385,28 @@
   </programme>
   <programme start="20261230122500 +0200" stop="20261230141500 +0200" channel="tivi.34">
     <title lang="bg">Преследване на щастието</title>
-    <desc lang="bg">Докато се опитва да си възвърне инвестициите в скъпоструващ...</desc>
+    <desc lang="bg">Филмът представя завладяваща история, вдъхновена от живота на Крис Гарднър, търговец от Сан Франциско, който се опитва да изгради бъдеще за себе си и за 5-годишния си син Кристофър. Когато приятелката му Линда ги изоставя, Крис трябва сам да се грижи за Кристофър. Упорството му дава резултат и той получава неплатен стаж в брокерска къща, където само един от двайсетте стажанти ще получи работа.</desc>
+    <credits>
+      <director>Gabriele Muccino</director>
+      <actor role="Chris Gardner">Уил Смит</actor>
+      <actor role="Christopher">Джейдън Смит</actor>
+      <actor role="Linda">Тандиуей Нютън</actor>
+      <actor role="Jay Twistle">Brian Howe</actor>
+      <actor role="Martin Frohm">James Karen</actor>
+      <actor role="Alan Frakesh">Дан Кастеланета</actor>
+    </credits>
     <date>2006</date>
     <category lang="bg">Драма</category>
+    <length units="minutes">118</length>
+    <icon src="https://tvprograma.eu/poster/presledvane-na-shtastieto" />
     <url>https://tvprograma.eu/shows/presledvane-na-shtastieto/</url>
+    <episode-num system="imdb.com">title/tt0454921</episode-num>
+    <star-rating system="IMDb">
+      <value>8.0/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20261230141500 +0200" stop="20261230144000 +0200" channel="tivi.34">
     <title lang="bg">Всички обичат Реймънд</title>
@@ -35757,10 +35963,32 @@
   </programme>
   <programme start="20261228133000 +0200" stop="20261228151500 +0200" channel="tivi.35">
     <title lang="bg">Джеси Стоун: Неочаквани промени</title>
-    <desc lang="bg">В четвъртата част на поредицата за Джеси Стоун...</desc>
+    <desc lang="bg">Джеси Стоун е бившо ченге от Лос Анджелис, което води трудна битка с алкохола. сега той се сблъсква с демони от миналото, когато възстановява разследване на неразкрито убийство отпреди десетилетие. Открил убежище като началник на полицията в малкото градче Парадайс, Стоун отново се връща към този случай и търси погребани улики от престъплението.</desc>
+    <credits>
+      <director>Robert Harmon</director>
+      <actor role="Jesse Stone">Том Селек</actor>
+      <actor role="Rose Gammon">Кати Бейкър</actor>
+      <actor role="Luther 'Suitcase' Simpson">Kohl Sudduth</actor>
+      <actor role="Leeann Lewis">Rebecca Pidgeon</actor>
+      <actor role="Sybil Martin">Шон Йънг</actor>
+      <actor role="Cathleen Holton">Mika Boorem</actor>
+    </credits>
     <date>2007</date>
     <category lang="bg">Криминале</category>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Криминален</category>
+    <category lang="bg">Телевизионен филм</category>
+    <category lang="bg">Трилър</category>
+    <length units="minutes">100</length>
+    <icon src="https://tvprograma.eu/poster/dzhesi-stoun-neochakvani-promeni" />
     <url>https://tvprograma.eu/shows/dzhesi-stoun-neochakvani-promeni/</url>
+    <episode-num system="imdb.com">title/tt0905345</episode-num>
+    <star-rating system="IMDb">
+      <value>7.1/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261228151500 +0200" stop="20261228162000 +0200" channel="tivi.35">
     <title lang="bg">Дарби и Джоан</title>
@@ -38624,10 +38852,33 @@
   </programme>
   <programme start="20270101220000 +0200" stop="20270101235500 +0200" channel="tivi.35">
     <title lang="bg">Джеси Стоун: Тънък лед</title>
-    <desc lang="bg">Джеси Стоун и капитан Хийли са простреляни в Бостън. В...</desc>
+    <desc lang="bg">Тий се оказва въвлечен в улична престрелка, в която е убит неговия партньор и приятел. Вътрешният отдел за разследване на престъпления, вместо да се заеме със случая, изпраща детектива на по-тиха работа в малко градче в провинцията. Но Джеси не може да остави нещата така. Той се заема със собствено разследване, рискувайки не само кариерата, но и живота си. Но в същото време, млада жена от града се обръща с молба към него, да намери изчезналото й дете. Стоун изпада в дълбок конфликт с Вътрешните и е изправен пред труден избор.</desc>
+    <credits>
+      <director>Robert Harmon</director>
+      <actor role="Jesse Stone">Том Селек</actor>
+      <actor role="Rose Gammon">Кати Бейкър</actor>
+      <actor role="Luther 'Suitcase' Simpson">Kohl Sudduth</actor>
+      <actor role="Sidney Greenstreet">Leslie Hope</actor>
+      <actor role="Captain Healy">Stephen McHattie</actor>
+      <actor role="Gino Fish">Уилям Садлър</actor>
+    </credits>
     <date>2009</date>
     <category lang="bg">Криминале</category>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Криминален</category>
+    <category lang="bg">Телевизионен филм</category>
+    <category lang="bg">Мистерия</category>
+    <category lang="bg">Трилър</category>
+    <length units="minutes">88</length>
+    <icon src="https://tvprograma.eu/poster/dzhesi-stoun-tanak-led" />
     <url>https://tvprograma.eu/shows/dzhesi-stoun-tanak-led/</url>
+    <episode-num system="imdb.com">title/tt1064884</episode-num>
+    <star-rating system="IMDb">
+      <value>7.1/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20270101235500 +0200" stop="20270102005000 +0200" channel="tivi.35">
     <title lang="bg">Военни престъпления: Ню Орлиънс</title>
@@ -40054,10 +40305,33 @@
   </programme>
   <programme start="20270104134000 +0200" stop="20270104152000 +0200" channel="tivi.35">
     <title lang="bg">Джеси Стоун: Тънък лед</title>
-    <desc lang="bg">Джеси Стоун и капитан Хийли са простреляни в Бостън. В...</desc>
+    <desc lang="bg">Тий се оказва въвлечен в улична престрелка, в която е убит неговия партньор и приятел. Вътрешният отдел за разследване на престъпления, вместо да се заеме със случая, изпраща детектива на по-тиха работа в малко градче в провинцията. Но Джеси не може да остави нещата така. Той се заема със собствено разследване, рискувайки не само кариерата, но и живота си. Но в същото време, млада жена от града се обръща с молба към него, да намери изчезналото й дете. Стоун изпада в дълбок конфликт с Вътрешните и е изправен пред труден избор.</desc>
+    <credits>
+      <director>Robert Harmon</director>
+      <actor role="Jesse Stone">Том Селек</actor>
+      <actor role="Rose Gammon">Кати Бейкър</actor>
+      <actor role="Luther 'Suitcase' Simpson">Kohl Sudduth</actor>
+      <actor role="Sidney Greenstreet">Leslie Hope</actor>
+      <actor role="Captain Healy">Stephen McHattie</actor>
+      <actor role="Gino Fish">Уилям Садлър</actor>
+    </credits>
     <date>2009</date>
     <category lang="bg">Криминале</category>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Криминален</category>
+    <category lang="bg">Телевизионен филм</category>
+    <category lang="bg">Мистерия</category>
+    <category lang="bg">Трилър</category>
+    <length units="minutes">88</length>
+    <icon src="https://tvprograma.eu/poster/dzhesi-stoun-tanak-led" />
     <url>https://tvprograma.eu/shows/dzhesi-stoun-tanak-led/</url>
+    <episode-num system="imdb.com">title/tt1064884</episode-num>
+    <star-rating system="IMDb">
+      <value>7.1/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104152000 +0200" stop="20270104162000 +0200" channel="tivi.35">
     <title lang="bg">Мистериите на мадам Блан</title>
@@ -40698,10 +40972,30 @@
   </programme>
   <programme start="20261228114000 +0200" stop="20261228132000 +0200" channel="tivi.36">
     <title lang="bg">РПУ Оня свят</title>
-    <desc lang="bg">Наскоро убито ченге се присъединява към екип от зомби...</desc>
+    <desc lang="bg">Шериф Рой Пулсифер е обиграно ченге от РПУ „Оня свят“, специализирано в преследването на бродещите из света на живите мъртъвци, преобразени като обикновени хора. Мисията му? Да арестува и изправи пред закона престъпниците, които се опитват да избягат от правосъдието, като се крият сред нищо неподозиращите жители на Земята.  След като язвителният Рой се сдобива с нов партньор – бившия детектив Ник Уолкър – двамата, трябва да превъзмогнат недоволството от съвместната си работа и да се научат да бъдат истински екип.</desc>
+    <credits>
+      <director>Роберт Швентке</director>
+      <actor role="Roy Pulsipher">Джеф Бриджис</actor>
+      <actor role="Nick Walker">Райън Рейнолдс</actor>
+      <actor role="Bobby Hayes">Кевин Бейкън</actor>
+      <actor role="Proctor">Мери-Луис Паркър</actor>
+      <actor role="Julia">Stephanie Szostak</actor>
+      <actor role="Nawlicki">Робърт Кнепър</actor>
+    </credits>
     <date>2013</date>
     <category lang="bg">Комедия</category>
+    <category lang="bg">Фентъзи</category>
+    <category lang="bg">Екшън</category>
+    <length units="minutes">96</length>
+    <icon src="https://tvprograma.eu/poster/rpu-onya-svyat" />
     <url>https://tvprograma.eu/shows/rpu-onya-svyat/</url>
+    <episode-num system="imdb.com">title/tt0790736</episode-num>
+    <star-rating system="IMDb">
+      <value>5.6/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20261228132000 +0200" stop="20261228134000 +0200" channel="tivi.36">
     <title lang="bg">Семейство Симпсън</title>
@@ -41785,10 +42079,30 @@
   </programme>
   <programme start="20261229220000 +0200" stop="20261230001500 +0200" channel="tivi.36">
     <title lang="bg">Пазители на наследството</title>
-    <desc lang="bg">Създаден по истинската история за най-големия лов на...</desc>
+    <desc lang="bg">Действието се развива по време на Втората Световна Война, когато един необичаен отряд получава невъзможна мисия: да спаси откраднати от Нацистите творби на изкуството и да ги върне на притежателите им.</desc>
+    <credits>
+      <director>Джордж Клуни</director>
+      <actor role="Lt. Frank Stokes">Джордж Клуни</actor>
+      <actor role="Lt. James Granger">Мат Деймън</actor>
+      <actor role="Sgt. Richard Campbell">Бил Мъри</actor>
+      <actor role="Sgt. Walter Garfield">Джон Гудман</actor>
+      <actor role="Claire Simone">Кейт Бланшет</actor>
+      <actor role="2nd Lt. Donald Jeffries">Хю Боневил</actor>
+    </credits>
     <date>2014</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Военен</category>
+    <category lang="bg">Исторически</category>
+    <length units="minutes">118</length>
+    <icon src="https://tvprograma.eu/poster/paziteli-na-nasledstvoto" />
     <url>https://tvprograma.eu/shows/paziteli-na-nasledstvoto/</url>
+    <episode-num system="imdb.com">title/tt2177771</episode-num>
+    <star-rating system="IMDb">
+      <value>6.1/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.1/10</value>
+    </star-rating>
   </programme>
   <programme start="20261230001500 +0200" stop="20261230010500 +0200" channel="tivi.36">
     <title lang="bg">Внимание: Отдел "Издирване"</title>
@@ -42196,10 +42510,30 @@
   </programme>
   <programme start="20261230114000 +0200" stop="20261230134500 +0200" channel="tivi.36">
     <title lang="bg">Пазители на наследството</title>
-    <desc lang="bg">Създаден по истинската история за най-големия лов на...</desc>
+    <desc lang="bg">Действието се развива по време на Втората Световна Война, когато един необичаен отряд получава невъзможна мисия: да спаси откраднати от Нацистите творби на изкуството и да ги върне на притежателите им.</desc>
+    <credits>
+      <director>Джордж Клуни</director>
+      <actor role="Lt. Frank Stokes">Джордж Клуни</actor>
+      <actor role="Lt. James Granger">Мат Деймън</actor>
+      <actor role="Sgt. Richard Campbell">Бил Мъри</actor>
+      <actor role="Sgt. Walter Garfield">Джон Гудман</actor>
+      <actor role="Claire Simone">Кейт Бланшет</actor>
+      <actor role="2nd Lt. Donald Jeffries">Хю Боневил</actor>
+    </credits>
     <date>2014</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Военен</category>
+    <category lang="bg">Исторически</category>
+    <length units="minutes">118</length>
+    <icon src="https://tvprograma.eu/poster/paziteli-na-nasledstvoto" />
     <url>https://tvprograma.eu/shows/paziteli-na-nasledstvoto/</url>
+    <episode-num system="imdb.com">title/tt2177771</episode-num>
+    <star-rating system="IMDb">
+      <value>6.1/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.1/10</value>
+    </star-rating>
   </programme>
   <programme start="20261230134500 +0200" stop="20261230140500 +0200" channel="tivi.36">
     <title lang="bg">Теория за Големия взрив</title>
@@ -42503,10 +42837,30 @@
   </programme>
   <programme start="20261230220000 +0200" stop="20261231000000 +0200" channel="tivi.36">
     <title lang="bg">Туристът</title>
-    <desc lang="bg">По време на пътуване до Европа с цел да излекува разбитото...</desc>
+    <desc lang="bg">Франк е вежлив американец на екскурзия във Венеция. Той се сприятелява с Елиза, прелестна красавица със загадъчна тайна. Скоро техният приятен, безобиден флирт се превръща в сложен възел от заплахи и преследвания. Интерпол, италианската полиция и руски наемен убиец се забъркват в задъхан трилър...</desc>
+    <credits>
+      <director>Флориан Хенкел фон Донерсмарк</director>
+      <actor role="Frank Tupelo">Джони Деп</actor>
+      <actor role="Elise Clifton-Ward">Анджелина Джоли</actor>
+      <actor role="Inspector John Acheson">Пол Бетани</actor>
+      <actor role="Chief Inspector Jones">Timothy Dalton</actor>
+      <actor role="Reginald Shaw">Стивън Беркоф</actor>
+      <actor role="The Englishman">Руфъс Сюъл</actor>
+    </credits>
     <date>2010</date>
     <category lang="bg">Екшън</category>
+    <category lang="bg">Трилър</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">103</length>
+    <icon src="https://tvprograma.eu/poster/turistat" />
     <url>https://tvprograma.eu/shows/turistat/</url>
+    <episode-num system="imdb.com">title/tt1243957</episode-num>
+    <star-rating system="IMDb">
+      <value>6.0/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.2/10</value>
+    </star-rating>
   </programme>
   <programme start="20261231000000 +0200" stop="20261231004500 +0200" channel="tivi.36">
     <title lang="bg">Внимание: Отдел "Издирване"</title>
@@ -42939,10 +43293,30 @@
   </programme>
   <programme start="20261231114000 +0200" stop="20261231132500 +0200" channel="tivi.36">
     <title lang="bg">Туристът</title>
-    <desc lang="bg">По време на пътуване до Европа с цел да излекува разбитото...</desc>
+    <desc lang="bg">Франк е вежлив американец на екскурзия във Венеция. Той се сприятелява с Елиза, прелестна красавица със загадъчна тайна. Скоро техният приятен, безобиден флирт се превръща в сложен възел от заплахи и преследвания. Интерпол, италианската полиция и руски наемен убиец се забъркват в задъхан трилър...</desc>
+    <credits>
+      <director>Флориан Хенкел фон Донерсмарк</director>
+      <actor role="Frank Tupelo">Джони Деп</actor>
+      <actor role="Elise Clifton-Ward">Анджелина Джоли</actor>
+      <actor role="Inspector John Acheson">Пол Бетани</actor>
+      <actor role="Chief Inspector Jones">Timothy Dalton</actor>
+      <actor role="Reginald Shaw">Стивън Беркоф</actor>
+      <actor role="The Englishman">Руфъс Сюъл</actor>
+    </credits>
     <date>2010</date>
     <category lang="bg">Екшън</category>
+    <category lang="bg">Трилър</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">103</length>
+    <icon src="https://tvprograma.eu/poster/turistat" />
     <url>https://tvprograma.eu/shows/turistat/</url>
+    <episode-num system="imdb.com">title/tt1243957</episode-num>
+    <star-rating system="IMDb">
+      <value>6.0/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.2/10</value>
+    </star-rating>
   </programme>
   <programme start="20261231132500 +0200" stop="20261231135000 +0200" channel="tivi.36">
     <title lang="bg">Семейство Симпсън</title>
@@ -44054,10 +44428,29 @@
   </programme>
   <programme start="20270101215500 +0200" stop="20270101235500 +0200" channel="tivi.36">
     <title lang="bg">Запознай се с нашите</title>
-    <desc lang="bg">Работещият като медицинската сестра Грег Фокър се среща с...</desc>
+    <desc lang="bg">Най-напред идва любовта, а после следват разпитите. Неприятностите започват с гръм и трясък, когато симпатягата Грег, който работи като санитар, решава да поиска ръката на приятелката си. Баща ѝ, Джак Бърнс, се оказва бивш агент от ЦРУ, който моментално се зарежда с неприязън към бъдещия си зет и го подлага на кръстосан разпит. Бурята се развихря по време на семейния уикенд - Грег търси всеобщото одобрение, но по законите на Мърфи колкото повече се старае, толкова повече се оплита в лъжи, гафове и злощастни инциденти, докато накрая побърква цялата фамилия...</desc>
+    <credits>
+      <director>Джей Роуч</director>
+      <actor role="Greg Focker">Бен Стилър</actor>
+      <actor role="Jack Byrnes">Робърт Де Ниро</actor>
+      <actor role="Pam Byrnes">Тери Поло</actor>
+      <actor role="Dina Byrnes">Blythe Danner</actor>
+      <actor role="Denny Byrnes">Jon Abrahams</actor>
+      <actor role="Debbie Byrnes">Nicole DeHuff</actor>
+    </credits>
     <date>2000</date>
     <category lang="bg">Комедия</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">109</length>
+    <icon src="https://tvprograma.eu/poster/zapoznay-se-s-nashite" />
     <url>https://tvprograma.eu/shows/zapoznay-se-s-nashite/</url>
+    <episode-num system="imdb.com">title/tt0212338</episode-num>
+    <star-rating system="IMDb">
+      <value>7.0/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.7/10</value>
+    </star-rating>
   </programme>
   <programme start="20270101235500 +0200" stop="20270102004000 +0200" channel="tivi.36">
     <title lang="bg">Внимание: Отдел "Издирване"</title>
@@ -44585,10 +44978,32 @@
   </programme>
   <programme start="20270102140000 +0200" stop="20270102153000 +0200" channel="tivi.36">
     <title lang="bg">Ловен сезон</title>
-    <desc lang="bg">Буг е опитомен мечок гризли, загубил всякакви умения за...</desc>
+    <desc lang="bg">Буг е опитомен мечок гризли, загубил всякакви умения за оцеляване. Един ден обаче той среща Елиът - хилав, бързоговорещ, отчайващо изглеждащ елен и тази среща преобръща живота му. Когато Елиът успява да убеди Буг да изостави разкошния си живот в гаража на добрата лесничейка и да приеме предизвикателствата на широкия свят, нещата бързо излизат от контрол. Преместването им в гората за жалост съвпада с откриването на ловния сезон.</desc>
+    <credits>
+      <director>Roger Allers</director>
+      <director>Jill Culton</director>
+      <actor role="Boog (voice)">Мартин Лорънс</actor>
+      <actor role="Elliot (voice)">Аштън Къчър</actor>
+      <actor role="Shaw (voice)">Гари Синийс</actor>
+      <actor role="Beth (voice)">Дебра Месинг</actor>
+      <actor role="McSquizzy (voice)">Billy Connolly</actor>
+      <actor role="Bobbie (voice)">Georgia Engel</actor>
+    </credits>
     <date>2006</date>
     <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">99</length>
+    <icon src="https://tvprograma.eu/poster/loven-sezon" />
     <url>https://tvprograma.eu/shows/loven-sezon/</url>
+    <episode-num system="imdb.com">title/tt0400717</episode-num>
+    <star-rating system="IMDb">
+      <value>6.1/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.2/10</value>
+    </star-rating>
   </programme>
   <programme start="20270102153000 +0200" stop="20270102155000 +0200" channel="tivi.36">
     <title lang="bg">Семейство Симпсън</title>
@@ -44887,10 +45302,29 @@
   </programme>
   <programme start="20270102215500 +0200" stop="20270103001500 +0200" channel="tivi.36">
     <title lang="bg">Запознай ме с вашите</title>
-    <desc lang="bg">След като семейство Бърнс се запознава със семейство...</desc>
+    <desc lang="bg">Предстои сватбата между Гейлорд и очарователната му годеница. След като той се е запознал с ужасно консервативните ѝ родители, време е бъдещите сватове да се съберат - уикенд във Флорида, където живеят чувствителните хипита Роз и Бърни Фокър. След като е унижен до краен предел от родителите на бъдещата си съпруга, Грег Фокър мисли, че е стигнал дъното, но уви – не е. Предстои му още по-голямо изпитание – да представи на годеницата и семейството ѝ на собствените си родители.</desc>
+    <credits>
+      <director>Джей Роуч</director>
+      <actor role="Greg Focker">Бен Стилър</actor>
+      <actor role="Jack Byrnes">Робърт Де Ниро</actor>
+      <actor role="Bernie Focker">Дъстин Хофман</actor>
+      <actor role="Pam Byrnes">Тери Поло</actor>
+      <actor role="Rozalin Focker">Барбра Страйсънд</actor>
+      <actor role="Dina Byrnes">Blythe Danner</actor>
+    </credits>
     <date>2004</date>
     <category lang="bg">Комедия</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">115</length>
+    <icon src="https://tvprograma.eu/poster/zapoznay-me-s-vashite" />
     <url>https://tvprograma.eu/shows/zapoznay-me-s-vashite/</url>
+    <episode-num system="imdb.com">title/tt0290002</episode-num>
+    <star-rating system="IMDb">
+      <value>6.4/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.3/10</value>
+    </star-rating>
   </programme>
   <programme start="20270103001500 +0200" stop="20270103010000 +0200" channel="tivi.36">
     <title lang="bg">Касъл</title>
@@ -45408,10 +45842,32 @@
   </programme>
   <programme start="20270103140000 +0200" stop="20270103152500 +0200" channel="tivi.36">
     <title lang="bg">Ловен сезон 2</title>
-    <desc lang="bg">След като се влюбва лудо в Жизел, на пътя на Елиът към...</desc>
+    <desc lang="bg">След като се влюбва лудо в Жизел, на пътя на Елиът към олтара, изниква неочаквано препятствие - дакелът мистър Уини е отвлечен от група разглезени домашни любимци, решени да го върнат на собствениците му. Буг, Елиът, МакКуизи, Бъди и останалите горски обитатели организират мащабна спасителна акция за техния приятел под форма на наденица и скоро се озовават във вражеския лагер - света на домашните животни. Водени от фризирания пудел Фифи, питомците нямат намерение да предадат мистър Уини без бой.</desc>
+    <credits>
+      <director>Matthew O'Callaghan</director>
+      <actor role="Elliot (Voice)">Joel McHale</actor>
+      <actor role="Boog (Voice)">Mike Epps</actor>
+      <actor role="Mr. Weenie (voice)">Коди Камерън</actor>
+      <actor role="Bobbie (voice)">Georgia Engel</actor>
+      <actor role="Giselle (Voice)">Джейн Краковски</actor>
+      <actor role="McSquizzy (voice)">Billy Connolly</actor>
+    </credits>
     <date>2008</date>
     <category lang="bg">Анимация</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Телевизионен филм</category>
+    <length units="minutes">76</length>
+    <icon src="https://tvprograma.eu/poster/loven-sezon-2" />
     <url>https://tvprograma.eu/shows/loven-sezon-2/</url>
+    <episode-num system="imdb.com">title/tt1107365</episode-num>
+    <star-rating system="IMDb">
+      <value>5.5/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20270103152500 +0200" stop="20270103155000 +0200" channel="tivi.36">
     <title lang="bg">Семейство Симпсън</title>
@@ -45710,10 +46166,29 @@
   </programme>
   <programme start="20270103215500 +0200" stop="20270103235000 +0200" channel="tivi.36">
     <title lang="bg">Запознай се с малките</title>
-    <desc lang="bg">10 години след втората част Грег е на път да премине на...</desc>
+    <desc lang="bg">10 години след втората част Грег е на път да премине на “ти” със своя твърдоглав тъст Джак. Сега, изпаднал в тежко финансово положение, непохватният татко Грег е принуден да работи във фармацевтична компания. Това автоматично съживява подозренията на тъста му Джак и бившият агент на ЦРУ се завръща в играта на нерви с любимия си опонент.</desc>
+    <credits>
+      <director>Пол Вайц</director>
+      <actor role="Greg Focker">Бен Стилър</actor>
+      <actor role="Jack Byrnes">Робърт Де Ниро</actor>
+      <actor role="Pam Byrnes-Focker">Тери Поло</actor>
+      <actor role="Kevin Rawley">Оуен Уилсън</actor>
+      <actor role="Bernie Focker">Дъстин Хофман</actor>
+      <actor role="Rozalin Focker">Барбра Страйсънд</actor>
+    </credits>
     <date>2010</date>
     <category lang="bg">Комедия</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">110</length>
+    <icon src="https://tvprograma.eu/poster/zapoznay-se-s-malkite" />
     <url>https://tvprograma.eu/shows/zapoznay-se-s-malkite/</url>
+    <episode-num system="imdb.com">title/tt0970866</episode-num>
+    <star-rating system="IMDb">
+      <value>5.5/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.7/10</value>
+    </star-rating>
   </programme>
   <programme start="20270103235000 +0200" stop="20270104001500 +0200" channel="tivi.36">
     <title lang="bg">Теория за Големия взрив</title>
@@ -46139,10 +46614,29 @@
   </programme>
   <programme start="20270104112500 +0200" stop="20270104132000 +0200" channel="tivi.36">
     <title lang="bg">Запознай се с нашите</title>
-    <desc lang="bg">Работещият като медицинската сестра Грег Фокър се среща с...</desc>
+    <desc lang="bg">Най-напред идва любовта, а после следват разпитите. Неприятностите започват с гръм и трясък, когато симпатягата Грег, който работи като санитар, решава да поиска ръката на приятелката си. Баща ѝ, Джак Бърнс, се оказва бивш агент от ЦРУ, който моментално се зарежда с неприязън към бъдещия си зет и го подлага на кръстосан разпит. Бурята се развихря по време на семейния уикенд - Грег търси всеобщото одобрение, но по законите на Мърфи колкото повече се старае, толкова повече се оплита в лъжи, гафове и злощастни инциденти, докато накрая побърква цялата фамилия...</desc>
+    <credits>
+      <director>Джей Роуч</director>
+      <actor role="Greg Focker">Бен Стилър</actor>
+      <actor role="Jack Byrnes">Робърт Де Ниро</actor>
+      <actor role="Pam Byrnes">Тери Поло</actor>
+      <actor role="Dina Byrnes">Blythe Danner</actor>
+      <actor role="Denny Byrnes">Jon Abrahams</actor>
+      <actor role="Debbie Byrnes">Nicole DeHuff</actor>
+    </credits>
     <date>2000</date>
     <category lang="bg">Комедия</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">109</length>
+    <icon src="https://tvprograma.eu/poster/zapoznay-se-s-nashite" />
     <url>https://tvprograma.eu/shows/zapoznay-se-s-nashite/</url>
+    <episode-num system="imdb.com">title/tt0212338</episode-num>
+    <star-rating system="IMDb">
+      <value>7.0/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.7/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104132000 +0200" stop="20270104134500 +0200" channel="tivi.36">
     <title lang="bg">Семейство Симпсън</title>
@@ -73718,7 +74212,7 @@
   <programme start="20261228190000 +0200" stop="20261228200000 +0200" channel="tivi.66">
     <title lang="bg">Доктор Джеф: Ветеринарят от Скалистите планини</title>
     <sub-title lang="bg">Втори шанс</sub-title>
-    <desc lang="bg">Във ветеринарната клиника Planned Pethood Plus в Денвър няма „обикновен ден“. За над 80 000 клиенти и техните любимци клиниката и нейният нестандартен ветеринарен лекар по спешна медицина д-р Джеф Йънг са последна надежда и може би разликата между живота и смъртта.</desc>
+    <desc lang="bg">Когато две чихуахуа са намерени изоставени в дъждовна шахта, д-р Джеф и екипът му са готови на всичко, за да им помогнат. След това д-р Джеф прави изненадващо откритие, когато странните хранителни навици на една котка застрашават живота ѝ.</desc>
     <credits>
       <actor role="Self">Jeff Young</actor>
     </credits>
@@ -75480,7 +75974,7 @@
   <programme start="20270102112000 +0200" stop="20270102121500 +0200" channel="tivi.66">
     <title lang="bg">Доктор Джеф: Ветеринарят от Скалистите планини</title>
     <sub-title lang="bg">Пази се от котката</sub-title>
-    <desc lang="bg">Във ветеринарната клиника Planned Pethood Plus в Денвър няма „обикновен ден“. За над 80 000 клиенти и техните любимци клиниката и нейният нестандартен ветеринарен лекар по спешна медицина д-р Джеф Йънг са последна надежда и може би разликата между живота и смъртта.</desc>
+    <desc lang="bg">Джеф за първи път оперира прасе; куче с пяна на устата се нуждае от незабавна помощ; Линдзи е изненадана, докато лекува болно куче от породата голдъндудъл.</desc>
     <credits>
       <actor role="Self">Jeff Young</actor>
     </credits>
@@ -75501,7 +75995,7 @@
   <programme start="20270102121500 +0200" stop="20270102131000 +0200" channel="tivi.66">
     <title lang="bg">Доктор Джеф: Ветеринарят от Скалистите планини</title>
     <sub-title lang="bg">Температурата се покачва</sub-title>
-    <desc lang="bg">Във ветеринарната клиника Planned Pethood Plus в Денвър няма „обикновен ден“. За над 80 000 клиенти и техните любимци клиниката и нейният нестандартен ветеринарен лекар по спешна медицина д-р Джеф Йънг са последна надежда и може би разликата между живота и смъртта.</desc>
+    <desc lang="bg">Кученце със счупен крак е спасено от приют в Оклахома; куче се нуждае от спешно лечение, след като е изяло кутия шоколадови бонбони с марихуана.</desc>
     <credits>
       <actor role="Self">Jeff Young</actor>
     </credits>
@@ -75929,7 +76423,7 @@
   <programme start="20270103112000 +0200" stop="20270103121500 +0200" channel="tivi.66">
     <title lang="bg">Доктор Джеф: Ветеринарят от Скалистите планини</title>
     <sub-title lang="bg">Спасени по чудо</sub-title>
-    <desc lang="bg">Във ветеринарната клиника Planned Pethood Plus в Денвър няма „обикновен ден“. За над 80 000 клиенти и техните любимци клиниката и нейният нестандартен ветеринарен лекар по спешна медицина д-р Джеф Йънг са последна надежда и може би разликата между живота и смъртта.</desc>
+    <desc lang="bg">Кученце е счупило крака си, след като е скочило от каросерията на камион; Рейчъл се грижи за котка, ранена при сбиване със съседското куче; ученици от четвърти клас се надяват Джеф да спаси домашния им любимец таралеж.</desc>
     <credits>
       <actor role="Self">Jeff Young</actor>
     </credits>
@@ -75950,7 +76444,7 @@
   <programme start="20270103121500 +0200" stop="20270103131000 +0200" channel="tivi.66">
     <title lang="bg">Доктор Джеф: Ветеринарят от Скалистите планини</title>
     <sub-title lang="bg">На живот и смърт</sub-title>
-    <desc lang="bg">Във ветеринарната клиника Planned Pethood Plus в Денвър няма „обикновен ден“. За над 80 000 клиенти и техните любимци клиниката и нейният нестандартен ветеринарен лекар по спешна медицина д-р Джеф Йънг са последна надежда и може би разликата между живота и смъртта.</desc>
+    <desc lang="bg">Д-р Джеф бърза да спаси краката на кученце, блъснато от кола, след като се е отвързало. Новоназначеният ветеринарен лекар за екзотични животни д-р Байер лекува бирмански питон, който губи тегло.</desc>
     <credits>
       <actor role="Self">Jeff Young</actor>
     </credits>
@@ -111674,10 +112168,30 @@
   </programme>
   <programme start="20270101164000 +0200" stop="20270101190000 +0200" channel="tivi.615">
     <title lang="bg">Наистина любов</title>
-    <desc lang="bg">Режисьор: Ричард Къртис. В ролите: Хю Грант, Ема Томпсън,...</desc>
+    <desc lang="bg">Все повече хора споделят идеята, че живеем в свят, изпълнен с омраза и алчност - но на мен не ми изглежда така - струва ми се, че любовта е навсякъде. Със заразителен смях, с опустошителни последици - неочаквана, нежелана, необяснима, грубовата, ненадмината - любовта наистина е навсякъде около нас. За писател, скрил се в южна Франция да лекува разбитото си сърце, който открива любовта край езерото... За жена с удобен брак, която подозира, че съпругът ѝ се изплъзва...</desc>
+    <credits>
+      <director>Ричард Къртис</director>
+      <actor role="The Prime Minister">Хю Грант</actor>
+      <actor role="Harry">Алън Рикман</actor>
+      <actor role="Karen">Ема Томпсън</actor>
+      <actor role="Daniel">Лиъм Нийсън</actor>
+      <actor role="Natalie">Martine McCutcheon</actor>
+      <actor role="Jamie Bennett">Колин Фърт</actor>
+    </credits>
     <date>2003</date>
     <category lang="bg">Комедия</category>
+    <category lang="bg">Романс</category>
+    <category lang="bg">Драма</category>
+    <length units="minutes">135</length>
+    <icon src="https://tvprograma.eu/poster/naistina-lyubov" />
     <url>https://tvprograma.eu/shows/naistina-lyubov/</url>
+    <episode-num system="imdb.com">title/tt0314331</episode-num>
+    <star-rating system="IMDb">
+      <value>7.5/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.1/10</value>
+    </star-rating>
   </programme>
   <programme start="20270101190000 +0200" stop="20270101204000 +0200" channel="tivi.615">
     <title lang="bg">40 дни и 40 нощи</title>
@@ -112606,10 +113120,30 @@
   </programme>
   <programme start="20270104134500 +0200" stop="20270104153000 +0200" channel="tivi.615">
     <title lang="bg">Вярвай му</title>
-    <desc lang="bg">Режисьор: Барт Фройндлих. В ролите: Дейвид Духовни,...</desc>
+    <desc lang="bg">Две двойки - едната семейна, а другата живееща на семейни начала - демонстрират перипетиите на живота. Ребека /ДЖУЛИАН МУР/ и Том /ДЕЙВИД ДУХОВНИ/ на пръв поглед са щастливо семейство. Тя е преуспяваща актриса, а той си стои вкъщи и гледа децата. Но под повърхността нещата са различни. Ребека вече се дразни от прекаления сексуален апетит на съпруга си, а той съвсем сериозно възнамерява да си намери любовница. И така стигат до помощта на психоаналитик. Успоредно с това братът на Ребека, Тоби /БИЛ КРУДЪП/, от седем години ходи с Илейн /МАГИ ГИЛЕНХААЛ/, но не иска да се жени, докато тя отчаяно се стреми към семеен живот. Нещата се разбъркват, когато Тоби среща своята колежка /ЕВА МЕНДЕС/, решила да изневери на съпруга си, а Илейн се запознава с музикант-чужденец, който се бори за зелена карта. И трагикомедията започва!</desc>
+    <credits>
+      <director>Барт Фройндлих</director>
+      <actor role="Tom">Дейвид Духовни</actor>
+      <actor role="Rebecca">Джулиан Мур</actor>
+      <actor role="Tobey">Били Крудъп</actor>
+      <actor role="Elaine">Маги Джилънхол</actor>
+      <actor role="Jasper Bernard">Justin Bartha</actor>
+      <actor role="Faith Faison">Ева Мендес</actor>
+    </credits>
     <date>2005</date>
     <category lang="bg">Комедия</category>
-    <url>https://tvprograma.eu/shows/vyarvay-mu/</url>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">103</length>
+    <icon src="https://tvprograma.eu/poster/vyarvay-mu-2005" />
+    <url>https://tvprograma.eu/shows/vyarvay-mu-2005/</url>
+    <episode-num system="imdb.com">title/tt0427968</episode-num>
+    <star-rating system="IMDb">
+      <value>5.7/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.2/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104153000 +0200" stop="20270104170500 +0200" channel="tivi.615">
     <title lang="bg">Брачен живот</title>
@@ -115567,12 +116101,33 @@
   </programme>
   <programme start="20261228040000 +0200" stop="20261228060000 +0200" channel="tivi.621">
     <title lang="bg">Трите Хикса: Отново в играта</title>
-    <desc lang="bg">Режисьор: Ди Джей Карузо. В...</desc>
+    <desc lang="bg">Екстремната поредица, която разказва за атлета, превърнат в правителствен шпионин, Ксандър Кейдж, се завръща с трети филм. Този път Кейдж ще трябва да излезе от изгнанието, което сам е избрал и да се сблъска със смъртоносния алфа боец Чианг и неговия екип, за да обезвредят „Кутията на Пандора“ – оръжие, смятано за непобедимо. След като събира изцяло нов, пристрастен към адреналина отбор на своя страна, Ксандър се оказва в центъра на смъртоносна конспирация на най-високите етажи на властта.</desc>
+    <credits>
+      <director>Ди Джей Карузо</director>
+      <actor role="Xander Cage">Вин Дизел</actor>
+      <actor role="Xiang">甄子丹</actor>
+      <actor role="Adele Wolff">Ruby Rose</actor>
+      <actor role="Serena Unger">Deepika Padukone</actor>
+      <actor role="Jane Marke">Тони Колет</actor>
+      <actor role="Agent Augustus Gibbons">Самюъл Джаксън</actor>
+    </credits>
     <date>2017</date>
     <category lang="bg">Приключенски</category>
+    <category lang="bg">Екшън</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Криминален</category>
+    <length units="minutes">100</length>
+    <icon src="https://tvprograma.eu/poster/trite-hiksa-otnovo-v-igrata" />
     <url>https://tvprograma.eu/shows/trite-hiksa-otnovo-v-igrata/</url>
     <country lang="bg">Китай</country>
+    <episode-num system="imdb.com">title/tt1293847</episode-num>
     <previously-shown />
+    <star-rating system="IMDb">
+      <value>5.2/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.1/10</value>
+    </star-rating>
   </programme>
   <programme start="20261228060000 +0200" stop="20261228064500 +0200" channel="tivi.621">
     <title lang="bg">Синя кръв</title>
@@ -116914,11 +117469,31 @@
   </programme>
   <programme start="20261230215000 +0200" stop="20261230235000 +0200" channel="tivi.621">
     <title lang="bg">РПУ "Оня свят</title>
-    <desc lang="bg">Режисьор: Робърт Швентке. В ролите: Райън Рейнолдс,...</desc>
+    <desc lang="bg">Шериф Рой Пулсифер е обиграно ченге от РПУ „Оня свят“, специализирано в преследването на бродещите из света на живите мъртъвци, преобразени като обикновени хора. Мисията му? Да арестува и изправи пред закона престъпниците, които се опитват да избягат от правосъдието, като се крият сред нищо неподозиращите жители на Земята.  След като язвителният Рой се сдобива с нов партньор – бившия детектив Ник Уолкър – двамата, трябва да превъзмогнат недоволството от съвместната си работа и да се научат да бъдат истински екип.</desc>
+    <credits>
+      <director>Роберт Швентке</director>
+      <actor role="Roy Pulsipher">Джеф Бриджис</actor>
+      <actor role="Nick Walker">Райън Рейнолдс</actor>
+      <actor role="Bobby Hayes">Кевин Бейкън</actor>
+      <actor role="Proctor">Мери-Луис Паркър</actor>
+      <actor role="Julia">Stephanie Szostak</actor>
+      <actor role="Nawlicki">Робърт Кнепър</actor>
+    </credits>
     <date>2013</date>
     <category lang="bg">Екшън</category>
+    <category lang="bg">Фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">96</length>
+    <icon src="https://tvprograma.eu/poster/rpu-onya-svyat" />
     <url>https://tvprograma.eu/shows/rpu-onya-svyat/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt0790736</episode-num>
+    <star-rating system="IMDb">
+      <value>5.6/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20261230235000 +0200" stop="20261231013000 +0200" channel="tivi.621">
     <title lang="bg">Да преживееш нощта</title>
@@ -118172,12 +118747,32 @@
   </programme>
   <programme start="20270102160000 +0200" stop="20270102175000 +0200" channel="tivi.621">
     <title lang="bg">РПУ "Оня свят</title>
-    <desc lang="bg">Режисьор: Робърт Швентке. В ролите: Райън...</desc>
+    <desc lang="bg">Шериф Рой Пулсифер е обиграно ченге от РПУ „Оня свят“, специализирано в преследването на бродещите из света на живите мъртъвци, преобразени като обикновени хора. Мисията му? Да арестува и изправи пред закона престъпниците, които се опитват да избягат от правосъдието, като се крият сред нищо неподозиращите жители на Земята.  След като язвителният Рой се сдобива с нов партньор – бившия детектив Ник Уолкър – двамата, трябва да превъзмогнат недоволството от съвместната си работа и да се научат да бъдат истински екип.</desc>
+    <credits>
+      <director>Роберт Швентке</director>
+      <actor role="Roy Pulsipher">Джеф Бриджис</actor>
+      <actor role="Nick Walker">Райън Рейнолдс</actor>
+      <actor role="Bobby Hayes">Кевин Бейкън</actor>
+      <actor role="Proctor">Мери-Луис Паркър</actor>
+      <actor role="Julia">Stephanie Szostak</actor>
+      <actor role="Nawlicki">Робърт Кнепър</actor>
+    </credits>
     <date>2013</date>
     <category lang="bg">Екшън</category>
+    <category lang="bg">Фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">96</length>
+    <icon src="https://tvprograma.eu/poster/rpu-onya-svyat" />
     <url>https://tvprograma.eu/shows/rpu-onya-svyat/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt0790736</episode-num>
     <previously-shown />
+    <star-rating system="IMDb">
+      <value>5.6/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20270102175000 +0200" stop="20270102200000 +0200" channel="tivi.621">
     <title lang="bg">Китайски зодиак</title>
@@ -118537,11 +119132,30 @@
   </programme>
   <programme start="20270103200000 +0200" stop="20270103221000 +0200" channel="tivi.621">
     <title lang="bg">Запознай се с нашите</title>
-    <desc lang="bg">Режисьор: Джей Роуч. В ролите: Робърт Де Ниро, Бен...</desc>
+    <desc lang="bg">Най-напред идва любовта, а после следват разпитите. Неприятностите започват с гръм и трясък, когато симпатягата Грег, който работи като санитар, решава да поиска ръката на приятелката си. Баща ѝ, Джак Бърнс, се оказва бивш агент от ЦРУ, който моментално се зарежда с неприязън към бъдещия си зет и го подлага на кръстосан разпит. Бурята се развихря по време на семейния уикенд - Грег търси всеобщото одобрение, но по законите на Мърфи колкото повече се старае, толкова повече се оплита в лъжи, гафове и злощастни инциденти, докато накрая побърква цялата фамилия...</desc>
+    <credits>
+      <director>Джей Роуч</director>
+      <actor role="Greg Focker">Бен Стилър</actor>
+      <actor role="Jack Byrnes">Робърт Де Ниро</actor>
+      <actor role="Pam Byrnes">Тери Поло</actor>
+      <actor role="Dina Byrnes">Blythe Danner</actor>
+      <actor role="Denny Byrnes">Jon Abrahams</actor>
+      <actor role="Debbie Byrnes">Nicole DeHuff</actor>
+    </credits>
     <date>2000</date>
     <category lang="bg">Комедия</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">109</length>
+    <icon src="https://tvprograma.eu/poster/zapoznay-se-s-nashite" />
     <url>https://tvprograma.eu/shows/zapoznay-se-s-nashite/</url>
     <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt0212338</episode-num>
+    <star-rating system="IMDb">
+      <value>7.0/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.7/10</value>
+    </star-rating>
   </programme>
   <programme start="20270103221000 +0200" stop="20270104001000 +0200" channel="tivi.621">
     <title lang="bg">Зулендър 2</title>
@@ -121644,63 +122258,95 @@
   </programme>
   <programme start="20270104064500 +0200" stop="20270104074500 +0200" channel="tivi.622">
     <title lang="bg">Диво сърце</title>
-    <desc lang="bg">Необикновената драматична история проследява съдбата на смелия, млад и красив Юсуф, наричан в квартала си още „Диво сърце”. Сърцето на героя на Кенан е изпълнено с негодувание срещу неправдите и упадъка на обществото, от което самият той е част… и срещу човека, който получава всичко, което желае – мафиотския бос, наричан „Големия брат”. Съдбата обаче поднася неочаквана изненада, когато красивата и невинна дъщеря на мафиота се влюбва в непокорния Юсуф.</desc>
+    <desc lang="bg">Ани е на 11 и светът ѝ се разпада – нов дом, ново училище и усещането, че никъде не принадлежи. Откъсната от приятелите си и попаднала в среда на подигравки и изолация, тя трябва да се справи с нещо много по-трудно от преместването – да намери мястото си. Единственият, който ѝ подава ръка, е Лоренц – момче, което също стои встрани от останалите, но разбира езика на природата. Всичко се променя, когато Ани среща Диво сърце – необуздан кон, който отразява собствената ѝ нужда от свобода. Между тях се създава рядка и почти магична връзка – доверие, което не се учи, а се усеща. Но тази свобода има цена.</desc>
     <credits>
-      <actor role="Yusuf Miroğlu">Кенан Имирзалъолу</actor>
-      <actor role="Savaş Doğan">Kürşat Alnıaçık</actor>
-      <actor role="Nazlı">Mehtap Bayri</actor>
-      <actor role="Ali">Atilla Karagöz</actor>
-      <actor role="Gülçin">Elif İnci</actor>
-      <actor role="Kuşçu Hamza">Emin Gürsoy</actor>
+      <director>Markus Dietrich</director>
+      <actor role="Anni Sommer">Martha Haberland</actor>
+      <actor role="Lorenz">Franz Ferdinand Krause</actor>
+      <actor>Anna Schudt</actor>
+      <actor role="Mark">Christoph Letkowski</actor>
+      <actor role="Katrin Sommer">Sophie Lutz</actor>
+      <actor role="Graf von Merfeld">Dieter Hallervorden</actor>
     </credits>
     <date>2023</date>
     <category lang="bg">Драма</category>
-    <category lang="bg">Екшън и приключение</category>
-    <icon src="https://tvprograma.eu/poster/divo-sartse" />
-    <url>https://tvprograma.eu/shows/divo-sartse/</url>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Приключение</category>
+    <length units="minutes">93</length>
+    <icon src="https://tvprograma.eu/poster/divo-sartse-2023" />
+    <url>https://tvprograma.eu/shows/divo-sartse-2023/</url>
     <country lang="bg">Турция</country>
+    <episode-num system="imdb.com">title/tt26443400</episode-num>
     <previously-shown />
     <star-rating system="IMDb">
-      <value>7.6/10</value>
+      <value>5.9/10</value>
     </star-rating>
     <star-rating system="TMDB">
-      <value>7.3/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20270104074500 +0200" stop="20270104090000 +0200" channel="tivi.622">
     <title lang="bg">Наследство</title>
-    <desc lang="bg">Режисьор: Нана Стамболишвили, Мелих Йоз Кая и др.. В...</desc>
+    <desc lang="bg">Сестрите Мейси и Савана – може и да нямат много, но имат най-важното – перфектен план. Със западащо кафене на ръба на фалита, те решават да спечелят доверието и обичта на неизлечимо болната си, но властна и богата леля Хилда с една-единствена надежда – да се доберат до огромното ѝ наследство. Скоро обаче Мейси и Савана разбират, че има и други роднини с абсолютно същите намерения...</desc>
     <credits>
-      <actor role="Andrey Prokhorov, Roman Prokhorov">Александр Балуев</actor>
-      <actor role="Stanislav Prokhorov, Nikolay Prokhorov">Александр Домогаров</actor>
-      <actor role="Liza Prokhorova">Марина Зудина</actor>
-      <actor role="Kostya, Liza's son">Даниил Белых</actor>
-      <actor role="Marina Prokhorova">Елена Дробышева</actor>
-      <actor role="Rita Prokhorova">Мария Андреева</actor>
+      <director>Dean Craig</director>
+      <actor role="Macey">Тони Колет</actor>
+      <actor role="Savanna">Ана Фарис</actor>
+      <actor role="Richard">Дейвид Духовни</actor>
+      <actor role="Beatrice">Rosemarie DeWitt</actor>
+      <actor role="Aunt Hilda Beauchamp">Катлийн Търнър</actor>
+      <actor role="James">Рон Ливингстън</actor>
     </credits>
     <date>2023</date>
     <category lang="bg">Драма</category>
-    <category lang="bg">Мистерия</category>
-    <category lang="bg">Екшън и приключение</category>
-    <icon src="https://tvprograma.eu/poster/nasledstvo" />
-    <url>https://tvprograma.eu/shows/nasledstvo/</url>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">96</length>
+    <icon src="https://tvprograma.eu/poster/nasledstvo-2023" />
+    <url>https://tvprograma.eu/shows/nasledstvo-2023/</url>
     <country lang="bg">Турция</country>
+    <episode-num system="imdb.com">title/tt16302202</episode-num>
+    <star-rating system="IMDb">
+      <value>5.3/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>5.4/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104090000 +0200" stop="20270104100000 +0200" channel="tivi.622">
     <title lang="bg">Предателство</title>
-    <desc lang="bg">Режисьор: Вахиде Перчин, Еркан Кесал и...</desc>
+    <desc lang="bg">През последните месеци на Втората световна война нацистки офицер, назначен да защитава разкъсаната от войната фронтова линия в Холандия, решава да рискува живота си, за да защити еврейско семейство, което се крие.</desc>
+    <credits>
+      <director>Dennis Bots</director>
+      <director>Thomas Nauw</director>
+      <actor role="Ludwig Mengelberg">Peter Nillesen</actor>
+      <actor role="Martin Schoonma">Dirk Gunther Mohr</actor>
+      <actor role="Zelda Wening">Berit van der Wouw</actor>
+      <actor role="Jan Wesseling">Gerhard Meyer</actor>
+      <actor role="Hendrik Wesseling">Dennis van Ooyen</actor>
+      <actor role="Andreas Hartmann">Andreas Lessig</actor>
+    </credits>
     <date>2023</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/predatelstvo/</url>
+    <category lang="bg">Военен</category>
+    <length units="minutes">87</length>
+    <icon src="https://tvprograma.eu/poster/predatelstvo-2023" />
+    <url>https://tvprograma.eu/shows/predatelstvo-2023/</url>
     <country lang="bg">Турция</country>
+    <episode-num system="imdb.com">title/tt9407558</episode-num>
     <previously-shown />
+    <star-rating system="IMDb">
+      <value>5.2/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>4.5/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104100000 +0200" stop="20270104110000 +0200" channel="tivi.622">
     <title lang="bg">Лабиринт към щастието</title>
     <desc lang="bg">Режисьор: Джемре Курум, Хакан Динчкол и др.. Една...</desc>
     <date>2022</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/labirint-kam-shtastieto/</url>
+    <url>https://tvprograma.eu/shows/labirint-kam-shtastieto-2022/</url>
     <country lang="bg">Турция</country>
   </programme>
   <programme start="20270104110000 +0200" stop="20270104120000 +0200" channel="tivi.622">
@@ -121708,183 +122354,67 @@
     <desc lang="bg">Режисьор: Джемре Курум, Хакан Динчкол и др.. Една...</desc>
     <date>2022</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/labirint-kam-shtastieto/</url>
+    <url>https://tvprograma.eu/shows/labirint-kam-shtastieto-2022/</url>
     <country lang="bg">Турция</country>
   </programme>
   <programme start="20270104120000 +0200" stop="20270104130000 +0200" channel="tivi.622">
     <title lang="bg">Нощна приказка</title>
-    <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
-    <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
-      <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
-      <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
-      <actor role="Raşit Kara">Mesut Akusta</actor>
-      <actor role="Süreyya Yılmaz">Özlem Türkad</actor>
-      <actor role="Selim Allame">Eren Vurdem</actor>
-    </credits>
+    <desc lang="bg">Режисьор: Бурак Дениз, Гюркан Уйгун и...</desc>
     <date>2024</date>
     <category lang="bg">Драма</category>
-    <icon src="https://tvprograma.eu/poster/noshtna-prikazka" />
-    <url>https://tvprograma.eu/shows/noshtna-prikazka/</url>
+    <url>https://tvprograma.eu/shows/noshtna-prikazka-2024/</url>
     <country lang="bg">Турция</country>
     <previously-shown />
-    <star-rating system="IMDb">
-      <value>5.8/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104130000 +0200" stop="20270104140000 +0200" channel="tivi.622">
     <title lang="bg">Нощна приказка</title>
-    <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
-    <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
-      <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
-      <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
-      <actor role="Raşit Kara">Mesut Akusta</actor>
-      <actor role="Süreyya Yılmaz">Özlem Türkad</actor>
-      <actor role="Selim Allame">Eren Vurdem</actor>
-    </credits>
+    <desc lang="bg">Режисьор: Бурак Дениз, Гюркан Уйгун и...</desc>
     <date>2024</date>
     <category lang="bg">Драма</category>
-    <icon src="https://tvprograma.eu/poster/noshtna-prikazka" />
-    <url>https://tvprograma.eu/shows/noshtna-prikazka/</url>
+    <url>https://tvprograma.eu/shows/noshtna-prikazka-2024/</url>
     <country lang="bg">Турция</country>
     <previously-shown />
-    <star-rating system="IMDb">
-      <value>5.8/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104140000 +0200" stop="20270104150000 +0200" channel="tivi.622">
     <title lang="bg">Мечтата на Ешреф</title>
-    <desc lang="bg">Ешреф е млад мъж, чийто живот е изпълнен с мечти, които изглеждат непостижими в суровата реалност, в която живее. Всичко се променя, когато съдбата го среща с Рюя – момиче, чието име означава „сън“. Тяхната среща не е просто случайна, а началото на една дълбока и сложна история, в която любовта се изправя срещу социалните различия и семейните тайни.
-
-Докато Ешреф се опитва да защити близките си и да намери своето място под слънцето, той трябва да реши дали е готов да плати цената на своята „мечта“ (Рюя). Сериалът разказва за надеждата, която ни държи живи, и за трудния път, по който трябва да преминем, за да превърнем сънищата си в реалност.</desc>
-    <credits>
-      <actor role="Eşref Tek">Çağatay Ulusoy</actor>
-      <actor role="Nisan Akyol">Демет Йоздемир</actor>
-      <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
-      <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
-      <actor role="Müslüm Çermik">Tolga Tekin</actor>
-    </credits>
+    <desc lang="bg">Режисьор: Демет Йоздемир, Неджип Мемили...</desc>
     <date>2026</date>
     <category lang="bg">Драма</category>
-    <category lang="bg">Екшън и приключение</category>
-    <category lang="bg">Криминален</category>
-    <icon src="https://tvprograma.eu/poster/mechtata-na-eshref" />
-    <url>https://tvprograma.eu/shows/mechtata-na-eshref/</url>
+    <url>https://tvprograma.eu/shows/mechtata-na-eshref-2026/</url>
     <country lang="bg">Турция</country>
     <previously-shown />
-    <star-rating system="IMDb">
-      <value>6.8/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>6.9/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104150000 +0200" stop="20270104160000 +0200" channel="tivi.622">
     <title lang="bg">Завинаги</title>
-    <desc lang="bg">Д-р Хенри Морган, известен нюйоркски медицински следовател, който е безсмъртен. За 200 години, е успял дискретно да се прикрие, без никой да разбере неговото състояние. Задачата му става особено сложна, когато се среща с детектив Джо Мартинес от нюйоркската полиция - помага в разрешаването на престъпления.</desc>
-    <credits>
-      <actor role="Henry Morgan">Ioan Gruffudd</actor>
-      <actor role="Abe">Джъд Хирш</actor>
-      <actor role="Detective Jo Martinez">Alana de la Garza</actor>
-      <actor role="Lt. Joanne Reece">Lorraine Toussaint</actor>
-      <actor role="Detective Hanson">Donnie Keshawarz</actor>
-      <actor role="Lucas">Джоел Мур</actor>
-    </credits>
+    <desc lang="bg">Режисьор: Йозджан Дениз, Аслъ Енвер и др.....</desc>
     <date>2017</date>
     <category lang="bg">Романтика</category>
-    <category lang="bg">Драма</category>
-    <category lang="bg">Криминален</category>
-    <category lang="bg">Мистерия</category>
-    <category lang="bg">Научна-фантастика и фентъзи</category>
-    <icon src="https://tvprograma.eu/poster/zavinagi" />
-    <url>https://tvprograma.eu/shows/zavinagi/</url>
+    <url>https://tvprograma.eu/shows/zavinagi-2017/</url>
     <country lang="bg">Турция</country>
-    <star-rating system="IMDb">
-      <value>8.2/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>7.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104160000 +0200" stop="20270104170000 +0200" channel="tivi.622">
     <title lang="bg">Моето име е Мелек</title>
-    <desc lang="bg">Мелек ще изгради живота си наново заедно със семейството и децата си. Тя се бори да оцелее с трите си деца.</desc>
-    <credits>
-      <actor role="Melek Karadağ/Şirhan">Nehir Erdoğan</actor>
-      <actor role="Alpay Yıldırım">Kaan Çakır</actor>
-      <actor role="Seyit Ali Karadağ">Mehmet Çevik</actor>
-      <actor role="Nefise Karadağ">Şerif Sezer</actor>
-      <actor role="Defne Yıldırım/Şirhan">Rabia Soytürk</actor>
-      <actor role="Kerem Yıldırım">Ulvi Kahyaoğlu</actor>
-    </credits>
+    <desc lang="bg">Режисьор: Нехир Ердоган, Шериф Сезер и др.....</desc>
     <date>2020</date>
     <category lang="bg">Драма</category>
-    <category lang="bg">Семеен</category>
-    <icon src="https://tvprograma.eu/poster/moeto-ime-e-melek" />
-    <url>https://tvprograma.eu/shows/moeto-ime-e-melek/</url>
+    <url>https://tvprograma.eu/shows/moeto-ime-e-melek-2020/</url>
     <country lang="bg">Турция</country>
-    <star-rating system="IMDb">
-      <value>5.7/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>6.7/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104170000 +0200" stop="20270104180000 +0200" channel="tivi.622">
     <title lang="bg">Имало едно време в Чукурова</title>
-    <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
-    <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
-      <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
-      <actor role="Saniye Taşkın">Selin Yeninci</actor>
-      <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
-      <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
-    </credits>
+    <desc lang="bg">Режисьор: Хилал Алтънбилек, Бюлент Полат и др.....</desc>
     <date>2019</date>
     <category lang="bg">Драма</category>
-    <category lang="bg">Семеен</category>
-    <icon src="https://tvprograma.eu/poster/imalo-edno-vreme-v-chukurova" />
-    <url>https://tvprograma.eu/shows/imalo-edno-vreme-v-chukurova/</url>
+    <url>https://tvprograma.eu/shows/imalo-edno-vreme-v-chukurova-2019/</url>
     <country lang="bg">Турция</country>
-    <star-rating system="IMDb">
-      <value>5.4/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>7.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104180000 +0200" stop="20270104190000 +0200" channel="tivi.622">
     <title lang="bg">Имало едно време в Чукурова</title>
-    <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
-    <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
-      <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
-      <actor role="Saniye Taşkın">Selin Yeninci</actor>
-      <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
-      <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
-    </credits>
+    <desc lang="bg">Режисьор: Хилал Алтънбилек, Бюлент Полат и др.....</desc>
     <date>2019</date>
     <category lang="bg">Драма</category>
-    <category lang="bg">Семеен</category>
-    <icon src="https://tvprograma.eu/poster/imalo-edno-vreme-v-chukurova" />
-    <url>https://tvprograma.eu/shows/imalo-edno-vreme-v-chukurova/</url>
+    <url>https://tvprograma.eu/shows/imalo-edno-vreme-v-chukurova-2019/</url>
     <country lang="bg">Турция</country>
-    <star-rating system="IMDb">
-      <value>5.4/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>7.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104190000 +0200" stop="20270104200000 +0200" channel="tivi.622">
     <title lang="bg">Бреговете на Чесапийк</title>
@@ -121915,79 +122445,30 @@
   </programme>
   <programme start="20270104200000 +0200" stop="20270104210000 +0200" channel="tivi.622">
     <title lang="bg">Нощна приказка</title>
-    <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
-    <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
-      <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
-      <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
-      <actor role="Raşit Kara">Mesut Akusta</actor>
-      <actor role="Süreyya Yılmaz">Özlem Türkad</actor>
-      <actor role="Selim Allame">Eren Vurdem</actor>
-    </credits>
+    <desc lang="bg">Режисьор: Бурак Дениз, Гюркан Уйгун и др.....</desc>
     <date>2024</date>
     <category lang="bg">Драма</category>
-    <icon src="https://tvprograma.eu/poster/noshtna-prikazka" />
-    <url>https://tvprograma.eu/shows/noshtna-prikazka/</url>
+    <url>https://tvprograma.eu/shows/noshtna-prikazka-2024/</url>
     <country lang="bg">Турция</country>
     <premiere />
-    <star-rating system="IMDb">
-      <value>5.8/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104210000 +0200" stop="20270104220000 +0200" channel="tivi.622">
     <title lang="bg">Нощна приказка</title>
-    <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
-    <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
-      <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
-      <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
-      <actor role="Raşit Kara">Mesut Akusta</actor>
-      <actor role="Süreyya Yılmaz">Özlem Türkad</actor>
-      <actor role="Selim Allame">Eren Vurdem</actor>
-    </credits>
+    <desc lang="bg">Режисьор: Бурак Дениз, Гюркан Уйгун и др.....</desc>
     <date>2024</date>
     <category lang="bg">Драма</category>
-    <icon src="https://tvprograma.eu/poster/noshtna-prikazka" />
-    <url>https://tvprograma.eu/shows/noshtna-prikazka/</url>
+    <url>https://tvprograma.eu/shows/noshtna-prikazka-2024/</url>
     <country lang="bg">Турция</country>
     <premiere />
-    <star-rating system="IMDb">
-      <value>5.8/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104220000 +0200" stop="20270104230000 +0200" channel="tivi.622">
     <title lang="bg">Мечтата на Ешреф</title>
-    <desc lang="bg">Ешреф е млад мъж, чийто живот е изпълнен с мечти, които изглеждат непостижими в суровата реалност, в която живее. Всичко се променя, когато съдбата го среща с Рюя – момиче, чието име означава „сън“. Тяхната среща не е просто случайна, а началото на една дълбока и сложна история, в която любовта се изправя срещу социалните различия и семейните тайни.
-
-Докато Ешреф се опитва да защити близките си и да намери своето място под слънцето, той трябва да реши дали е готов да плати цената на своята „мечта“ (Рюя). Сериалът разказва за надеждата, която ни държи живи, и за трудния път, по който трябва да преминем, за да превърнем сънищата си в реалност.</desc>
-    <credits>
-      <actor role="Eşref Tek">Çağatay Ulusoy</actor>
-      <actor role="Nisan Akyol">Демет Йоздемир</actor>
-      <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
-      <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
-      <actor role="Müslüm Çermik">Tolga Tekin</actor>
-    </credits>
+    <desc lang="bg">Режисьор: Демет Йоздемир, Неджип Мемили и...</desc>
     <date>2026</date>
     <category lang="bg">Драма</category>
-    <category lang="bg">Екшън и приключение</category>
-    <category lang="bg">Криминален</category>
-    <icon src="https://tvprograma.eu/poster/mechtata-na-eshref" />
-    <url>https://tvprograma.eu/shows/mechtata-na-eshref/</url>
+    <url>https://tvprograma.eu/shows/mechtata-na-eshref-2026/</url>
     <country lang="bg">Турция</country>
     <premiere />
-    <star-rating system="IMDb">
-      <value>6.8/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>6.9/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104230000 +0200" channel="tivi.622">
     <title lang="bg">Диво сърце</title>
