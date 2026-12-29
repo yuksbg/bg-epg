@@ -475,7 +475,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -708,7 +708,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -926,7 +926,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -1436,7 +1436,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -9579,7 +9579,7 @@
       <actor role="Sibling">Алън Форд</actor>
       <actor role="Munroe">Томас Арана</actor>
       <actor role="Detective Collway">Ralph Brown</actor>
-      <actor role="Chavo">Georgi Staykov</actor>
+      <actor role="Chavo">Георги Стайков</actor>
       <actor role="Varadin Dimitrov">Юлиан Вергов</actor>
       <actor role="Kamal">Велизар Бинев</actor>
     </credits>
@@ -10069,7 +10069,7 @@
       <actor role="Sibling">Алън Форд</actor>
       <actor role="Munroe">Томас Арана</actor>
       <actor role="Detective Collway">Ralph Brown</actor>
-      <actor role="Chavo">Georgi Staykov</actor>
+      <actor role="Chavo">Георги Стайков</actor>
       <actor role="Varadin Dimitrov">Юлиан Вергов</actor>
       <actor role="Kamal">Велизар Бинев</actor>
     </credits>
@@ -11425,7 +11425,7 @@
       <actor role="Sibling">Алън Форд</actor>
       <actor role="Munroe">Томас Арана</actor>
       <actor role="Detective Collway">Ralph Brown</actor>
-      <actor role="Chavo">Georgi Staykov</actor>
+      <actor role="Chavo">Георги Стайков</actor>
       <actor role="Varadin Dimitrov">Юлиан Вергов</actor>
       <actor role="Kamal">Велизар Бинев</actor>
     </credits>
@@ -18865,8 +18865,8 @@
     <title lang="bg">Пътуване около света</title>
     <desc lang="bg">документална поредица.</desc>
     <url>https://tvprograma.eu/shows/patuvane-okolo-sveta/</url>
-    <episode-num system="xmltv_ns">.10.</episode-num>
-    <episode-num system="onscreen">E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <episode-num system="onscreen">S01E11</episode-num>
   </programme>
   <programme start="20270103180000 +0200" stop="20270103200000 +0200" channel="tivi.27">
     <title lang="bg">Най-добрият американски нинджа</title>
@@ -18960,8 +18960,8 @@
     <title lang="bg">Пътуване около света</title>
     <desc lang="bg">Повторение, документална поредица.</desc>
     <url>https://tvprograma.eu/shows/patuvane-okolo-sveta/</url>
-    <episode-num system="xmltv_ns">.10.</episode-num>
-    <episode-num system="onscreen">E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <episode-num system="onscreen">S01E11</episode-num>
   </programme>
   <programme start="20270104040000 +0200" stop="20270104060000 +0200" channel="tivi.27">
     <title lang="bg">Дивергенти 2: Бунтовници</title>
@@ -27228,7 +27228,7 @@
     <desc lang="bg">Хората от софийската кооперация решават сами да си осигурят парно отопление. Договарят с трима майстори и дори им предплащат услугата. И започва голямото побиване на дупки в стените, в подове, по таваните... Кооперацията заприличва на швейцарско сирене. В един хубав ден майсторите изчезват, но дупките остават. Оказва се, че тези дупки още ще сближават измамените и изнервени съкооператори. Те са готови на всичко, за да се сдобият с топлото, дори когато откриват тримата майстори в затвора...</desc>
     <credits>
       <director>Vladimir Yanchev</director>
-      <actor role="The Journalist">Naum Shopov</actor>
+      <actor role="The Journalist">Наум Шопов</actor>
       <actor role="The Retiree Snegov">Konstantin Kotsev</actor>
       <actor role="Housekeeper lady">Tatyana Lolova</actor>
       <actor role="The Academic">Georgi Cherkelov</actor>
@@ -28516,7 +28516,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -28749,7 +28749,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -28967,7 +28967,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -29477,7 +29477,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -32642,7 +32642,7 @@
     <credits>
       <actor role="Dharma Montgomery">Джена Елфман</actor>
       <actor role="Greg Montgomery">Томас Гибсън</actor>
-      <actor role="Larry Finkelstein">Alan Rachins</actor>
+      <actor role="Larry Finkelstein">Алън Рейчинс</actor>
       <actor role="Abby O'Neill">Mimi Kennedy</actor>
       <actor role="Edward Montgomery">Мичъл Райън</actor>
       <actor role="Kitty Montgomery">Susan Sullivan</actor>
@@ -32668,7 +32668,7 @@
     <credits>
       <actor role="Dharma Montgomery">Джена Елфман</actor>
       <actor role="Greg Montgomery">Томас Гибсън</actor>
-      <actor role="Larry Finkelstein">Alan Rachins</actor>
+      <actor role="Larry Finkelstein">Алън Рейчинс</actor>
       <actor role="Abby O'Neill">Mimi Kennedy</actor>
       <actor role="Edward Montgomery">Мичъл Райън</actor>
       <actor role="Kitty Montgomery">Susan Sullivan</actor>
@@ -32694,7 +32694,7 @@
     <credits>
       <actor role="Dharma Montgomery">Джена Елфман</actor>
       <actor role="Greg Montgomery">Томас Гибсън</actor>
-      <actor role="Larry Finkelstein">Alan Rachins</actor>
+      <actor role="Larry Finkelstein">Алън Рейчинс</actor>
       <actor role="Abby O'Neill">Mimi Kennedy</actor>
       <actor role="Edward Montgomery">Мичъл Райън</actor>
       <actor role="Kitty Montgomery">Susan Sullivan</actor>
@@ -32720,7 +32720,7 @@
     <credits>
       <actor role="Dharma Montgomery">Джена Елфман</actor>
       <actor role="Greg Montgomery">Томас Гибсън</actor>
-      <actor role="Larry Finkelstein">Alan Rachins</actor>
+      <actor role="Larry Finkelstein">Алън Рейчинс</actor>
       <actor role="Abby O'Neill">Mimi Kennedy</actor>
       <actor role="Edward Montgomery">Мичъл Райън</actor>
       <actor role="Kitty Montgomery">Susan Sullivan</actor>
@@ -32890,7 +32890,7 @@
     <credits>
       <actor role="Dharma Montgomery">Джена Елфман</actor>
       <actor role="Greg Montgomery">Томас Гибсън</actor>
-      <actor role="Larry Finkelstein">Alan Rachins</actor>
+      <actor role="Larry Finkelstein">Алън Рейчинс</actor>
       <actor role="Abby O'Neill">Mimi Kennedy</actor>
       <actor role="Edward Montgomery">Мичъл Райън</actor>
       <actor role="Kitty Montgomery">Susan Sullivan</actor>
@@ -32916,7 +32916,7 @@
     <credits>
       <actor role="Dharma Montgomery">Джена Елфман</actor>
       <actor role="Greg Montgomery">Томас Гибсън</actor>
-      <actor role="Larry Finkelstein">Alan Rachins</actor>
+      <actor role="Larry Finkelstein">Алън Рейчинс</actor>
       <actor role="Abby O'Neill">Mimi Kennedy</actor>
       <actor role="Edward Montgomery">Мичъл Райън</actor>
       <actor role="Kitty Montgomery">Susan Sullivan</actor>
@@ -33301,7 +33301,7 @@
     <credits>
       <actor role="Dharma Montgomery">Джена Елфман</actor>
       <actor role="Greg Montgomery">Томас Гибсън</actor>
-      <actor role="Larry Finkelstein">Alan Rachins</actor>
+      <actor role="Larry Finkelstein">Алън Рейчинс</actor>
       <actor role="Abby O'Neill">Mimi Kennedy</actor>
       <actor role="Edward Montgomery">Мичъл Райън</actor>
       <actor role="Kitty Montgomery">Susan Sullivan</actor>
@@ -33327,7 +33327,7 @@
     <credits>
       <actor role="Dharma Montgomery">Джена Елфман</actor>
       <actor role="Greg Montgomery">Томас Гибсън</actor>
-      <actor role="Larry Finkelstein">Alan Rachins</actor>
+      <actor role="Larry Finkelstein">Алън Рейчинс</actor>
       <actor role="Abby O'Neill">Mimi Kennedy</actor>
       <actor role="Edward Montgomery">Мичъл Райън</actor>
       <actor role="Kitty Montgomery">Susan Sullivan</actor>
@@ -85485,7 +85485,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -85664,7 +85664,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -85927,7 +85927,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -86106,7 +86106,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -86368,7 +86368,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -86560,7 +86560,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -86822,7 +86822,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -87014,7 +87014,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -87276,7 +87276,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -87454,7 +87454,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -88634,7 +88634,7 @@
       <value>6.3/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104053000 +0200" stop="20270104060000 +0200" channel="tivi.87">
+  <programme start="20270104053000 +0200" stop="20270104055500 +0200" channel="tivi.87">
     <title lang="bg">Джейми: Готви и продължи напред</title>
     <desc lang="bg">В „Джейми: Готви и продължи напред“ Джейми ще покаже на зрителите как да използват максимално основните продукти в кухнята и как да проявяват творчество с каквито и съставки да имат у дома, независимо от бюджета си. От находчиви идеи за замразени храни до рецепти, приготвени изцяло с продукти от килера, Джейми ще показва на домашните готвачи как да приготвят питателна и вкусна храна с прости съставки.</desc>
     <credits>
@@ -88653,21 +88653,21 @@
       <value>6.3/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104060000 +0200" stop="20270104070000 +0200" channel="tivi.87">
+  <programme start="20270104055500 +0200" stop="20270104065000 +0200" channel="tivi.87">
     <title lang="bg">Плен</title>
     <desc lang="bg">Сериал.</desc>
     <url>https://tvprograma.eu/shows/plen/</url>
     <episode-num system="xmltv_ns">1.65.</episode-num>
     <episode-num system="onscreen">S02E66</episode-num>
   </programme>
-  <programme start="20270104070000 +0200" stop="20270104080000 +0200" channel="tivi.87">
+  <programme start="20270104065000 +0200" stop="20270104075500 +0200" channel="tivi.87">
     <title lang="bg">Плен</title>
     <desc lang="bg">Сериал.</desc>
     <url>https://tvprograma.eu/shows/plen/</url>
     <episode-num system="xmltv_ns">1.66.</episode-num>
     <episode-num system="onscreen">S02E67</episode-num>
   </programme>
-  <programme start="20270104080000 +0200" stop="20270104090000 +0200" channel="tivi.87">
+  <programme start="20270104075500 +0200" stop="20270104090000 +0200" channel="tivi.87">
     <title lang="bg">Скъпа мамо</title>
     <desc lang="bg">Зейнеп е невинно и красиво момиче, което много обича майка си. Един ден майка ѝ Джемре загива при злополука. Никой не намира сили да каже на Зейнеп, че майка ѝ е мъртва. Зейнеп е родена със сърдечно заболяване и не е достатъчно силна, за да понесе новината. Докато майката на Зейнеп умира, тя е оклеветена, така че Мурат, който някога я е обичал безумно, сега я мрази дълбоко. Сега бабата на Зейнеп, Асуде, има идеалните условия да накара Мурат да се ожени за Мелек – жената, която иска за своя снаха. В нощта, когато Зейнеп научава за смъртта на майка си, тя разбира и че Мурат ще се жени за Мелек, и получава пристъп. Тъкмо когато сърцето ѝ е на път да спре, става чудо. Зейнеп среща Назлъ, която изглежда точно като майка ѝ.</desc>
     <credits>
@@ -88700,7 +88700,7 @@
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -88776,7 +88776,7 @@
     <episode-num system="xmltv_ns">.8.</episode-num>
     <episode-num system="onscreen">E09</episode-num>
   </programme>
-  <programme start="20270104130000 +0200" stop="20270104141500 +0200" channel="tivi.87">
+  <programme start="20270104130000 +0200" stop="20270104142500 +0200" channel="tivi.87">
     <title lang="bg">Това море ще прелее</title>
     <desc lang="bg">В земя, където хората са свикнали да се борят със свирепи вълни и непрестанни бури, на екран оживява с въздействащ сценарий историята на жена, която стои здраво на краката си благодарение на цялата си душевна сила, устойчивост и издръжливост, и на мъж, отдаден на своята „любов“, който се надпреварва с бурите на Черно море и се бори с вълните му... Превратностите на планините, морето и човешката душа са разказани през очите на непознат, озовал се насред безкрайната война между двама смъртни врагове.</desc>
     <credits>
@@ -88802,7 +88802,7 @@
       <value>8.5/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104141500 +0200" stop="20270104155000 +0200" channel="tivi.87">
+  <programme start="20270104142500 +0200" stop="20270104155500 +0200" channel="tivi.87">
     <title lang="bg">Вражда</title>
     <desc lang="bg">Инцидент на пътя между двама непознати - неуспешен строителен предприемач и нереализиран предприемач - предизвиква вражда, която изважда наяве най-тъмните им импулси.</desc>
     <credits>
@@ -88827,14 +88827,14 @@
       <value>7.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104155000 +0200" stop="20270104170000 +0200" channel="tivi.87">
+  <programme start="20270104155500 +0200" stop="20270104165500 +0200" channel="tivi.87">
     <title lang="bg">Плен</title>
     <desc lang="bg">Премиера, Сериал.</desc>
     <url>https://tvprograma.eu/shows/plen/</url>
     <episode-num system="xmltv_ns">2.145.</episode-num>
     <episode-num system="onscreen">S03E146</episode-num>
   </programme>
-  <programme start="20270104170000 +0200" stop="20270104180000 +0200" channel="tivi.87">
+  <programme start="20270104165500 +0200" stop="20270104175500 +0200" channel="tivi.87">
     <title lang="bg">Кървави цветя</title>
     <desc lang="bg">Дилан се отказва от всичките си мечти, за да се омъжи за Баран – мъж от семейство, с което нейното враждува от години – и така да спаси живота на брат си. Баран се съгласява на брака, за да спре кръвопролитията, а не за да намери любовта. Започналото като хладна договорка постепенно прераства в нещо, което никой от двамата не е планирал, докато враговете ги дебнат както в семейството, така и извън него. Ежедневна романтична история за бавно разпалваща се любов, белязана от кръвна вражда, съпротивляващи се сърца и погледи, които казват повече от думите.</desc>
     <credits>
@@ -88860,7 +88860,7 @@
       <value>7.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104180000 +0200" stop="20270104190000 +0200" channel="tivi.87">
+  <programme start="20270104175500 +0200" stop="20270104185500 +0200" channel="tivi.87">
     <title lang="bg">Казвам се Фара</title>
     <desc lang="bg">Убийство, на което Фара неволно става свидетел, ще промени завинаги нейния живот и живота на Тахир Лексиз, с когото се запознава същата нощ. Фара е принудена да избяга от родината си и да се бори за оцеляване заедно със сина си като нелегална имигрантка.</desc>
     <credits>
@@ -88885,14 +88885,14 @@
       <value>8.3/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104190000 +0200" stop="20270104200000 +0200" channel="tivi.87">
+  <programme start="20270104185500 +0200" stop="20270104195500 +0200" channel="tivi.87">
     <title lang="bg">Опасни улици</title>
     <desc lang="bg">Сериалът разказва за истинското лице на един град в тъмните му улици. Ежедневието е изпълнено с тревоги и напрежение. В миг гневът се превръща в престъпление, а клеветите развалят приятелства. Един полицейски екип трябва да въдвори ред по тези тайнствени улици и се отдава на своята мисия безапелационно и с цялото си сърце. И без да пренебрегват служебните си задължения, героите преживяват същите драми и вълнения, като всеки един от нас.</desc>
     <credits>
       <actor role="Rıza Soylu">Зафер Ергин</actor>
       <actor role="Hüsnü Çoban">Özgür Ozan</actor>
       <actor role="Tunç Güneri">Kerimhan Duman</actor>
-      <actor role="Mesut Güneri">Şevket Çoruh</actor>
+      <actor role="Mesut Güneri">Шефкет Чорух</actor>
       <actor role="Tekin Çoban">Onur Bay</actor>
       <actor role="Ali Akdoğan">Alp Korkmaz</actor>
     </credits>
@@ -88917,7 +88917,7 @@
       <value>5.7/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104200000 +0200" stop="20270104213000 +0200" channel="tivi.87">
+  <programme start="20270104195500 +0200" stop="20270104211800 +0200" channel="tivi.87">
     <title lang="bg">Това море ще прелее</title>
     <desc lang="bg">В земя, където хората са свикнали да се борят със свирепи вълни и непрестанни бури, на екран оживява с въздействащ сценарий историята на жена, която стои здраво на краката си благодарение на цялата си душевна сила, устойчивост и издръжливост, и на мъж, отдаден на своята „любов“, който се надпреварва с бурите на Черно море и се бори с вълните му... Превратностите на планините, морето и човешката душа са разказани през очите на непознат, озовал се насред безкрайната война между двама смъртни врагове.</desc>
     <credits>
@@ -88943,14 +88943,14 @@
       <value>8.5/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104213000 +0200" stop="20270104223000 +0200" channel="tivi.87">
+  <programme start="20270104211800 +0200" stop="20270104222000 +0200" channel="tivi.87">
     <title lang="bg">Завист</title>
     <desc lang="bg">Премиера, Сериал.</desc>
     <url>https://tvprograma.eu/shows/zavist/</url>
     <episode-num system="xmltv_ns">.9.</episode-num>
     <episode-num system="onscreen">E10</episode-num>
   </programme>
-  <programme start="20270104223000 +0200" stop="20270104235000 +0200" channel="tivi.87">
+  <programme start="20270104222000 +0200" stop="20270104235000 +0200" channel="tivi.87">
     <title lang="bg">Присъда</title>
     <desc lang="bg">Сериал.</desc>
     <url>https://tvprograma.eu/shows/prisada/</url>
@@ -91463,10 +91463,57 @@
     <title lang="bg">Бойни вечери</title>
     <url>https://tvprograma.eu/shows/boyni-vecheri/</url>
   </programme>
-  <programme start="20270104010000 +0200" channel="tivi.129">
+  <programme start="20270104010000 +0200" stop="20270104060000 +0200" channel="tivi.129">
     <title lang="bg">Футбол: УЕФА Лига Европа / УЕФА Лига на конференциите</title>
     <desc lang="bg">Повторение, Футбол.</desc>
     <url>https://tvprograma.eu/shows/futbol-uefa-liga-evropa-uefa-liga-na-konferentsiite/</url>
+  </programme>
+  <programme start="20270104060000 +0200" stop="20270104080000 +0200" channel="tivi.129">
+    <title lang="bg">Екстремни спортове</title>
+    <url>https://tvprograma.eu/shows/ekstremni-sportove/</url>
+  </programme>
+  <programme start="20270104080000 +0200" stop="20270104100000 +0200" channel="tivi.129">
+    <title lang="bg">АБВ на... спорта</title>
+    <desc lang="bg">документална поредица за основните правила, историята и терминологията на...</desc>
+    <url>https://tvprograma.eu/shows/abv-na-sporta/</url>
+  </programme>
+  <programme start="20270104100000 +0200" stop="20270104120000 +0200" channel="tivi.129">
+    <title lang="bg">Футбол: ПСЖ - Рома</title>
+    <desc lang="bg">УЕФА Шампионска лига</desc>
+    <category lang="bg">Футбол</category>
+    <url>https://tvprograma.eu/shows/futbol-pszh-roma/</url>
+  </programme>
+  <programme start="20270104120000 +0200" stop="20270104140000 +0200" channel="tivi.129">
+    <title lang="bg">Футбол: Лил - Байерн Мюнхен</title>
+    <desc lang="bg">УЕФА Шампионска лига</desc>
+    <category lang="bg">Футбол</category>
+    <url>https://tvprograma.eu/shows/futbol-lil-bayern-myunhen/</url>
+  </programme>
+  <programme start="20270104140000 +0200" stop="20270104160000 +0200" channel="tivi.129">
+    <title lang="bg">Футбол: Брюж - Ливърпул</title>
+    <desc lang="bg">УЕФА Шампионска лига</desc>
+    <category lang="bg">Футбол</category>
+    <url>https://tvprograma.eu/shows/futbol-bryuzh-livarpul/</url>
+  </programme>
+  <programme start="20270104160000 +0200" stop="20270104180000 +0200" channel="tivi.129">
+    <title lang="bg">Футбол: Бетис - Комо</title>
+    <desc lang="bg">УЕФА Шампионска лига</desc>
+    <category lang="bg">Футбол</category>
+    <url>https://tvprograma.eu/shows/futbol-betis-komo/</url>
+  </programme>
+  <programme start="20270104180000 +0200" stop="20270104200000 +0200" channel="tivi.129">
+    <title lang="bg">Футбол: Арсенал - Реал Мадрид</title>
+    <desc lang="bg">УЕФА Шампионска лига</desc>
+    <category lang="bg">Футбол</category>
+    <url>https://tvprograma.eu/shows/futbol-arsenal-real-madrid/</url>
+  </programme>
+  <programme start="20270104200000 +0200" stop="20270104220000 +0200" channel="tivi.129">
+    <title lang="bg">Екстремни спортове</title>
+    <url>https://tvprograma.eu/shows/ekstremni-sportove/</url>
+  </programme>
+  <programme start="20270104220000 +0200" channel="tivi.129">
+    <title lang="bg">Бойни вечери</title>
+    <url>https://tvprograma.eu/shows/boyni-vecheri/</url>
   </programme>
   <programme start="20261228000000 +0200" stop="20261228020000 +0200" channel="tivi.139">
     <title lang="bg">Баскетбол: Баскония - Рио Бреоган</title>
