@@ -2071,6 +2071,14 @@
   <programme start="20270104133000 +0200" stop="20270104143000 +0200" channel="tivi.2">
     <title lang="bg">Булката</title>
     <desc lang="bg">Продължаването на рода на една фамилия с дълбоки корени зависи от неродения син на Джихан Девелиоглу, но той не може да има дете заради съпругата си. Мукаддер замисля жестока игра, за да се сдобие синът ѝ Джихан с наследник. Тя отправя опасно предложение към съпругата му Бейза и я моли да се разведе с него. Ханджер, наречена така заради острия си поглед, получава предложение, което ще преобърне живота ѝ. Възползвайки се от това, че Ханджер е бедна и семейството ѝ няма да създава проблеми, Мукаддер ѝ предлага да се омъжи за сина ѝ и да му роди момче. Ханджер, която мечтае да срещне любовта на живота си и да има щастлив брак, отначало отхвърля предложението. Но е принудена да го приеме, когато научава, че брат ѝ страда от смъртоносна болест. Поели по път без връщане, Джихан и Ханджер вече няма да бъдат същите. Ще попаднат ли двамата млади под магията на любовта, въпреки замислените игри, след като са въвлечени в голяма игра и са изгубени в мрачен лабиринт?</desc>
+    <credits>
+      <actor role="Hançer">Talya Çelebi</actor>
+      <actor role="Cihan">Cenay Türksever</actor>
+      <actor role="Sinem">Sidal Damar</actor>
+      <actor role="Mukadder Develioglu">Betigül Ceylan</actor>
+      <actor role="Engin">Kutay Şahin</actor>
+      <actor role="Gemil">Can Tarakçı</actor>
+    </credits>
     <date>2024</date>
     <category lang="bg">Сериал</category>
     <category lang="bg">Драма</category>
@@ -30472,6 +30480,14 @@
   <programme start="20270104133000 +0200" stop="20270104143000 +0200" channel="tivi.32">
     <title lang="bg">Булката</title>
     <desc lang="bg">Продължаването на рода на една фамилия с дълбоки корени зависи от неродения син на Джихан Девелиоглу, но той не може да има дете заради съпругата си. Мукаддер замисля жестока игра, за да се сдобие синът ѝ Джихан с наследник. Тя отправя опасно предложение към съпругата му Бейза и я моли да се разведе с него. Ханджер, наречена така заради острия си поглед, получава предложение, което ще преобърне живота ѝ. Възползвайки се от това, че Ханджер е бедна и семейството ѝ няма да създава проблеми, Мукаддер ѝ предлага да се омъжи за сина ѝ и да му роди момче. Ханджер, която мечтае да срещне любовта на живота си и да има щастлив брак, отначало отхвърля предложението. Но е принудена да го приеме, когато научава, че брат ѝ страда от смъртоносна болест. Поели по път без връщане, Джихан и Ханджер вече няма да бъдат същите. Ще попаднат ли двамата млади под магията на любовта, въпреки замислените игри, след като са въвлечени в голяма игра и са изгубени в мрачен лабиринт?</desc>
+    <credits>
+      <actor role="Hançer">Talya Çelebi</actor>
+      <actor role="Cihan">Cenay Türksever</actor>
+      <actor role="Sinem">Sidal Damar</actor>
+      <actor role="Mukadder Develioglu">Betigül Ceylan</actor>
+      <actor role="Engin">Kutay Şahin</actor>
+      <actor role="Gemil">Can Tarakçı</actor>
+    </credits>
     <date>2024</date>
     <category lang="bg">Сериал</category>
     <category lang="bg">Драма</category>
@@ -32752,38 +32768,30 @@
   </programme>
   <programme start="20270104123000 +0200" stop="20270104133000 +0200" channel="tivi.33">
     <title lang="bg">Наследство</title>
-    <desc lang="bg">Когато Майя научава, че баща й Сам някога е бил шпионин, тя внезапно се озовава в центъра на международна конспирация. Тъй като търси отговори, Майя се превръща в мишена и трябва бързо да научи уменията на баща си.</desc>
+    <desc lang="bg">Режисьор: Халил Ибрахим Джейхан, Съла...</desc>
     <credits>
-      <director>Нийл Бъргър</director>
-      <actor role="Maya Welch">Фийби Динивър</actor>
-      <actor role="Sam Welch">Рис Айфанс</actor>
-      <actor role="Emily">Ciara Baxendale</actor>
-      <actor role="Jess Welch">Kersti Bryan</actor>
-      <actor role="Khalil Jamal">مجد عيد</actor>
-      <actor role="Doug">Byron Clohessy</actor>
+      <actor role="Andrey Prokhorov, Roman Prokhorov">Александр Балуев</actor>
+      <actor role="Stanislav Prokhorov, Nikolay Prokhorov">Александр Домогаров</actor>
+      <actor role="Liza Prokhorova">Марина Зудина</actor>
+      <actor role="Kostya, Liza's son">Даниил Белых</actor>
+      <actor role="Marina Prokhorova">Елена Дробышева</actor>
+      <actor role="Rita Prokhorova">Мария Андреева</actor>
     </credits>
     <date>2024</date>
     <category lang="bg">Драма</category>
-    <category lang="bg">Трилър</category>
-    <length units="minutes">101</length>
-    <icon src="https://tvprograma.eu/poster/nasledstvo-2024" />
-    <url>https://tvprograma.eu/shows/nasledstvo-2024/</url>
+    <category lang="bg">Мистерия</category>
+    <category lang="bg">Екшън и приключение</category>
+    <icon src="https://tvprograma.eu/poster/nasledstvo" />
+    <url>https://tvprograma.eu/shows/nasledstvo/</url>
     <country lang="bg">Турция</country>
-    <episode-num system="imdb.com">title/tt31050620</episode-num>
     <premiere />
-    <star-rating system="IMDb">
-      <value>5.7/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>5.9/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104133000 +0200" stop="20270104150000 +0200" channel="tivi.33">
     <title lang="bg">Свободна да избира</title>
     <desc lang="bg">Режисьор: Гаурав Кана, Судханшу Пандей и...</desc>
     <date>2025</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/svobodna-da-izbira-2025/</url>
+    <url>https://tvprograma.eu/shows/svobodna-da-izbira/</url>
     <country lang="bg">Индия</country>
     <premiere />
   </programme>
@@ -43161,7 +43169,7 @@
       <actor role="Frank Tupelo">Джони Деп</actor>
       <actor role="Elise Clifton-Ward">Анджелина Джоли</actor>
       <actor role="Inspector John Acheson">Пол Бетани</actor>
-      <actor role="Chief Inspector Jones">Timothy Dalton</actor>
+      <actor role="Chief Inspector Jones">Тимъти Далтън</actor>
       <actor role="Reginald Shaw">Стивън Беркоф</actor>
       <actor role="The Englishman">Руфъс Сюъл</actor>
     </credits>
@@ -43617,7 +43625,7 @@
       <actor role="Frank Tupelo">Джони Деп</actor>
       <actor role="Elise Clifton-Ward">Анджелина Джоли</actor>
       <actor role="Inspector John Acheson">Пол Бетани</actor>
-      <actor role="Chief Inspector Jones">Timothy Dalton</actor>
+      <actor role="Chief Inspector Jones">Тимъти Далтън</actor>
       <actor role="Reginald Shaw">Стивън Беркоф</actor>
       <actor role="The Englishman">Руфъс Сюъл</actor>
     </credits>
@@ -44752,7 +44760,7 @@
       <actor role="Greg Focker">Бен Стилър</actor>
       <actor role="Jack Byrnes">Робърт Де Ниро</actor>
       <actor role="Pam Byrnes">Тери Поло</actor>
-      <actor role="Dina Byrnes">Blythe Danner</actor>
+      <actor role="Dina Byrnes">Блайт Данър</actor>
       <actor role="Denny Byrnes">Jon Abrahams</actor>
       <actor role="Debbie Byrnes">Nicole DeHuff</actor>
     </credits>
@@ -45304,7 +45312,7 @@
       <actor role="Elliot (voice)">Аштън Къчър</actor>
       <actor role="Shaw (voice)">Гари Синийс</actor>
       <actor role="Beth (voice)">Дебра Месинг</actor>
-      <actor role="McSquizzy (voice)">Billy Connolly</actor>
+      <actor role="McSquizzy (voice)">Били Конъли</actor>
       <actor role="Bobbie (voice)">Georgia Engel</actor>
     </credits>
     <date>2006</date>
@@ -45628,7 +45636,7 @@
       <actor role="Bernie Focker">Дъстин Хофман</actor>
       <actor role="Pam Byrnes">Тери Поло</actor>
       <actor role="Rozalin Focker">Барбра Страйсънд</actor>
-      <actor role="Dina Byrnes">Blythe Danner</actor>
+      <actor role="Dina Byrnes">Блайт Данър</actor>
     </credits>
     <date>2004</date>
     <category lang="bg">Комедия</category>
@@ -46168,7 +46176,7 @@
       <actor role="Mr. Weenie (voice)">Коди Камерън</actor>
       <actor role="Bobbie (voice)">Georgia Engel</actor>
       <actor role="Giselle (Voice)">Джейн Краковски</actor>
-      <actor role="McSquizzy (voice)">Billy Connolly</actor>
+      <actor role="McSquizzy (voice)">Били Конъли</actor>
     </credits>
     <date>2008</date>
     <category lang="bg">Анимация</category>
@@ -46938,7 +46946,7 @@
       <actor role="Greg Focker">Бен Стилър</actor>
       <actor role="Jack Byrnes">Робърт Де Ниро</actor>
       <actor role="Pam Byrnes">Тери Поло</actor>
-      <actor role="Dina Byrnes">Blythe Danner</actor>
+      <actor role="Dina Byrnes">Блайт Данър</actor>
       <actor role="Denny Byrnes">Jon Abrahams</actor>
       <actor role="Debbie Byrnes">Nicole DeHuff</actor>
     </credits>
@@ -113530,30 +113538,10 @@
   </programme>
   <programme start="20270104134500 +0200" stop="20270104153000 +0200" channel="tivi.615">
     <title lang="bg">Вярвай му</title>
-    <desc lang="bg">Две двойки - едната семейна, а другата живееща на семейни начала - демонстрират перипетиите на живота. Ребека /ДЖУЛИАН МУР/ и Том /ДЕЙВИД ДУХОВНИ/ на пръв поглед са щастливо семейство. Тя е преуспяваща актриса, а той си стои вкъщи и гледа децата. Но под повърхността нещата са различни. Ребека вече се дразни от прекаления сексуален апетит на съпруга си, а той съвсем сериозно възнамерява да си намери любовница. И така стигат до помощта на психоаналитик. Успоредно с това братът на Ребека, Тоби /БИЛ КРУДЪП/, от седем години ходи с Илейн /МАГИ ГИЛЕНХААЛ/, но не иска да се жени, докато тя отчаяно се стреми към семеен живот. Нещата се разбъркват, когато Тоби среща своята колежка /ЕВА МЕНДЕС/, решила да изневери на съпруга си, а Илейн се запознава с музикант-чужденец, който се бори за зелена карта. И трагикомедията започва!</desc>
-    <credits>
-      <director>Барт Фройндлих</director>
-      <actor role="Tom">Дейвид Духовни</actor>
-      <actor role="Rebecca">Джулиан Мур</actor>
-      <actor role="Tobey">Били Крудъп</actor>
-      <actor role="Elaine">Маги Джилънхол</actor>
-      <actor role="Jasper Bernard">Justin Bartha</actor>
-      <actor role="Faith Faison">Ева Мендес</actor>
-    </credits>
+    <desc lang="bg">Режисьор: Барт Фройндлих. В ролите: Дейвид Духовни,...</desc>
     <date>2005</date>
     <category lang="bg">Комедия</category>
-    <category lang="bg">Драма</category>
-    <category lang="bg">Романс</category>
-    <length units="minutes">103</length>
-    <icon src="https://tvprograma.eu/poster/vyarvay-mu-2005" />
-    <url>https://tvprograma.eu/shows/vyarvay-mu-2005/</url>
-    <episode-num system="imdb.com">title/tt0427968</episode-num>
-    <star-rating system="IMDb">
-      <value>5.7/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>5.2/10</value>
-    </star-rating>
+    <url>https://tvprograma.eu/shows/vyarvay-mu/</url>
   </programme>
   <programme start="20270104153000 +0200" stop="20270104170500 +0200" channel="tivi.615">
     <title lang="bg">Брачен живот</title>
@@ -116515,9 +116503,9 @@
     <credits>
       <director>Ди Джей Карузо</director>
       <actor role="Xander Cage">Вин Дизел</actor>
-      <actor role="Xiang">甄子丹</actor>
+      <actor role="Xiang">Дони Йен</actor>
       <actor role="Adele Wolff">Ruby Rose</actor>
-      <actor role="Serena Unger">Deepika Padukone</actor>
+      <actor role="Serena Unger">Дипика Падуконе</actor>
       <actor role="Jane Marke">Тони Колет</actor>
       <actor role="Agent Augustus Gibbons">Самюъл Джаксън</actor>
     </credits>
@@ -119548,7 +119536,7 @@
       <actor role="Greg Focker">Бен Стилър</actor>
       <actor role="Jack Byrnes">Робърт Де Ниро</actor>
       <actor role="Pam Byrnes">Тери Поло</actor>
-      <actor role="Dina Byrnes">Blythe Danner</actor>
+      <actor role="Dina Byrnes">Блайт Данър</actor>
       <actor role="Denny Byrnes">Jon Abrahams</actor>
       <actor role="Debbie Byrnes">Nicole DeHuff</actor>
     </credits>
@@ -122668,95 +122656,63 @@
   </programme>
   <programme start="20270104064500 +0200" stop="20270104074500 +0200" channel="tivi.622">
     <title lang="bg">Диво сърце</title>
-    <desc lang="bg">Ани е на 11 и светът ѝ се разпада – нов дом, ново училище и усещането, че никъде не принадлежи. Откъсната от приятелите си и попаднала в среда на подигравки и изолация, тя трябва да се справи с нещо много по-трудно от преместването – да намери мястото си. Единственият, който ѝ подава ръка, е Лоренц – момче, което също стои встрани от останалите, но разбира езика на природата. Всичко се променя, когато Ани среща Диво сърце – необуздан кон, който отразява собствената ѝ нужда от свобода. Между тях се създава рядка и почти магична връзка – доверие, което не се учи, а се усеща. Но тази свобода има цена.</desc>
+    <desc lang="bg">Необикновената драматична история проследява съдбата на смелия, млад и красив Юсуф, наричан в квартала си още „Диво сърце”. Сърцето на героя на Кенан е изпълнено с негодувание срещу неправдите и упадъка на обществото, от което самият той е част… и срещу човека, който получава всичко, което желае – мафиотския бос, наричан „Големия брат”. Съдбата обаче поднася неочаквана изненада, когато красивата и невинна дъщеря на мафиота се влюбва в непокорния Юсуф.</desc>
     <credits>
-      <director>Markus Dietrich</director>
-      <actor role="Anni Sommer">Martha Haberland</actor>
-      <actor role="Lorenz">Franz Ferdinand Krause</actor>
-      <actor>Anna Schudt</actor>
-      <actor role="Mark">Christoph Letkowski</actor>
-      <actor role="Katrin Sommer">Sophie Lutz</actor>
-      <actor role="Graf von Merfeld">Dieter Hallervorden</actor>
+      <actor role="Yusuf Miroğlu">Кенан Имирзалъолу</actor>
+      <actor role="Savaş Doğan">Kürşat Alnıaçık</actor>
+      <actor role="Nazlı">Mehtap Bayri</actor>
+      <actor role="Ali">Atilla Karagöz</actor>
+      <actor role="Gülçin">Elif İnci</actor>
+      <actor role="Kuşçu Hamza">Emin Gürsoy</actor>
     </credits>
     <date>2023</date>
     <category lang="bg">Драма</category>
-    <category lang="bg">Семеен</category>
-    <category lang="bg">Приключение</category>
-    <length units="minutes">93</length>
-    <icon src="https://tvprograma.eu/poster/divo-sartse-2023" />
-    <url>https://tvprograma.eu/shows/divo-sartse-2023/</url>
+    <category lang="bg">Екшън и приключение</category>
+    <icon src="https://tvprograma.eu/poster/divo-sartse" />
+    <url>https://tvprograma.eu/shows/divo-sartse/</url>
     <country lang="bg">Турция</country>
-    <episode-num system="imdb.com">title/tt26443400</episode-num>
     <previously-shown />
     <star-rating system="IMDb">
-      <value>5.9/10</value>
+      <value>7.6/10</value>
     </star-rating>
     <star-rating system="TMDB">
-      <value>5.8/10</value>
+      <value>7.3/10</value>
     </star-rating>
   </programme>
   <programme start="20270104074500 +0200" stop="20270104090000 +0200" channel="tivi.622">
     <title lang="bg">Наследство</title>
-    <desc lang="bg">Сестрите Мейси и Савана – може и да нямат много, но имат най-важното – перфектен план. Със западащо кафене на ръба на фалита, те решават да спечелят доверието и обичта на неизлечимо болната си, но властна и богата леля Хилда с една-единствена надежда – да се доберат до огромното ѝ наследство. Скоро обаче Мейси и Савана разбират, че има и други роднини с абсолютно същите намерения...</desc>
+    <desc lang="bg">Режисьор: Нана Стамболишвили, Мелих Йоз Кая и др.. В...</desc>
     <credits>
-      <director>Dean Craig</director>
-      <actor role="Macey">Тони Колет</actor>
-      <actor role="Savanna">Ана Фарис</actor>
-      <actor role="Richard">Дейвид Духовни</actor>
-      <actor role="Beatrice">Rosemarie DeWitt</actor>
-      <actor role="Aunt Hilda Beauchamp">Катлийн Търнър</actor>
-      <actor role="James">Рон Ливингстън</actor>
+      <actor role="Andrey Prokhorov, Roman Prokhorov">Александр Балуев</actor>
+      <actor role="Stanislav Prokhorov, Nikolay Prokhorov">Александр Домогаров</actor>
+      <actor role="Liza Prokhorova">Марина Зудина</actor>
+      <actor role="Kostya, Liza's son">Даниил Белых</actor>
+      <actor role="Marina Prokhorova">Елена Дробышева</actor>
+      <actor role="Rita Prokhorova">Мария Андреева</actor>
     </credits>
     <date>2023</date>
     <category lang="bg">Драма</category>
-    <category lang="bg">Комедия</category>
-    <length units="minutes">96</length>
-    <icon src="https://tvprograma.eu/poster/nasledstvo-2023" />
-    <url>https://tvprograma.eu/shows/nasledstvo-2023/</url>
+    <category lang="bg">Мистерия</category>
+    <category lang="bg">Екшън и приключение</category>
+    <icon src="https://tvprograma.eu/poster/nasledstvo" />
+    <url>https://tvprograma.eu/shows/nasledstvo/</url>
     <country lang="bg">Турция</country>
-    <episode-num system="imdb.com">title/tt16302202</episode-num>
-    <star-rating system="IMDb">
-      <value>5.3/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>5.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104090000 +0200" stop="20270104100000 +0200" channel="tivi.622">
     <title lang="bg">Предателство</title>
-    <desc lang="bg">През последните месеци на Втората световна война нацистки офицер, назначен да защитава разкъсаната от войната фронтова линия в Холандия, решава да рискува живота си, за да защити еврейско семейство, което се крие.</desc>
-    <credits>
-      <director>Dennis Bots</director>
-      <director>Thomas Nauw</director>
-      <actor role="Ludwig Mengelberg">Peter Nillesen</actor>
-      <actor role="Martin Schoonma">Dirk Gunther Mohr</actor>
-      <actor role="Zelda Wening">Berit van der Wouw</actor>
-      <actor role="Jan Wesseling">Gerhard Meyer</actor>
-      <actor role="Hendrik Wesseling">Dennis van Ooyen</actor>
-      <actor role="Andreas Hartmann">Andreas Lessig</actor>
-    </credits>
+    <desc lang="bg">Режисьор: Вахиде Перчин, Еркан Кесал и...</desc>
     <date>2023</date>
     <category lang="bg">Драма</category>
-    <category lang="bg">Военен</category>
-    <length units="minutes">87</length>
-    <icon src="https://tvprograma.eu/poster/predatelstvo-2023" />
-    <url>https://tvprograma.eu/shows/predatelstvo-2023/</url>
+    <url>https://tvprograma.eu/shows/predatelstvo/</url>
     <country lang="bg">Турция</country>
-    <episode-num system="imdb.com">title/tt9407558</episode-num>
     <previously-shown />
-    <star-rating system="IMDb">
-      <value>5.2/10</value>
-    </star-rating>
-    <star-rating system="TMDB">
-      <value>4.5/10</value>
-    </star-rating>
   </programme>
   <programme start="20270104100000 +0200" stop="20270104110000 +0200" channel="tivi.622">
     <title lang="bg">Лабиринт към щастието</title>
     <desc lang="bg">Режисьор: Джемре Курум, Хакан Динчкол и др.. Една...</desc>
     <date>2022</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/labirint-kam-shtastieto-2022/</url>
+    <url>https://tvprograma.eu/shows/labirint-kam-shtastieto/</url>
     <country lang="bg">Турция</country>
   </programme>
   <programme start="20270104110000 +0200" stop="20270104120000 +0200" channel="tivi.622">
@@ -122764,67 +122720,183 @@
     <desc lang="bg">Режисьор: Джемре Курум, Хакан Динчкол и др.. Една...</desc>
     <date>2022</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/labirint-kam-shtastieto-2022/</url>
+    <url>https://tvprograma.eu/shows/labirint-kam-shtastieto/</url>
     <country lang="bg">Турция</country>
   </programme>
   <programme start="20270104120000 +0200" stop="20270104130000 +0200" channel="tivi.622">
     <title lang="bg">Нощна приказка</title>
-    <desc lang="bg">Режисьор: Бурак Дениз, Гюркан Уйгун и...</desc>
+    <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
+    <credits>
+      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
+      <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
+      <actor role="Raşit Kara">Mesut Akusta</actor>
+      <actor role="Süreyya Yılmaz">Özlem Türkad</actor>
+      <actor role="Selim Allame">Eren Vurdem</actor>
+    </credits>
     <date>2024</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/noshtna-prikazka-2024/</url>
+    <icon src="https://tvprograma.eu/poster/noshtna-prikazka" />
+    <url>https://tvprograma.eu/shows/noshtna-prikazka/</url>
     <country lang="bg">Турция</country>
     <previously-shown />
+    <star-rating system="IMDb">
+      <value>5.8/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.6/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104130000 +0200" stop="20270104140000 +0200" channel="tivi.622">
     <title lang="bg">Нощна приказка</title>
-    <desc lang="bg">Режисьор: Бурак Дениз, Гюркан Уйгун и...</desc>
+    <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
+    <credits>
+      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
+      <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
+      <actor role="Raşit Kara">Mesut Akusta</actor>
+      <actor role="Süreyya Yılmaz">Özlem Türkad</actor>
+      <actor role="Selim Allame">Eren Vurdem</actor>
+    </credits>
     <date>2024</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/noshtna-prikazka-2024/</url>
+    <icon src="https://tvprograma.eu/poster/noshtna-prikazka" />
+    <url>https://tvprograma.eu/shows/noshtna-prikazka/</url>
     <country lang="bg">Турция</country>
     <previously-shown />
+    <star-rating system="IMDb">
+      <value>5.8/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.6/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104140000 +0200" stop="20270104150000 +0200" channel="tivi.622">
     <title lang="bg">Мечтата на Ешреф</title>
-    <desc lang="bg">Режисьор: Демет Йоздемир, Неджип Мемили...</desc>
+    <desc lang="bg">Ешреф е млад мъж, чийто живот е изпълнен с мечти, които изглеждат непостижими в суровата реалност, в която живее. Всичко се променя, когато съдбата го среща с Рюя – момиче, чието име означава „сън“. Тяхната среща не е просто случайна, а началото на една дълбока и сложна история, в която любовта се изправя срещу социалните различия и семейните тайни.
+
+Докато Ешреф се опитва да защити близките си и да намери своето място под слънцето, той трябва да реши дали е готов да плати цената на своята „мечта“ (Рюя). Сериалът разказва за надеждата, която ни държи живи, и за трудния път, по който трябва да преминем, за да превърнем сънищата си в реалност.</desc>
+    <credits>
+      <actor role="Eşref Tek">Çağatay Ulusoy</actor>
+      <actor role="Nisan Akyol">Демет Йоздемир</actor>
+      <actor role="Çiğdem Serim">Büşra Develi</actor>
+      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
+      <actor role="Müslüm Çermik">Tolga Tekin</actor>
+    </credits>
     <date>2026</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/mechtata-na-eshref-2026/</url>
+    <category lang="bg">Екшън и приключение</category>
+    <category lang="bg">Криминален</category>
+    <icon src="https://tvprograma.eu/poster/mechtata-na-eshref" />
+    <url>https://tvprograma.eu/shows/mechtata-na-eshref/</url>
     <country lang="bg">Турция</country>
     <previously-shown />
+    <star-rating system="IMDb">
+      <value>6.8/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104150000 +0200" stop="20270104160000 +0200" channel="tivi.622">
     <title lang="bg">Завинаги</title>
-    <desc lang="bg">Режисьор: Йозджан Дениз, Аслъ Енвер и др.....</desc>
+    <desc lang="bg">Д-р Хенри Морган, известен нюйоркски медицински следовател, който е безсмъртен. За 200 години, е успял дискретно да се прикрие, без никой да разбере неговото състояние. Задачата му става особено сложна, когато се среща с детектив Джо Мартинес от нюйоркската полиция - помага в разрешаването на престъпления.</desc>
+    <credits>
+      <actor role="Henry Morgan">Ioan Gruffudd</actor>
+      <actor role="Abe">Джъд Хирш</actor>
+      <actor role="Detective Jo Martinez">Alana de la Garza</actor>
+      <actor role="Lt. Joanne Reece">Lorraine Toussaint</actor>
+      <actor role="Detective Hanson">Donnie Keshawarz</actor>
+      <actor role="Lucas">Джоел Мур</actor>
+    </credits>
     <date>2017</date>
     <category lang="bg">Романтика</category>
-    <url>https://tvprograma.eu/shows/zavinagi-2017/</url>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Криминален</category>
+    <category lang="bg">Мистерия</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <icon src="https://tvprograma.eu/poster/zavinagi" />
+    <url>https://tvprograma.eu/shows/zavinagi/</url>
     <country lang="bg">Турция</country>
+    <star-rating system="IMDb">
+      <value>8.2/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.8/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104160000 +0200" stop="20270104170000 +0200" channel="tivi.622">
     <title lang="bg">Моето име е Мелек</title>
-    <desc lang="bg">Режисьор: Нехир Ердоган, Шериф Сезер и др.....</desc>
+    <desc lang="bg">Мелек ще изгради живота си наново заедно със семейството и децата си. Тя се бори да оцелее с трите си деца.</desc>
+    <credits>
+      <actor role="Melek Karadağ/Şirhan">Nehir Erdoğan</actor>
+      <actor role="Alpay Yıldırım">Kaan Çakır</actor>
+      <actor role="Seyit Ali Karadağ">Mehmet Çevik</actor>
+      <actor role="Nefise Karadağ">Şerif Sezer</actor>
+      <actor role="Defne Yıldırım/Şirhan">Rabia Soytürk</actor>
+      <actor role="Kerem Yıldırım">Ulvi Kahyaoğlu</actor>
+    </credits>
     <date>2020</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/moeto-ime-e-melek-2020/</url>
+    <category lang="bg">Семеен</category>
+    <icon src="https://tvprograma.eu/poster/moeto-ime-e-melek" />
+    <url>https://tvprograma.eu/shows/moeto-ime-e-melek/</url>
     <country lang="bg">Турция</country>
+    <star-rating system="IMDb">
+      <value>5.7/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.7/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104170000 +0200" stop="20270104180000 +0200" channel="tivi.622">
     <title lang="bg">Имало едно време в Чукурова</title>
-    <desc lang="bg">Режисьор: Хилал Алтънбилек, Бюлент Полат и др.....</desc>
+    <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
+    <credits>
+      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
+      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Saniye Taşkın">Selin Yeninci</actor>
+      <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
+      <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
+    </credits>
     <date>2019</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/imalo-edno-vreme-v-chukurova-2019/</url>
+    <category lang="bg">Семеен</category>
+    <icon src="https://tvprograma.eu/poster/imalo-edno-vreme-v-chukurova" />
+    <url>https://tvprograma.eu/shows/imalo-edno-vreme-v-chukurova/</url>
     <country lang="bg">Турция</country>
+    <star-rating system="IMDb">
+      <value>5.4/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.8/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104180000 +0200" stop="20270104190000 +0200" channel="tivi.622">
     <title lang="bg">Имало едно време в Чукурова</title>
-    <desc lang="bg">Режисьор: Хилал Алтънбилек, Бюлент Полат и др.....</desc>
+    <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
+    <credits>
+      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
+      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Saniye Taşkın">Selin Yeninci</actor>
+      <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
+      <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
+    </credits>
     <date>2019</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/imalo-edno-vreme-v-chukurova-2019/</url>
+    <category lang="bg">Семеен</category>
+    <icon src="https://tvprograma.eu/poster/imalo-edno-vreme-v-chukurova" />
+    <url>https://tvprograma.eu/shows/imalo-edno-vreme-v-chukurova/</url>
     <country lang="bg">Турция</country>
+    <star-rating system="IMDb">
+      <value>5.4/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>7.8/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104190000 +0200" stop="20270104200000 +0200" channel="tivi.622">
     <title lang="bg">Бреговете на Чесапийк</title>
@@ -122855,30 +122927,79 @@
   </programme>
   <programme start="20270104200000 +0200" stop="20270104210000 +0200" channel="tivi.622">
     <title lang="bg">Нощна приказка</title>
-    <desc lang="bg">Режисьор: Бурак Дениз, Гюркан Уйгун и др.....</desc>
+    <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
+    <credits>
+      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
+      <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
+      <actor role="Raşit Kara">Mesut Akusta</actor>
+      <actor role="Süreyya Yılmaz">Özlem Türkad</actor>
+      <actor role="Selim Allame">Eren Vurdem</actor>
+    </credits>
     <date>2024</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/noshtna-prikazka-2024/</url>
+    <icon src="https://tvprograma.eu/poster/noshtna-prikazka" />
+    <url>https://tvprograma.eu/shows/noshtna-prikazka/</url>
     <country lang="bg">Турция</country>
     <premiere />
+    <star-rating system="IMDb">
+      <value>5.8/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.6/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104210000 +0200" stop="20270104220000 +0200" channel="tivi.622">
     <title lang="bg">Нощна приказка</title>
-    <desc lang="bg">Режисьор: Бурак Дениз, Гюркан Уйгун и др.....</desc>
+    <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
+    <credits>
+      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
+      <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
+      <actor role="Raşit Kara">Mesut Akusta</actor>
+      <actor role="Süreyya Yılmaz">Özlem Türkad</actor>
+      <actor role="Selim Allame">Eren Vurdem</actor>
+    </credits>
     <date>2024</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/noshtna-prikazka-2024/</url>
+    <icon src="https://tvprograma.eu/poster/noshtna-prikazka" />
+    <url>https://tvprograma.eu/shows/noshtna-prikazka/</url>
     <country lang="bg">Турция</country>
     <premiere />
+    <star-rating system="IMDb">
+      <value>5.8/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.6/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104220000 +0200" stop="20270104230000 +0200" channel="tivi.622">
     <title lang="bg">Мечтата на Ешреф</title>
-    <desc lang="bg">Режисьор: Демет Йоздемир, Неджип Мемили и...</desc>
+    <desc lang="bg">Ешреф е млад мъж, чийто живот е изпълнен с мечти, които изглеждат непостижими в суровата реалност, в която живее. Всичко се променя, когато съдбата го среща с Рюя – момиче, чието име означава „сън“. Тяхната среща не е просто случайна, а началото на една дълбока и сложна история, в която любовта се изправя срещу социалните различия и семейните тайни.
+
+Докато Ешреф се опитва да защити близките си и да намери своето място под слънцето, той трябва да реши дали е готов да плати цената на своята „мечта“ (Рюя). Сериалът разказва за надеждата, която ни държи живи, и за трудния път, по който трябва да преминем, за да превърнем сънищата си в реалност.</desc>
+    <credits>
+      <actor role="Eşref Tek">Çağatay Ulusoy</actor>
+      <actor role="Nisan Akyol">Демет Йоздемир</actor>
+      <actor role="Çiğdem Serim">Büşra Develi</actor>
+      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
+      <actor role="Müslüm Çermik">Tolga Tekin</actor>
+    </credits>
     <date>2026</date>
     <category lang="bg">Драма</category>
-    <url>https://tvprograma.eu/shows/mechtata-na-eshref-2026/</url>
+    <category lang="bg">Екшън и приключение</category>
+    <category lang="bg">Криминален</category>
+    <icon src="https://tvprograma.eu/poster/mechtata-na-eshref" />
+    <url>https://tvprograma.eu/shows/mechtata-na-eshref/</url>
     <country lang="bg">Турция</country>
     <premiere />
+    <star-rating system="IMDb">
+      <value>6.8/10</value>
+    </star-rating>
+    <star-rating system="TMDB">
+      <value>6.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104230000 +0200" channel="tivi.622">
     <title lang="bg">Диво сърце</title>
