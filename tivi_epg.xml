@@ -87454,7 +87454,11 @@
   </programme>
   <programme start="20270104200000 +0200" stop="20270104203000 +0200" channel="tivi.79">
     <title lang="bg">Дългите уикенди на Рик Стайн</title>
-    <desc lang="bg">Рик Стайн се впуска в поредица от дълги кулинарни уикенди в търсене на превъзходна храна и великолепни рецепти, като посещава пазари, ресторанти, винарни, кафенета и барове.</desc>
+    <sub-title lang="bg">Бордо</sub-title>
+    <desc lang="bg">Рик се наслаждава на дълъг есенен уикенд, посветен на кулинарията, в любимия си френски град Бордо.</desc>
+    <credits>
+      <actor role="Himself - Presenter">Rick Stein</actor>
+    </credits>
     <date>2016</date>
     <category lang="bg">Документално шоу</category>
     <category lang="bg">Документален</category>
@@ -87468,6 +87472,7 @@
     <star-rating system="TMDB">
       <value>9.5/10</value>
     </star-rating>
+    <image type="still">https://tvprograma.eu/still/75059/1/1</image>
   </programme>
   <programme start="20270104203000 +0200" stop="20270104210000 +0200" channel="tivi.79">
     <title lang="bg">Кулинарен тур с Гийом</title>
