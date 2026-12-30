@@ -36895,32 +36895,32 @@
     <image type="still">https://tvprograma.eu/still/136275/2/1</image>
   </programme>
   <programme start="20261231065000 +0200" stop="20261231074000 +0200" channel="tivi.35">
-    <title lang="bg">Военни престъпления: Ню Орлиънс</title>
-    <sub-title lang="bg">Безследно изчезнала</sub-title>
-    <desc lang="bg">Прайд и екипът издирват отвлечено 14-годишно момиче и откриват, че баща му, който скоро ще получи попечителството над него, е краен привърженик на оцеляването, живеещ откъснат от обществото.</desc>
+    <title lang="bg">Военни престъпления</title>
+    <sub-title lang="bg">Купа с череши</sub-title>
+    <desc lang="bg">Вицеадмирал възлага на Макгий да издири хакерите, заразили лаптопа му със софтуер за изнудване, преди вирусът да изтрие всичките му данни. Кибертероризмът ескалира, когато вирусът се разпространява из целия офис на Военноморската криминална служба.</desc>
     <credits>
-      <actor role="Dwayne Pride">Скот Бакула</actor>
-      <actor role="Sebastian Lund">Rob Kerkovich</actor>
-      <actor role="Loretta Wade">Си Си Ейч Паундър</actor>
-      <actor role="Patton 'Triple P' Plame">Daryl Mitchell</actor>
-      <actor role="Christopher LaSalle">Лукас Блек</actor>
-      <actor role="Tammy Gregorio">Vanessa Ferlito</actor>
+      <actor role="Timothy McGee">Sean Murray</actor>
+      <actor role="Dr. Donald 'Ducky' Mallard">David McCallum</actor>
+      <actor role="Leroy Jethro Gibbs">Марк Хармън</actor>
+      <actor role="Jimmy Palmer">Brian Dietzen</actor>
+      <actor role="Leon Vance">Rocky Carroll</actor>
+      <actor role="Abby Sciuto">Pauley Perrette</actor>
     </credits>
-    <date>2020</date>
+    <date>2016</date>
     <category lang="bg">Драма</category>
+    <category lang="bg">Криминален</category>
     <category lang="bg">Екшън и приключение</category>
-    <category lang="bg">Комедия</category>
-    <icon src="https://tvprograma.eu/poster/voenni-prestapleniya-nyu-orlians" />
-    <url>https://tvprograma.eu/shows/voenni-prestapleniya-nyu-orlians/</url>
-    <episode-num system="xmltv_ns">6.8.</episode-num>
-    <episode-num system="onscreen">S07E09</episode-num>
+    <icon src="https://tvprograma.eu/poster/voenni-prestapleniya" />
+    <url>https://tvprograma.eu/shows/voenni-prestapleniya/</url>
+    <episode-num system="xmltv_ns">13.19.</episode-num>
+    <episode-num system="onscreen">S14E20</episode-num>
     <star-rating system="IMDb">
-      <value>6.8/10</value>
+      <value>7.8/10</value>
     </star-rating>
     <star-rating system="TMDB">
-      <value>7.3/10</value>
+      <value>7.6/10</value>
     </star-rating>
-    <image type="still">https://tvprograma.eu/still/61387/7/9</image>
+    <image type="still">https://tvprograma.eu/still/4614/14/20</image>
   </programme>
   <programme start="20261231074000 +0200" stop="20261231083500 +0200" channel="tivi.35">
     <title lang="bg">Военни престъпления</title>
@@ -106808,16 +106808,10 @@
     <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско, вечерно токшоу....</desc>
     <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
   </programme>
-  <programme start="20261230230000 +0200" stop="20261230235000 +0200" channel="tivi.205">
+  <programme start="20261230230000 +0200" stop="20261231004500 +0200" channel="tivi.205">
     <title lang="bg">Шоуто на сценаристите</title>
     <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се излъчва от...</desc>
     <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
-  </programme>
-  <programme start="20261230235000 +0200" stop="20261231004500 +0200" channel="tivi.205">
-    <title lang="bg">Студио Хъ</title>
-    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
-    <url>https://tvprograma.eu/shows/studio-ha/</url>
-    <previously-shown />
   </programme>
   <programme start="20261231004500 +0200" stop="20261231014000 +0200" channel="tivi.205">
     <title lang="bg">Крум Савов Live</title>
@@ -107487,7 +107481,138 @@
     <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско, вечерно токшоу....</desc>
     <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
   </programme>
-  <programme start="20270104230000 +0200" channel="tivi.205">
+  <programme start="20270104230000 +0200" stop="20270104235000 +0200" channel="tivi.205">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се излъчва от...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
+  </programme>
+  <programme start="20270104235000 +0200" stop="20270105004500 +0200" channel="tivi.205">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105004500 +0200" stop="20270105014000 +0200" channel="tivi.205">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105014000 +0200" stop="20270105023500 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105023500 +0200" stop="20270105033000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерта на Иван Кулеков</title>
+    <desc lang="bg">"Вечерта на Иван Кулеков" е авторско журналистическо...</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-ivan-kulekov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105033000 +0200" stop="20270105042000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерта на Северозапада</title>
+    <desc lang="bg">"Вечерта на Северозапада" е авторско забавно телевизионно...</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-severozapada/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105042000 +0200" stop="20270105071000 +0200" channel="tivi.205">
+    <title lang="bg">Музика</title>
+    <desc lang="bg">Музикална програма</desc>
+    <url>https://tvprograma.eu/shows/muzika/</url>
+  </programme>
+  <programme start="20270105071000 +0200" stop="20270105080500 +0200" channel="tivi.205">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105080500 +0200" stop="20270105090000 +0200" channel="tivi.205">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105090000 +0200" stop="20270105100000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерта на Ку-Ку Бенд</title>
+    <desc lang="bg">"Вечерта на Ку-Ку Бенд" е авторско музикално предаване....</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-ku-ku-bend/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105100000 +0200" stop="20270105110000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105110000 +0200" stop="20270105123000 +0200" channel="tivi.205">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105123000 +0200" stop="20270105130000 +0200" channel="tivi.205">
+    <title lang="bg">Да готвим с Ради</title>
+    <desc lang="bg">"Да готвим с Ради" е кулинарно предаване, което се излъчва...</desc>
+    <url>https://tvprograma.eu/shows/da-gotvim-s-radi/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105130000 +0200" stop="20270105135500 +0200" channel="tivi.205">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105135500 +0200" stop="20270105145500 +0200" channel="tivi.205">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105145500 +0200" stop="20270105160500 +0200" channel="tivi.205">
+    <title lang="bg">Кръг квадрат</title>
+    <desc lang="bg">"Кръг квадрат" е седмично телевизионно предаване, което се...</desc>
+    <url>https://tvprograma.eu/shows/krag-kvadrat/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105160500 +0200" stop="20270105170000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105170000 +0200" stop="20270105181000 +0200" channel="tivi.205">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270105181000 +0200" stop="20270105190000 +0200" channel="tivi.205">
+    <title lang="bg">Да готвим с Ради</title>
+    <desc lang="bg">"Да готвим с Ради" е кулинарно предаване, което се излъчва всеки делничен...</desc>
+    <url>https://tvprograma.eu/shows/da-gotvim-s-radi/</url>
+  </programme>
+  <programme start="20270105190000 +0200" stop="20270105200000 +0200" channel="tivi.205">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ журналиста...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+  </programme>
+  <programme start="20270105200000 +0200" stop="20270105210000 +0200" channel="tivi.205">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което представя на...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+  </programme>
+  <programme start="20270105210000 +0200" stop="20270105220000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерта на Иван Кулеков</title>
+    <desc lang="bg">"Вечерта на Иван Кулеков" е авторско журналистическо предаване с...</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-ivan-kulekov/</url>
+  </programme>
+  <programme start="20270105220000 +0200" stop="20270105230000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско, вечерно токшоу....</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+  </programme>
+  <programme start="20270105230000 +0200" channel="tivi.205">
     <title lang="bg">Шоуто на сценаристите</title>
     <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се излъчва от...</desc>
     <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
@@ -120768,9 +120893,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -120793,9 +120918,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -120884,7 +121009,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -120908,7 +121033,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -120937,7 +121062,7 @@
       <actor role="Eşref Tek">Çağatay Ulusoy</actor>
       <actor role="Nisan Akyol">Демет Йоздемир</actor>
       <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Gürdal Bozok">Неджип Мемили</actor>
       <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
       <actor role="Müslüm Çermik">Tolga Tekin</actor>
     </credits>
@@ -120986,7 +121111,7 @@
     <title lang="bg">Моето име е Мелек</title>
     <desc lang="bg">Мелек ще изгради живота си наново заедно със семейството и децата си. Тя се бори да оцелее с трите си деца.</desc>
     <credits>
-      <actor role="Melek Karadağ/Şirhan">Nehir Erdoğan</actor>
+      <actor role="Melek Karadağ/Şirhan">Нехир Ердоган</actor>
       <actor role="Alpay Yıldırım">Kaan Çakır</actor>
       <actor role="Seyit Ali Karadağ">Mehmet Çevik</actor>
       <actor role="Nefise Karadağ">Şerif Sezer</actor>
@@ -121010,9 +121135,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -121034,9 +121159,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -121067,7 +121192,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -121093,7 +121218,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -121124,7 +121249,7 @@
       <actor role="Eşref Tek">Çağatay Ulusoy</actor>
       <actor role="Nisan Akyol">Демет Йоздемир</actor>
       <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Gürdal Bozok">Неджип Мемили</actor>
       <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
       <actor role="Müslüm Çermik">Tolga Tekin</actor>
     </credits>
@@ -121232,9 +121357,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -121257,9 +121382,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -121360,7 +121485,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -121386,7 +121511,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -121417,7 +121542,7 @@
       <actor role="Eşref Tek">Çağatay Ulusoy</actor>
       <actor role="Nisan Akyol">Демет Йоздемир</actor>
       <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Gürdal Bozok">Неджип Мемили</actor>
       <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
       <actor role="Müslüm Çermik">Tolga Tekin</actor>
     </credits>
@@ -121469,7 +121594,7 @@
     <title lang="bg">Моето име е Мелек</title>
     <desc lang="bg">Мелек ще изгради живота си наново заедно със семейството и децата си. Тя се бори да оцелее с трите си деца.</desc>
     <credits>
-      <actor role="Melek Karadağ/Şirhan">Nehir Erdoğan</actor>
+      <actor role="Melek Karadağ/Şirhan">Нехир Ердоган</actor>
       <actor role="Alpay Yıldırım">Kaan Çakır</actor>
       <actor role="Seyit Ali Karadağ">Mehmet Çevik</actor>
       <actor role="Nefise Karadağ">Şerif Sezer</actor>
@@ -121493,9 +121618,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -121517,9 +121642,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -121567,7 +121692,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -121593,7 +121718,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -121624,7 +121749,7 @@
       <actor role="Eşref Tek">Çağatay Ulusoy</actor>
       <actor role="Nisan Akyol">Демет Йоздемир</actor>
       <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Gürdal Bozok">Неджип Мемили</actor>
       <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
       <actor role="Müslüm Çermik">Tolga Tekin</actor>
     </credits>
@@ -121734,9 +121859,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -121759,9 +121884,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -121862,7 +121987,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -121888,7 +122013,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -121919,7 +122044,7 @@
       <actor role="Eşref Tek">Çağatay Ulusoy</actor>
       <actor role="Nisan Akyol">Демет Йоздемир</actor>
       <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Gürdal Bozok">Неджип Мемили</actor>
       <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
       <actor role="Müslüm Çermik">Tolga Tekin</actor>
     </credits>
@@ -121971,7 +122096,7 @@
     <title lang="bg">Моето име е Мелек</title>
     <desc lang="bg">Мелек ще изгради живота си наново заедно със семейството и децата си. Тя се бори да оцелее с трите си деца.</desc>
     <credits>
-      <actor role="Melek Karadağ/Şirhan">Nehir Erdoğan</actor>
+      <actor role="Melek Karadağ/Şirhan">Нехир Ердоган</actor>
       <actor role="Alpay Yıldırım">Kaan Çakır</actor>
       <actor role="Seyit Ali Karadağ">Mehmet Çevik</actor>
       <actor role="Nefise Karadağ">Şerif Sezer</actor>
@@ -121995,9 +122120,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -122019,9 +122144,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -122069,7 +122194,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -122095,7 +122220,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -122126,7 +122251,7 @@
       <actor role="Eşref Tek">Çağatay Ulusoy</actor>
       <actor role="Nisan Akyol">Демет Йоздемир</actor>
       <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Gürdal Bozok">Неджип Мемили</actor>
       <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
       <actor role="Müslüm Çermik">Tolga Tekin</actor>
     </credits>
@@ -122240,9 +122365,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -122265,9 +122390,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -122359,7 +122484,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -122385,7 +122510,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -122416,7 +122541,7 @@
       <actor role="Eşref Tek">Çağatay Ulusoy</actor>
       <actor role="Nisan Akyol">Демет Йоздемир</actor>
       <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Gürdal Bozok">Неджип Мемили</actor>
       <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
       <actor role="Müslüm Çermik">Tolga Tekin</actor>
     </credits>
@@ -122468,7 +122593,7 @@
     <title lang="bg">Моето име е Мелек</title>
     <desc lang="bg">Мелек ще изгради живота си наново заедно със семейството и децата си. Тя се бори да оцелее с трите си деца.</desc>
     <credits>
-      <actor role="Melek Karadağ/Şirhan">Nehir Erdoğan</actor>
+      <actor role="Melek Karadağ/Şirhan">Нехир Ердоган</actor>
       <actor role="Alpay Yıldırım">Kaan Çakır</actor>
       <actor role="Seyit Ali Karadağ">Mehmet Çevik</actor>
       <actor role="Nefise Karadağ">Şerif Sezer</actor>
@@ -122492,9 +122617,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -122516,9 +122641,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -122566,7 +122691,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -122592,7 +122717,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -122623,7 +122748,7 @@
       <actor role="Eşref Tek">Çağatay Ulusoy</actor>
       <actor role="Nisan Akyol">Демет Йоздемир</actor>
       <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Gürdal Bozok">Неджип Мемили</actor>
       <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
       <actor role="Müslüm Çermik">Tolga Tekin</actor>
     </credits>
@@ -123036,9 +123161,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -123061,9 +123186,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -123155,7 +123280,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -123179,7 +123304,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -123208,7 +123333,7 @@
       <actor role="Eşref Tek">Çağatay Ulusoy</actor>
       <actor role="Nisan Akyol">Демет Йоздемир</actor>
       <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Gürdal Bozok">Неджип Мемили</actor>
       <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
       <actor role="Müslüm Çermik">Tolga Tekin</actor>
     </credits>
@@ -123258,7 +123383,7 @@
     <title lang="bg">Моето име е Мелек</title>
     <desc lang="bg">Мелек ще изгради живота си наново заедно със семейството и децата си. Тя се бори да оцелее с трите си деца.</desc>
     <credits>
-      <actor role="Melek Karadağ/Şirhan">Nehir Erdoğan</actor>
+      <actor role="Melek Karadağ/Şirhan">Нехир Ердоган</actor>
       <actor role="Alpay Yıldırım">Kaan Çakır</actor>
       <actor role="Seyit Ali Karadağ">Mehmet Çevik</actor>
       <actor role="Nefise Karadağ">Şerif Sezer</actor>
@@ -123282,9 +123407,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -123306,9 +123431,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -123357,7 +123482,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -123383,7 +123508,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -123414,7 +123539,7 @@
       <actor role="Eşref Tek">Çağatay Ulusoy</actor>
       <actor role="Nisan Akyol">Демет Йоздемир</actor>
       <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Gürdal Bozok">Неджип Мемили</actor>
       <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
       <actor role="Müslüm Çermik">Tolga Tekin</actor>
     </credits>
@@ -123524,9 +123649,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -123549,9 +123674,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -123643,7 +123768,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -123667,7 +123792,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -123696,7 +123821,7 @@
       <actor role="Eşref Tek">Çağatay Ulusoy</actor>
       <actor role="Nisan Akyol">Демет Йоздемир</actor>
       <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Gürdal Bozok">Неджип Мемили</actor>
       <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
       <actor role="Müslüm Çermik">Tolga Tekin</actor>
     </credits>
@@ -123754,9 +123879,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -123778,9 +123903,9 @@
     <title lang="bg">Имало едно време в Чукурова</title>
     <desc lang="bg">Любовната история на Зюлейха, която е израснала без баща и работи с Йълмаз като помощник-тъкачка, за да печели пари за брат си, пристрастен към хазарта. Животът на двамата млади, заслепени от любовта, ще се превърне в мрачен кошмар за една обикновена нощ. Този кошмар ще ги отведе първо далеч от Истанбул, а после – в имението на семейство Яман. В първия епизод на сериала Йълмаз и Зюлейха тръгват да работят в имението на Яман. Заради една от лъжите на Зюлейха обаче животът на всички ще се промени коренно.</desc>
     <credits>
-      <actor role="Züleyha Yaman">Hilal Altınbilek</actor>
+      <actor role="Züleyha Yaman">Хилал Алтънбилек</actor>
       <actor role="Ali Rahmet Fekeli">Kerem Alışık</actor>
-      <actor role="Gaffur Taşkın">Bülent Polat</actor>
+      <actor role="Gaffur Taşkın">Бюлент Полат</actor>
       <actor role="Saniye Taşkın">Selin Yeninci</actor>
       <actor role="Şermin Yaman (Arcan)">Sibel Taşçıoğlu</actor>
       <actor role="Gülten Taşkın (Ciğerci)">Selin Genç</actor>
@@ -123828,7 +123953,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -123854,7 +123979,7 @@
     <title lang="bg">Нощна приказка</title>
     <desc lang="bg">Махир, чийто баща е убит от Кюршат Килимджи в град Денизли, се завръща двайсет години по-късно като полицейски инспектор, решен да отмъсти за смъртта му. Още в първия ден след завръщането си той среща пленителната Джанфеза, дъщерята на Кюршат, и се влюбва в нея от пръв поглед. Докато издирва тайнствената жена, Махир следи отблизо Кюршат, чакайки го да допусне грешка. Той осъзнава, че шансът му ще се появи на сватбата на дъщерята на Кюршат. Махир обаче не знае, че това събитие ще промени живота му завинаги и ще постави началото на нощ, изпълнена с неочаквани обрати.</desc>
     <credits>
-      <actor role="Mahir Yılmaz">Burak Deniz</actor>
+      <actor role="Mahir Yılmaz">Бурак Дениз</actor>
       <actor role="Canfeza Kilimci">Su Burcu Yazgı Coşkun</actor>
       <actor role="Kürşat Kilimci">Gürkan Uygun</actor>
       <actor role="Raşit Kara">Mesut Akusta</actor>
@@ -123885,7 +124010,7 @@
       <actor role="Eşref Tek">Çağatay Ulusoy</actor>
       <actor role="Nisan Akyol">Демет Йоздемир</actor>
       <actor role="Çiğdem Serim">Büşra Develi</actor>
-      <actor role="Gürdal Bozok">Necip Memili</actor>
+      <actor role="Gürdal Bozok">Неджип Мемили</actor>
       <actor role="Faruk Sezeri">Ahmet Rıfat Şungar</actor>
       <actor role="Müslüm Çermik">Tolga Tekin</actor>
     </credits>
