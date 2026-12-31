@@ -230927,15 +230927,19 @@
   </programme>
   <programme start="20270104050000 +0200" stop="20270104060000 +0200" channel="tv1">
     <title lang="bg">Пътят</title>
+    <desc lang="bg">авторско предаване на ТВ1</desc>
     <url>https://tvprograma.eu/shows/patyat/</url>
+    <previously-shown/>
   </programme>
   <programme start="20270104060000 +0200" stop="20270104063000 +0200" channel="tv1">
     <title lang="bg">Хармония и здраве</title>
+    <desc lang="bg">гимнастика за духа и тялото</desc>
     <url>https://tvprograma.eu/shows/harmoniya-i-zdrave/</url>
   </programme>
   <programme start="20270104063000 +0200" stop="20270104064500 +0200" channel="tv1">
-    <title lang="bg">Пътят към щастието</title>
-    <url>https://tvprograma.eu/shows/patyat-kam-shtastieto/</url>
+    <title lang="bg">Пътят към щастието със Сана</title>
+    <desc lang="bg">предаване за йога</desc>
+    <url>https://tvprograma.eu/shows/patyat-kam-shtastieto-sas-sana/</url>
   </programme>
   <programme start="20270104064500 +0200" stop="20270104071500 +0200" channel="tv1">
     <title lang="bg">21 тайни за медитация с Константин Драгов</title>
@@ -230951,15 +230955,19 @@
   </programme>
   <programme start="20270104093000 +0200" stop="20270104100000 +0200" channel="tv1">
     <title lang="bg">Брандовете на България</title>
+    <desc lang="bg">с водещ Мария Василева (от архива)</desc>
     <url>https://tvprograma.eu/shows/brandovete-na-balgariya/</url>
   </programme>
   <programme start="20270104100000 +0200" stop="20270104130000 +0200" channel="tv1">
     <title lang="bg">Ария</title>
+    <desc lang="bg">оперни постановки, заснети от ТВ1</desc>
     <url>https://tvprograma.eu/shows/ariya/</url>
   </programme>
   <programme start="20270104130000 +0200" stop="20270104131500 +0200" channel="tv1">
     <title lang="bg">Моята улица</title>
+    <desc lang="bg">документална поредица на ТВ1</desc>
     <url>https://tvprograma.eu/shows/moyata-ulitsa/</url>
+    <previously-shown/>
   </programme>
   <programme start="20270104131500 +0200" stop="20270104140000 +0200" channel="tv1">
     <title lang="bg">Viva la Musica!</title>
@@ -230967,6 +230975,7 @@
   </programme>
   <programme start="20270104140000 +0200" stop="20270104150000 +0200" channel="tv1">
     <title lang="bg">Анфас</title>
+    <desc lang="bg">авторско предаване за култура на ТВ1 (от архива)</desc>
     <url>https://tvprograma.eu/shows/anfas/</url>
   </programme>
   <programme start="20270104150000 +0200" stop="20270104160000 +0200" channel="tv1">
@@ -230983,10 +230992,11 @@
   </programme>
   <programme start="20270104173000 +0200" stop="20270104180000 +0200" channel="tv1">
     <title lang="bg">Петолиния</title>
+    <desc lang="bg">музикален микс</desc>
     <url>https://tvprograma.eu/shows/petoliniya/</url>
   </programme>
   <programme start="20270104180000 +0200" stop="20270104190000 +0200" channel="tv1">
-    <title lang="bg">Демокрацията</title>
+    <title lang="bg">ДЕМОКРАЦИЯТА</title>
     <url>https://tvprograma.eu/shows/demokratsiyata/</url>
   </programme>
   <programme start="20270104190000 +0200" stop="20270105000000 +0200" channel="tv1">
@@ -231001,21 +231011,33 @@
     <title lang="bg">Документален филм</title>
     <url>https://tvprograma.eu/shows/dokumentalen-film/</url>
   </programme>
-  <programme start="20270105023000 +0200" stop="20270105043000 +0200" channel="tv1">
+  <programme start="20270105023000 +0200" stop="20270105030000 +0200" channel="tv1">
     <title lang="bg">Музикална академия</title>
     <url>https://tvprograma.eu/shows/muzikalna-akademiya/</url>
   </programme>
-  <programme start="20270105043000 +0200" stop="20270105060000 +0200" channel="tv1">
+  <programme start="20270105030000 +0200" stop="20270105043000 +0200" channel="tv1">
+    <title lang="bg">Музикална академия</title>
+    <url>https://tvprograma.eu/shows/muzikalna-akademiya/</url>
+  </programme>
+  <programme start="20270105043000 +0200" stop="20270105050000 +0200" channel="tv1">
     <title lang="bg">Ария</title>
     <url>https://tvprograma.eu/shows/ariya/</url>
   </programme>
+  <programme start="20270105050000 +0200" stop="20270105060000 +0200" channel="tv1">
+    <title lang="bg">Пътят</title>
+    <desc lang="bg">авторско предаване на ТВ1</desc>
+    <url>https://tvprograma.eu/shows/patyat/</url>
+    <previously-shown/>
+  </programme>
   <programme start="20270105060000 +0200" stop="20270105063000 +0200" channel="tv1">
     <title lang="bg">Хармония и здраве</title>
+    <desc lang="bg">гимнастика за духа и тялото</desc>
     <url>https://tvprograma.eu/shows/harmoniya-i-zdrave/</url>
   </programme>
   <programme start="20270105063000 +0200" stop="20270105064500 +0200" channel="tv1">
-    <title lang="bg">Пътят към щастието</title>
-    <url>https://tvprograma.eu/shows/patyat-kam-shtastieto/</url>
+    <title lang="bg">Пътят към щастието със Сана</title>
+    <desc lang="bg">предаване за йога</desc>
+    <url>https://tvprograma.eu/shows/patyat-kam-shtastieto-sas-sana/</url>
   </programme>
   <programme start="20270105064500 +0200" stop="20270105071500 +0200" channel="tv1">
     <title lang="bg">21 тайни за медитация с Константин Драгов</title>
@@ -231025,25 +231047,46 @@
     <title lang="bg">Събуди се с усмивка</title>
     <url>https://tvprograma.eu/shows/sabudi-se-s-usmivka/</url>
   </programme>
-  <programme start="20270105080000 +0200" stop="20270105100000 +0200" channel="tv1">
+  <programme start="20270105080000 +0200" stop="20270105093000 +0200" channel="tv1">
     <title lang="bg">Viva la Musica!</title>
     <url>https://tvprograma.eu/shows/viva-la-musica/</url>
   </programme>
+  <programme start="20270105093000 +0200" stop="20270105100000 +0200" channel="tv1">
+    <title lang="bg">Брандовете на България</title>
+    <desc lang="bg">с водещ Мария Василева (от архива)</desc>
+    <url>https://tvprograma.eu/shows/brandovete-na-balgariya/</url>
+  </programme>
   <programme start="20270105100000 +0200" stop="20270105110000 +0200" channel="tv1">
-    <title lang="bg">Документален филм</title>
-    <url>https://tvprograma.eu/shows/dokumentalen-film/</url>
+    <title lang="bg">Ария</title>
+    <desc lang="bg">оперни постановки, заснети от ТВ1</desc>
+    <url>https://tvprograma.eu/shows/ariya/</url>
   </programme>
   <programme start="20270105110000 +0200" stop="20270105130000 +0200" channel="tv1">
     <title lang="bg">Viva la Musica!</title>
     <url>https://tvprograma.eu/shows/viva-la-musica/</url>
   </programme>
-  <programme start="20270105130000 +0200" stop="20270105133000 +0200" channel="tv1">
-    <title lang="bg">Документален филм</title>
-    <url>https://tvprograma.eu/shows/dokumentalen-film/</url>
+  <programme start="20270105130000 +0200" stop="20270105131500 +0200" channel="tv1">
+    <title lang="bg">Моята улица</title>
+    <desc lang="bg">документална поредица на ТВ1</desc>
+    <url>https://tvprograma.eu/shows/moyata-ulitsa/</url>
+    <previously-shown/>
   </programme>
-  <programme start="20270105133000 +0200" stop="20270105153000 +0200" channel="tv1">
+  <programme start="20270105131500 +0200" stop="20270105133000 +0200" channel="tv1">
     <title lang="bg">Viva la Musica!</title>
     <url>https://tvprograma.eu/shows/viva-la-musica/</url>
+  </programme>
+  <programme start="20270105133000 +0200" stop="20270105140000 +0200" channel="tv1">
+    <title lang="bg">Viva la Musica!</title>
+    <url>https://tvprograma.eu/shows/viva-la-musica/</url>
+  </programme>
+  <programme start="20270105140000 +0200" stop="20270105150000 +0200" channel="tv1">
+    <title lang="bg">Анфас</title>
+    <desc lang="bg">авторско предаване за култура на ТВ1 (от архива)</desc>
+    <url>https://tvprograma.eu/shows/anfas/</url>
+  </programme>
+  <programme start="20270105150000 +0200" stop="20270105153000 +0200" channel="tv1">
+    <title lang="bg">Музикална академия</title>
+    <url>https://tvprograma.eu/shows/muzikalna-akademiya/</url>
   </programme>
   <programme start="20270105153000 +0200" stop="20270105154500 +0200" channel="tv1">
     <title lang="bg">Моята улица</title>
@@ -231063,11 +231106,12 @@
   </programme>
   <programme start="20270105173000 +0200" stop="20270105180000 +0200" channel="tv1">
     <title lang="bg">Петолиния</title>
+    <desc lang="bg">музикален микс</desc>
     <url>https://tvprograma.eu/shows/petoliniya/</url>
   </programme>
   <programme start="20270105180000 +0200" stop="20270105183000 +0200" channel="tv1">
-    <title lang="bg">Галерия</title>
-    <url>https://tvprograma.eu/shows/galeriya/</url>
+    <title lang="bg">ДЕМОКРАЦИЯТА</title>
+    <url>https://tvprograma.eu/shows/demokratsiyata/</url>
   </programme>
   <programme start="20270105183000 +0200" stop="20270105210000 +0200" channel="tv1">
     <title lang="bg">Празнична музикална програма</title>
@@ -231077,9 +231121,100 @@
     <title lang="bg">Спорт по ТВ1</title>
     <url>https://tvprograma.eu/shows/sport-po-tv1/</url>
   </programme>
-  <programme start="20270105220000 +0200" channel="tv1">
+  <programme start="20270105220000 +0200" stop="20270106000000 +0200" channel="tv1">
     <title lang="bg">Празнична музикална програма</title>
     <url>https://tvprograma.eu/shows/praznichna-muzikalna-programa/</url>
+  </programme>
+  <programme start="20270106000000 +0200" stop="20270106020000 +0200" channel="tv1">
+    <title lang="bg">Viva la Musica!</title>
+    <url>https://tvprograma.eu/shows/viva-la-musica/</url>
+  </programme>
+  <programme start="20270106020000 +0200" stop="20270106043000 +0200" channel="tv1">
+    <title lang="bg">Музикална академия</title>
+    <url>https://tvprograma.eu/shows/muzikalna-akademiya/</url>
+  </programme>
+  <programme start="20270106043000 +0200" stop="20270106060000 +0200" channel="tv1">
+    <title lang="bg">Анфас</title>
+    <desc lang="bg">авторско предаване за култура на ТВ1</desc>
+    <url>https://tvprograma.eu/shows/anfas/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106060000 +0200" stop="20270106063000 +0200" channel="tv1">
+    <title lang="bg">Хармония и здраве</title>
+    <desc lang="bg">гимнастика за духа и тялото</desc>
+    <url>https://tvprograma.eu/shows/harmoniya-i-zdrave/</url>
+  </programme>
+  <programme start="20270106063000 +0200" stop="20270106064500 +0200" channel="tv1">
+    <title lang="bg">Пътят към щастието със Сана</title>
+    <desc lang="bg">предаване за йога</desc>
+    <url>https://tvprograma.eu/shows/patyat-kam-shtastieto-sas-sana/</url>
+  </programme>
+  <programme start="20270106064500 +0200" stop="20270106071500 +0200" channel="tv1">
+    <title lang="bg">21 тайни за медитация с Константин Драгов</title>
+    <url>https://tvprograma.eu/shows/21-tayni-za-meditatsiya-s-konstantin-dragov/</url>
+  </programme>
+  <programme start="20270106071500 +0200" stop="20270106080000 +0200" channel="tv1">
+    <title lang="bg">Събуди се с усмивка</title>
+    <url>https://tvprograma.eu/shows/sabudi-se-s-usmivka/</url>
+  </programme>
+  <programme start="20270106080000 +0200" stop="20270106110000 +0200" channel="tv1">
+    <title lang="bg">Viva la Musica!</title>
+    <url>https://tvprograma.eu/shows/viva-la-musica/</url>
+  </programme>
+  <programme start="20270106110000 +0200" stop="20270106120000 +0200" channel="tv1">
+    <title lang="bg">Viva la Musica!</title>
+    <url>https://tvprograma.eu/shows/viva-la-musica/</url>
+  </programme>
+  <programme start="20270106120000 +0200" stop="20270106121500 +0200" channel="tv1">
+    <title lang="bg">Моята улица</title>
+    <desc lang="bg">поредица на ТВ1</desc>
+    <url>https://tvprograma.eu/shows/moyata-ulitsa/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106121500 +0200" stop="20270106140000 +0200" channel="tv1">
+    <title lang="bg">Музикална академия</title>
+    <url>https://tvprograma.eu/shows/muzikalna-akademiya/</url>
+  </programme>
+  <programme start="20270106140000 +0200" stop="20270106150000 +0200" channel="tv1">
+    <title lang="bg">ДЕМОКРАЦИЯТА</title>
+    <url>https://tvprograma.eu/shows/demokratsiyata/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106150000 +0200" stop="20270106160000 +0200" channel="tv1">
+    <title lang="bg">Viva la Musica!</title>
+    <url>https://tvprograma.eu/shows/viva-la-musica/</url>
+  </programme>
+  <programme start="20270106160000 +0200" stop="20270106163000 +0200" channel="tv1">
+    <title lang="bg">21 тайни за медитация с Константин Драгов</title>
+    <url>https://tvprograma.eu/shows/21-tayni-za-meditatsiya-s-konstantin-dragov/</url>
+  </programme>
+  <programme start="20270106163000 +0200" stop="20270106170000 +0200" channel="tv1">
+    <title lang="bg">На масата с дядо Маурицио</title>
+    <desc lang="bg">кулинарно предаване на ТВ1</desc>
+    <url>https://tvprograma.eu/shows/na-masata-s-dyado-mauritsio/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106170000 +0200" stop="20270106180000 +0200" channel="tv1">
+    <title lang="bg">Големият въпрос</title>
+    <desc lang="bg">с Иван Бедров - Свободна точка</desc>
+    <url>https://tvprograma.eu/shows/golemiyat-vapros/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106180000 +0200" stop="20270106223000 +0200" channel="tv1">
+    <title lang="bg">Ария</title>
+    <desc lang="bg">оперни постановки, заснети от ТВ1</desc>
+    <url>https://tvprograma.eu/shows/ariya/</url>
+  </programme>
+  <programme start="20270106223000 +0200" stop="20270106233000 +0200" channel="tv1">
+    <title lang="bg">Анфас</title>
+    <desc lang="bg">авторско предаване за култура на ТВ1</desc>
+    <url>https://tvprograma.eu/shows/anfas/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106233000 +0200" channel="tv1">
+    <title lang="bg">Петолиния</title>
+    <desc lang="bg">музикален микс</desc>
+    <url>https://tvprograma.eu/shows/petoliniya/</url>
   </programme>
   <programme start="20261230000500 +0200" stop="20261230010000 +0200" channel="viasat-explore">
     <title lang="bg">Австралийска златна треска</title>
@@ -241164,7 +241299,7 @@
     <desc lang="bg">Екшън-трилър, САЩ, 2014 г., Реж. : Джо Линч; С уч. на: Салма Хайек,...</desc>
     <url>https://tvprograma.eu/shows/evarli/</url>
   </programme>
-  <programme start="20270103012500 +0200" channel="vivacom-arena">
+  <programme start="20270103012500 +0200" stop="20270103030000 +0200" channel="vivacom-arena">
     <title lang="bg">Човек отвътре</title>
     <desc lang="bg">Вдъхновен от действителни събития, „Човек отвътре“ разказва историята на опозорения нюйоркски полицейски детектив Боби Белучи (Емил Хирш), който търси изкупление, като се внедрява в прословутата „ДеМео банда“ на фамилия Гамбино.</desc>
     <credits>
@@ -241186,6 +241321,189 @@
     <episode-num system="imdb.com">title/tt18071320</episode-num>
     <star-rating system="IMDb"><value>5.6/10</value></star-rating>
     <star-rating system="TMDB"><value>6.2/10</value></star-rating>
+  </programme>
+  <programme start="20270103030000 +0200" stop="20270103042500 +0200" channel="vivacom-arena">
+    <title lang="bg">Влакът</title>
+    <desc lang="bg">куршум</desc>
+    <url>https://tvprograma.eu/shows/vlakat/</url>
+  </programme>
+  <programme start="20270103042500 +0200" stop="20270103055500 +0200" channel="vivacom-arena">
+    <title lang="bg">Протокол за напускане</title>
+    <url>https://tvprograma.eu/shows/protokol-za-napuskane/</url>
+  </programme>
+  <programme start="20270103055500 +0200" stop="20270103063000 +0200" channel="vivacom-arena">
+    <title lang="bg">Много интересно</title>
+    <url>https://tvprograma.eu/shows/mnogo-interesno/</url>
+    <episode-num system="xmltv_ns">21.3.</episode-num>
+    <episode-num system="onscreen">S22E04</episode-num>
+  </programme>
+  <programme start="20270103063000 +0200" stop="20270103080000 +0200" channel="vivacom-arena">
+    <title lang="bg">Домът е там, където е сърцето</title>
+    <desc lang="bg">Начинаеща дизайнерка на бижута се завръща в Белгия, за да посети дядо си и с надеждата да спечели конкурса за Диаманта на Свети Валентин.</desc>
+    <credits>
+      <director>Jonathan Wright</director>
+      <actor role="Abby">Laci J. Mailey</actor>
+      <actor role="Alexander">David Elsendoorn</actor>
+      <actor role="Laurent">Hans Royaards</actor>
+      <actor role="Jules Peeters">Brian Froud</actor>
+      <actor role="Hugo">Justin Hay</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="bg">Телевизионен филм</category>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">84</length>
+    <icon src="https://tvprograma.eu/poster/domat-e-tam-kadeto-e-sartseto"/>
+    <url>https://tvprograma.eu/shows/domat-e-tam-kadeto-e-sartseto/</url>
+    <episode-num system="imdb.com">title/tt34783302</episode-num>
+    <star-rating system="IMDb"><value>6.8/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.6/10</value></star-rating>
+  </programme>
+  <programme start="20270103080000 +0200" stop="20270103092500 +0200" channel="vivacom-arena">
+    <title lang="bg">Кралството на жабоците</title>
+    <url>https://tvprograma.eu/shows/kralstvoto-na-zhabotsite/</url>
+  </programme>
+  <programme start="20270103092500 +0200" stop="20270103105500 +0200" channel="vivacom-arena">
+    <title lang="bg">Земя, забравена от времето</title>
+    <url>https://tvprograma.eu/shows/zemya-zabravena-ot-vremeto/</url>
+  </programme>
+  <programme start="20270103105500 +0200" stop="20270103114500 +0200" channel="vivacom-arena">
+    <title lang="bg">Необикновени хора</title>
+    <url>https://tvprograma.eu/shows/neobiknoveni-hora/</url>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+    <episode-num system="onscreen">S01E09</episode-num>
+  </programme>
+  <programme start="20270103114500 +0200" stop="20270103133000 +0200" channel="vivacom-arena">
+    <title lang="bg">Най</title>
+    <desc lang="bg">добрият</desc>
+    <url>https://tvprograma.eu/shows/nay/</url>
+  </programme>
+  <programme start="20270103133000 +0200" stop="20270103151000 +0200" channel="vivacom-arena">
+    <title lang="bg">Слава</title>
+    <desc lang="bg">Римейкът проследява една група от талантливи танцьори, певци, актьори през четирите години в Училището за сценични изкуства в Ню Йорк. Там ученици от всички слоеве на обществото търсят пътя, за да изживеят мечтите си и да постигнат истинска слава... тази, която идва само с талант, отдаденост и упорита работа. Ученическата страст ще бъде поставена на изпитание. Освен артистичните им цели, те ще трябва да се справят с проблемите, пред които ги изправя живота в гимназията - време изпълнено с търсения, дълбоки приятелства, романтика и себеопознаване.</desc>
+    <credits>
+      <director>Kevin Tancharoen</director>
+      <actor role="Jenny Garrison">Kay Panabaker</actor>
+      <actor role="Victor Taveras">Walter Perez</actor>
+      <actor role="Denise Dupree">Naturi Naughton</actor>
+      <actor role="Marco">Asher Book</actor>
+      <actor role="Alice Ellerton">Kherington Payne</actor>
+      <actor role="Malik Washburn">Collins Pennie</actor>
+    </credits>
+    <date>2009</date>
+    <category lang="bg">Музика</category>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Драма</category>
+    <category lang="bg">Романс</category>
+    <length units="minutes">106</length>
+    <icon src="https://tvprograma.eu/poster/slava"/>
+    <url>https://tvprograma.eu/shows/slava/</url>
+    <episode-num system="imdb.com">title/tt1016075</episode-num>
+    <star-rating system="IMDb"><value>5.1/10</value></star-rating>
+    <star-rating system="TMDB"><value>5.7/10</value></star-rating>
+  </programme>
+  <programme start="20270103151000 +0200" stop="20270103164000 +0200" channel="vivacom-arena">
+    <title lang="bg">Операция Четири лапи</title>
+    <url>https://tvprograma.eu/shows/operatsiya-chetiri-lapi/</url>
+  </programme>
+  <programme start="20270103164000 +0200" stop="20270103173000 +0200" channel="vivacom-arena">
+    <title lang="bg">Топ дизайнер</title>
+    <sub-title lang="bg">Финалът</sub-title>
+    <desc lang="bg">За първи път в „Топ дизайнер“ трима финалисти от звездния състав се надпреварват с времето, за да завършат осем тоалета, достойни за финала, само за осем дни. Напрежението расте и макар всички финалисти да блестят като скъпоценни камъни, само един ще бъде коронясан.</desc>
+    <credits>
+      <actor role="Self - Judge">Nina Garcia</actor>
+      <actor role="Self - Host / Judge">Хайди Клум</actor>
+      <actor role="Self - Co-Host / Mentor">Tim Gunn</actor>
+      <actor role="Self - Judge">Michael Kors</actor>
+      <actor role="Self - Judge">Zac Posen</actor>
+      <actor role="Self - Mentor">Christian Siriano</actor>
+    </credits>
+    <date>2004</date>
+    <category lang="bg">Риалити</category>
+    <icon src="https://tvprograma.eu/poster/top-dizayner"/>
+    <url>https://tvprograma.eu/shows/top-dizayner/</url>
+    <episode-num system="xmltv_ns">19.13.</episode-num>
+    <episode-num system="onscreen">S20E14</episode-num>
+    <star-rating system="IMDb"><value>7.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.2/10</value></star-rating>
+  </programme>
+  <programme start="20270103173000 +0200" stop="20270103182000 +0200" channel="vivacom-arena">
+    <title lang="bg">Необикновени хора</title>
+    <url>https://tvprograma.eu/shows/neobiknoveni-hora/</url>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+    <episode-num system="onscreen">S01E10</episode-num>
+  </programme>
+  <programme start="20270103182000 +0200" stop="20270103201000 +0200" channel="vivacom-arena">
+    <title lang="bg">Играта на Ендър</title>
+    <url>https://tvprograma.eu/shows/igrata-na-endar/</url>
+  </programme>
+  <programme start="20270103201000 +0200" stop="20270103220000 +0200" channel="vivacom-arena">
+    <title lang="bg">Последното кънтри шоу</title>
+    <url>https://tvprograma.eu/shows/poslednoto-kantri-shou/</url>
+  </programme>
+  <programme start="20270103220000 +0200" stop="20270103234000 +0200" channel="vivacom-arena">
+    <title lang="bg">Андреа Бочели на живо: Живея (2008</title>
+    <url>https://tvprograma.eu/shows/andrea-bocheli-na-zhivo-zhiveya-2008/</url>
+  </programme>
+  <programme start="20270103234000 +0200" stop="20270104014000 +0200" channel="vivacom-arena">
+    <title lang="bg">Хектор и търсенето на щастието</title>
+    <url>https://tvprograma.eu/shows/hektor-i-tarseneto-na-shtastieto/</url>
+  </programme>
+  <programme start="20270104014000 +0200" stop="20270104031000 +0200" channel="vivacom-arena">
+    <title lang="bg">Бдителни съседи</title>
+    <desc lang="bg">Когато психически нестабилен младеж вярва, че е станал свидетел на отвличане, но полицията отказва да му повярва, той неохотно търси помощ от съседа си — озлобен, пенсиониран охранител — за да открият изчезналата жена.</desc>
+    <credits>
+      <director>Дънкан Скайлс</director>
+      <actor role="Ed Deerman">Джефри Дийн Морган</actor>
+      <actor role="Simon McNally">Джак Куейд</actor>
+      <actor role="DeeDee McNally">Малин Акерман</actor>
+      <actor role="Detective Glover">Cecile Cubiló</actor>
+      <actor role="Officer Banks">Harrison Stone</actor>
+      <actor role="Officer Gunn">Porsche Kemp</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="bg">Трилър</category>
+    <category lang="bg">Криминален</category>
+    <length units="minutes">92</length>
+    <icon src="https://tvprograma.eu/poster/bditelni-sasedi"/>
+    <url>https://tvprograma.eu/shows/bditelni-sasedi/</url>
+    <episode-num system="imdb.com">title/tt1714918</episode-num>
+    <star-rating system="IMDb"><value>6.2/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.2/10</value></star-rating>
+  </programme>
+  <programme start="20270104031000 +0200" stop="20270104044000 +0200" channel="vivacom-arena">
+    <title lang="bg">Просто дишай</title>
+    <url>https://tvprograma.eu/shows/prosto-dishay/</url>
+  </programme>
+  <programme start="20270104044000 +0200" stop="20270104060500 +0200" channel="vivacom-arena">
+    <title lang="bg">Екзорсистите</title>
+    <url>https://tvprograma.eu/shows/ekzorsistite/</url>
+  </programme>
+  <programme start="20270104060500 +0200" stop="20270104074000 +0200" channel="vivacom-arena">
+    <title lang="bg">Коледен подарък от Боб</title>
+    <desc lang="bg">Срещу Джеймс Боуен започва разследване за хуманното отношение към животните, заради което любимият му котарак Боб може да бъде отнет от него по Коледа.</desc>
+    <credits>
+      <director>Чарлс Мартин Смит</director>
+      <actor role="James Bowen">Люк Тредауей</actor>
+      <actor role="Bea">Kristina Tonteri-Young</actor>
+      <actor role="Moody">Phaldut Sharma</actor>
+      <actor role="Anika">Nina Wadia</actor>
+      <actor role="Mick">Celyn Jones</actor>
+      <actor role="Ben">Stefan Race</actor>
+    </credits>
+    <date>2020</date>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Драма</category>
+    <length units="minutes">93</length>
+    <icon src="https://tvprograma.eu/poster/koleden-podarak-ot-bob"/>
+    <url>https://tvprograma.eu/shows/koleden-podarak-ot-bob/</url>
+    <episode-num system="imdb.com">title/tt9564270</episode-num>
+    <star-rating system="IMDb"><value>6.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.7/10</value></star-rating>
+  </programme>
+  <programme start="20270104074000 +0200" channel="vivacom-arena">
+    <title lang="bg">Smart Коледа</title>
+    <url>https://tvprograma.eu/shows/smart-koleda/</url>
   </programme>
   <programme start="20261230000000 +0200" stop="20261230001000 +0200" channel="vnt">
     <title lang="bg">Историята със Стефан Дечев</title>
