@@ -243657,10 +243657,1305 @@
     <url>https://tvprograma.eu/shows/novini/</url>
     <premiere/>
   </programme>
-  <programme start="20270103235000 +0200" channel="vnt">
+  <programme start="20270103235000 +0200" stop="20270104000000 +0200" channel="vnt">
     <title lang="bg">Времето</title>
     <url>https://tvprograma.eu/shows/vremeto/</url>
     <premiere/>
+  </programme>
+  <programme start="20270104000000 +0200" stop="20270104000300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104000300 +0200" stop="20270104001700 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104001700 +0200" stop="20270104004500 +0200" channel="vnt">
+    <title lang="bg">Абордаж</title>
+    <url>https://tvprograma.eu/shows/abordazh/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104004500 +0200" stop="20270104005100 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104005100 +0200" stop="20270104010000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104010000 +0200" stop="20270104010300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104010300 +0200" stop="20270104020800 +0200" channel="vnt">
+    <title lang="bg">Алтернативата</title>
+    <desc lang="bg">Политически анализи, търсещи алтернативни гледни точки към...</desc>
+    <url>https://tvprograma.eu/shows/alternativata/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104020800 +0200" stop="20270104021100 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104021100 +0200" stop="20270104032800 +0200" channel="vnt">
+    <title lang="bg">Контракоментар с Асен Генов</title>
+    <desc lang="bg">Безкомпромисен поглед върху политическите и социални събития....</desc>
+    <url>https://tvprograma.eu/shows/kontrakomentar-s-asen-genov/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104032800 +0200" stop="20270104033100 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104033100 +0200" stop="20270104034500 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104034500 +0200" stop="20270104040000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104040000 +0200" stop="20270104040300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104040300 +0200" stop="20270104053600 +0200" channel="vnt">
+    <title lang="bg">Фронтова линия</title>
+    <desc lang="bg">Offnews</desc>
+    <url>https://tvprograma.eu/shows/frontova-liniya/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104053600 +0200" stop="20270104053900 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104053900 +0200" stop="20270104055300 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104055300 +0200" stop="20270104060000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104060000 +0200" stop="20270104060300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104060300 +0200" stop="20270104061700 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104061700 +0200" stop="20270104064500 +0200" channel="vnt">
+    <title lang="bg">Отвъд фасадите</title>
+    <url>https://tvprograma.eu/shows/otvad-fasadite/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104064500 +0200" stop="20270104065100 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104065100 +0200" stop="20270104070000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104070000 +0200" stop="20270104070300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104070300 +0200" stop="20270104071800 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104071800 +0200" stop="20270104072200 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104072200 +0200" stop="20270104072800 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104072800 +0200" stop="20270104080000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104080000 +0200" stop="20270104080300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104080300 +0200" stop="20270104080800 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104080800 +0200" stop="20270104081600 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104081600 +0200" stop="20270104082200 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104082200 +0200" stop="20270104083300 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104083300 +0200" stop="20270104090000 +0200" channel="vnt">
+    <title lang="bg">Път към съвършенството</title>
+    <url>https://tvprograma.eu/shows/pat-kam-savarshenstvoto/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104090000 +0200" stop="20270104090300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104090300 +0200" stop="20270104090800 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104090800 +0200" stop="20270104093400 +0200" channel="vnt">
+    <title lang="bg">Абордаж</title>
+    <url>https://tvprograma.eu/shows/abordazh/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104093400 +0200" stop="20270104094000 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104094000 +0200" stop="20270104100000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104100000 +0200" stop="20270104100300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104100300 +0200" stop="20270104110800 +0200" channel="vnt">
+    <title lang="bg">Алтернативата</title>
+    <desc lang="bg">Политически анализи, търсещи алтернативни гледни точки към...</desc>
+    <url>https://tvprograma.eu/shows/alternativata/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104110800 +0200" stop="20270104111100 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104111100 +0200" stop="20270104111600 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104111600 +0200" stop="20270104112400 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104112400 +0200" stop="20270104113000 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104113000 +0200" stop="20270104115400 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104115400 +0200" stop="20270104120000 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104120000 +0200" stop="20270104120300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104120300 +0200" stop="20270104120800 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104120800 +0200" stop="20270104123400 +0200" channel="vnt">
+    <title lang="bg">Успешното дете</title>
+    <url>https://tvprograma.eu/shows/uspeshnoto-dete/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104123400 +0200" stop="20270104124000 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104124000 +0200" stop="20270104130000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104130000 +0200" stop="20270104130300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104130300 +0200" stop="20270104131200 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104131200 +0200" stop="20270104134000 +0200" channel="vnt">
+    <title lang="bg">Път към съвършенството</title>
+    <url>https://tvprograma.eu/shows/pat-kam-savarshenstvoto/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104134000 +0200" stop="20270104134600 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104134600 +0200" stop="20270104140000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104140000 +0200" stop="20270104140300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104140300 +0200" stop="20270104141300 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104141300 +0200" stop="20270104141900 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104141900 +0200" stop="20270104142500 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104142500 +0200" stop="20270104150000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104150000 +0200" stop="20270104150300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104150300 +0200" stop="20270104151200 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104151200 +0200" stop="20270104154000 +0200" channel="vnt">
+    <title lang="bg">За забавно развиващи се</title>
+    <url>https://tvprograma.eu/shows/za-zabavno-razvivashti-se/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104154000 +0200" stop="20270104154600 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104154600 +0200" stop="20270104160000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104160000 +0200" stop="20270104160300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104160300 +0200" stop="20270104170200 +0200" channel="vnt">
+    <title lang="bg">Свръхчовекът с Георги Ненов</title>
+    <desc lang="bg">Вдъхновяващи истории на успели българи и разговори с...</desc>
+    <url>https://tvprograma.eu/shows/svrahchovekat-s-georgi-nenov/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104170200 +0200" stop="20270104170500 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104170500 +0200" stop="20270104171400 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104171400 +0200" stop="20270104174200 +0200" channel="vnt">
+    <title lang="bg">Път към съвършенството</title>
+    <url>https://tvprograma.eu/shows/pat-kam-savarshenstvoto/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104174200 +0200" stop="20270104174800 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104174800 +0200" stop="20270104180000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104180000 +0200" stop="20270104180300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104180300 +0200" stop="20270104190600 +0200" channel="vnt">
+    <title lang="bg">Алтернативата</title>
+    <desc lang="bg">На живо. Политически анализи, търсещи алтернативни гледни точки към...</desc>
+    <url>https://tvprograma.eu/shows/alternativata/</url>
+  </programme>
+  <programme start="20270104190600 +0200" stop="20270104191000 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104191000 +0200" stop="20270104200700 +0200" channel="vnt">
+    <title lang="bg">Студио Actualno</title>
+    <desc lang="bg">Дискусионно студио по новините от деня с гости и експертни...</desc>
+    <url>https://tvprograma.eu/shows/studio-actualno/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104200700 +0200" stop="20270104201100 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104201100 +0200" stop="20270104202600 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104202600 +0200" stop="20270104205000 +0200" channel="vnt">
+    <title lang="bg">Път към съвършенството</title>
+    <url>https://tvprograma.eu/shows/pat-kam-savarshenstvoto/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104205000 +0200" stop="20270104205600 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104205600 +0200" stop="20270104210000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104210000 +0200" stop="20270104210400 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104210400 +0200" stop="20270104222100 +0200" channel="vnt">
+    <title lang="bg">Контракоментар с Асен Генов</title>
+    <desc lang="bg">Безкомпромисен поглед върху политическите и социални събития....</desc>
+    <url>https://tvprograma.eu/shows/kontrakomentar-s-asen-genov/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104222100 +0200" stop="20270104222400 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104222400 +0200" stop="20270104224000 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104224000 +0200" stop="20270104224600 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270104224600 +0200" stop="20270104230000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270104230000 +0200" stop="20270104230300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270104230300 +0200" stop="20270105000000 +0200" channel="vnt">
+    <title lang="bg">Историята със Стефан Дечев</title>
+    <url>https://tvprograma.eu/shows/istoriyata-sas-stefan-dechev/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105000000 +0200" stop="20270105000300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105000300 +0200" stop="20270105001800 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105001800 +0200" stop="20270105004400 +0200" channel="vnt">
+    <title lang="bg">Абордаж</title>
+    <url>https://tvprograma.eu/shows/abordazh/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105004400 +0200" stop="20270105005000 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105005000 +0200" stop="20270105010000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105010000 +0200" stop="20270105010300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105010300 +0200" stop="20270105020600 +0200" channel="vnt">
+    <title lang="bg">Алтернативата</title>
+    <desc lang="bg">Политически анализи, търсещи алтернативни гледни точки към...</desc>
+    <url>https://tvprograma.eu/shows/alternativata/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105020600 +0200" stop="20270105020800 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105020800 +0200" stop="20270105032600 +0200" channel="vnt">
+    <title lang="bg">Контракоментар с Асен Генов</title>
+    <desc lang="bg">Безкомпромисен поглед върху политическите и социални събития....</desc>
+    <url>https://tvprograma.eu/shows/kontrakomentar-s-asen-genov/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105032600 +0200" stop="20270105032800 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105032800 +0200" stop="20270105034400 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105034400 +0200" stop="20270105035000 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105035000 +0200" stop="20270105040000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105040000 +0200" stop="20270105040300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105040300 +0200" stop="20270105053600 +0200" channel="vnt">
+    <title lang="bg">Фронтова линия</title>
+    <desc lang="bg">Offnews</desc>
+    <url>https://tvprograma.eu/shows/frontova-liniya/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105053600 +0200" stop="20270105053900 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105053900 +0200" stop="20270105055400 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105055400 +0200" stop="20270105060000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105060000 +0200" stop="20270105060300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105060300 +0200" stop="20270105061800 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105061800 +0200" stop="20270105064500 +0200" channel="vnt">
+    <title lang="bg">Отвъд фасадите</title>
+    <url>https://tvprograma.eu/shows/otvad-fasadite/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105064500 +0200" stop="20270105065100 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105065100 +0200" stop="20270105070000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105070000 +0200" stop="20270105070300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105070300 +0200" stop="20270105071800 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105071800 +0200" stop="20270105072700 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105072700 +0200" stop="20270105073400 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105073400 +0200" stop="20270105075400 +0200" channel="vnt">
+    <title lang="bg">Успешното дете</title>
+    <url>https://tvprograma.eu/shows/uspeshnoto-dete/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105075400 +0200" stop="20270105080000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105080000 +0200" stop="20270105080300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105080300 +0200" stop="20270105080800 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105080800 +0200" stop="20270105082100 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105082100 +0200" stop="20270105090000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105090000 +0200" stop="20270105090300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105090300 +0200" stop="20270105090800 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105090800 +0200" stop="20270105093700 +0200" channel="vnt">
+    <title lang="bg">Абордаж</title>
+    <url>https://tvprograma.eu/shows/abordazh/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105093700 +0200" stop="20270105094300 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105094300 +0200" stop="20270105100000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105100000 +0200" stop="20270105100300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105100300 +0200" stop="20270105110600 +0200" channel="vnt">
+    <title lang="bg">Алтернативата</title>
+    <desc lang="bg">Политически анализи, търсещи алтернативни гледни точки към...</desc>
+    <url>https://tvprograma.eu/shows/alternativata/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105110600 +0200" stop="20270105110800 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105110800 +0200" stop="20270105111400 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105111400 +0200" stop="20270105114900 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105114900 +0200" stop="20270105115600 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105115600 +0200" stop="20270105120000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105120000 +0200" stop="20270105120300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105120300 +0200" stop="20270105120800 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105120800 +0200" stop="20270105123100 +0200" channel="vnt">
+    <title lang="bg">Успешното дете</title>
+    <url>https://tvprograma.eu/shows/uspeshnoto-dete/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105123100 +0200" stop="20270105123700 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105123700 +0200" stop="20270105130000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105130000 +0200" stop="20270105130300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105130300 +0200" stop="20270105131300 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105131300 +0200" stop="20270105133900 +0200" channel="vnt">
+    <title lang="bg">Път към съвършенството</title>
+    <url>https://tvprograma.eu/shows/pat-kam-savarshenstvoto/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105133900 +0200" stop="20270105140000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105140000 +0200" stop="20270105140300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105140300 +0200" stop="20270105141300 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105141300 +0200" stop="20270105144100 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105144100 +0200" stop="20270105144700 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105144700 +0200" stop="20270105150000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105150000 +0200" stop="20270105150300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105150300 +0200" stop="20270105151200 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105151200 +0200" stop="20270105154000 +0200" channel="vnt">
+    <title lang="bg">За забавно развиващи се</title>
+    <url>https://tvprograma.eu/shows/za-zabavno-razvivashti-se/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105154000 +0200" stop="20270105154600 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105154600 +0200" stop="20270105160000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105160000 +0200" stop="20270105160300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105160300 +0200" stop="20270105165300 +0200" channel="vnt">
+    <title lang="bg">Свръхчовекът с Георги Ненов</title>
+    <desc lang="bg">Вдъхновяващи истории на успели българи и разговори с...</desc>
+    <url>https://tvprograma.eu/shows/svrahchovekat-s-georgi-nenov/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105165300 +0200" stop="20270105170000 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105170000 +0200" stop="20270105170300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105170300 +0200" stop="20270105171300 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105171300 +0200" stop="20270105173900 +0200" channel="vnt">
+    <title lang="bg">Път към съвършенството</title>
+    <url>https://tvprograma.eu/shows/pat-kam-savarshenstvoto/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105173900 +0200" stop="20270105174500 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105174500 +0200" stop="20270105180000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105180000 +0200" stop="20270105180200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105180200 +0200" stop="20270105190500 +0200" channel="vnt">
+    <title lang="bg">Алтернативата</title>
+    <desc lang="bg">Политически анализи, търсещи алтернативни гледни точки към...</desc>
+    <url>https://tvprograma.eu/shows/alternativata/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105190500 +0200" stop="20270105190700 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105190700 +0200" stop="20270105200800 +0200" channel="vnt">
+    <title lang="bg">Студио Actualno</title>
+    <desc lang="bg">Дискусионно студио по новините от деня с гости и експертни...</desc>
+    <url>https://tvprograma.eu/shows/studio-actualno/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105200800 +0200" stop="20270105201000 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105201000 +0200" stop="20270105202500 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105202500 +0200" stop="20270105205200 +0200" channel="vnt">
+    <title lang="bg">Път към съвършенството</title>
+    <url>https://tvprograma.eu/shows/pat-kam-savarshenstvoto/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105205200 +0200" stop="20270105205800 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105205800 +0200" stop="20270105210000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105210000 +0200" stop="20270105210200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105210200 +0200" stop="20270105222000 +0200" channel="vnt">
+    <title lang="bg">Контракоментар с Асен Генов</title>
+    <desc lang="bg">Безкомпромисен поглед върху политическите и социални събития....</desc>
+    <url>https://tvprograma.eu/shows/kontrakomentar-s-asen-genov/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105222000 +0200" stop="20270105222300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105222300 +0200" stop="20270105223900 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105223900 +0200" stop="20270105224500 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270105224500 +0200" stop="20270105230000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270105230000 +0200" stop="20270105230300 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270105230300 +0200" stop="20270106000000 +0200" channel="vnt">
+    <title lang="bg">Историята със Стефан Дечев</title>
+    <url>https://tvprograma.eu/shows/istoriyata-sas-stefan-dechev/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106000000 +0200" stop="20270106001000 +0200" channel="vnt">
+    <title lang="bg">Историята със Стефан Дечев</title>
+    <url>https://tvprograma.eu/shows/istoriyata-sas-stefan-dechev/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106001000 +0200" stop="20270106001100 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106001100 +0200" stop="20270106002700 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106002700 +0200" stop="20270106005300 +0200" channel="vnt">
+    <title lang="bg">Абордаж</title>
+    <url>https://tvprograma.eu/shows/abordazh/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106005300 +0200" stop="20270106010000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106010000 +0200" stop="20270106010200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106010200 +0200" stop="20270106020800 +0200" channel="vnt">
+    <title lang="bg">Алтернативата</title>
+    <desc lang="bg">Политически анализи, търсещи алтернативни гледни точки към...</desc>
+    <url>https://tvprograma.eu/shows/alternativata/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106020800 +0200" stop="20270106020900 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106020900 +0200" stop="20270106033000 +0200" channel="vnt">
+    <title lang="bg">Контракоментар с Асен Генов</title>
+    <desc lang="bg">Безкомпромисен поглед върху политическите и социални събития....</desc>
+    <url>https://tvprograma.eu/shows/kontrakomentar-s-asen-genov/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106033000 +0200" stop="20270106033100 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106033100 +0200" stop="20270106034800 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106034800 +0200" stop="20270106040000 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106040000 +0200" stop="20270106040100 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106040100 +0200" stop="20270106053700 +0200" channel="vnt">
+    <title lang="bg">Фронтова линия</title>
+    <desc lang="bg">Offnews</desc>
+    <url>https://tvprograma.eu/shows/frontova-liniya/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106053700 +0200" stop="20270106053800 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106053800 +0200" stop="20270106055400 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106055400 +0200" stop="20270106060000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106060000 +0200" stop="20270106060200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106060200 +0200" stop="20270106061700 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106061700 +0200" stop="20270106064800 +0200" channel="vnt">
+    <title lang="bg">Отвъд фасадите</title>
+    <url>https://tvprograma.eu/shows/otvad-fasadite/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106064800 +0200" stop="20270106070000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106070000 +0200" stop="20270106070200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106070200 +0200" stop="20270106071700 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106071700 +0200" stop="20270106072300 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106072300 +0200" stop="20270106073500 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106073500 +0200" stop="20270106080000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106080000 +0200" stop="20270106080200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106080200 +0200" stop="20270106080700 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106080700 +0200" stop="20270106081200 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106081200 +0200" stop="20270106082400 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106082400 +0200" stop="20270106083300 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106083300 +0200" stop="20270106090000 +0200" channel="vnt">
+    <title lang="bg">Път към съвършенството</title>
+    <url>https://tvprograma.eu/shows/pat-kam-savarshenstvoto/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106090000 +0200" stop="20270106090200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106090200 +0200" stop="20270106090700 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106090700 +0200" stop="20270106093500 +0200" channel="vnt">
+    <title lang="bg">Абордаж</title>
+    <url>https://tvprograma.eu/shows/abordazh/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106093500 +0200" stop="20270106094700 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106094700 +0200" stop="20270106100000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106100000 +0200" stop="20270106100100 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106100100 +0200" stop="20270106110700 +0200" channel="vnt">
+    <title lang="bg">Алтернативата</title>
+    <desc lang="bg">Политически анализи, търсещи алтернативни гледни точки към...</desc>
+    <url>https://tvprograma.eu/shows/alternativata/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106110700 +0200" stop="20270106110900 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106110900 +0200" stop="20270106111400 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106111400 +0200" stop="20270106113400 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106113400 +0200" stop="20270106114600 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106114600 +0200" stop="20270106120000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106120000 +0200" stop="20270106120200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106120200 +0200" stop="20270106120700 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106120700 +0200" stop="20270106123700 +0200" channel="vnt">
+    <title lang="bg">Успешното дете</title>
+    <url>https://tvprograma.eu/shows/uspeshnoto-dete/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106123700 +0200" stop="20270106124300 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106124300 +0200" stop="20270106130000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106130000 +0200" stop="20270106130200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106130200 +0200" stop="20270106131100 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106131100 +0200" stop="20270106133900 +0200" channel="vnt">
+    <title lang="bg">Път към съвършенството</title>
+    <url>https://tvprograma.eu/shows/pat-kam-savarshenstvoto/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106133900 +0200" stop="20270106134500 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106134500 +0200" stop="20270106140000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106140000 +0200" stop="20270106140200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106140200 +0200" stop="20270106141200 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106141200 +0200" stop="20270106151300 +0200" channel="vnt">
+    <title lang="bg">Упражнения за когнитивно развитие</title>
+    <url>https://tvprograma.eu/shows/uprazhneniya-za-kognitivno-razvitie/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106151300 +0200" stop="20270106151400 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106151400 +0200" stop="20270106152400 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106152400 +0200" stop="20270106155100 +0200" channel="vnt">
+    <title lang="bg">За забавно развиващи се</title>
+    <url>https://tvprograma.eu/shows/za-zabavno-razvivashti-se/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106155100 +0200" stop="20270106155700 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106155700 +0200" stop="20270106160000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106160000 +0200" stop="20270106160200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106160200 +0200" stop="20270106165100 +0200" channel="vnt">
+    <title lang="bg">Свръхчовекът с Георги Ненов</title>
+    <desc lang="bg">Вдъхновяващи истории на успели българи и разговори с...</desc>
+    <url>https://tvprograma.eu/shows/svrahchovekat-s-georgi-nenov/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106165100 +0200" stop="20270106165700 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106165700 +0200" stop="20270106170000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106170000 +0200" stop="20270106170200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106170200 +0200" stop="20270106171100 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106171100 +0200" stop="20270106173700 +0200" channel="vnt">
+    <title lang="bg">Път към съвършенството</title>
+    <url>https://tvprograma.eu/shows/pat-kam-savarshenstvoto/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106173700 +0200" stop="20270106174300 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106174300 +0200" stop="20270106180000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106180000 +0200" stop="20270106180200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106180200 +0200" stop="20270106190600 +0200" channel="vnt">
+    <title lang="bg">Алтернативата</title>
+    <desc lang="bg">На живо. Политически анализи, търсещи алтернативни гледни точки към...</desc>
+    <url>https://tvprograma.eu/shows/alternativata/</url>
+  </programme>
+  <programme start="20270106190600 +0200" stop="20270106190800 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106190800 +0200" stop="20270106193300 +0200" channel="vnt">
+    <title lang="bg">Студио Actualno</title>
+    <desc lang="bg">Дискусионно студио по новините от деня с гости и експертни...</desc>
+    <url>https://tvprograma.eu/shows/studio-actualno/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106193300 +0200" stop="20270106193900 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106193900 +0200" stop="20270106200000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106200000 +0200" stop="20270106200200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106200200 +0200" stop="20270106201700 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106201700 +0200" stop="20270106204400 +0200" channel="vnt">
+    <title lang="bg">Път към съвършенството</title>
+    <url>https://tvprograma.eu/shows/pat-kam-savarshenstvoto/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106204400 +0200" stop="20270106205000 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106205000 +0200" stop="20270106210000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106210000 +0200" stop="20270106210200 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106210200 +0200" stop="20270106222300 +0200" channel="vnt">
+    <title lang="bg">Контракоментар с Асен Генов</title>
+    <desc lang="bg">Безкомпромисен поглед върху политическите и социални събития....</desc>
+    <url>https://tvprograma.eu/shows/kontrakomentar-s-asen-genov/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106222300 +0200" stop="20270106222500 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106222500 +0200" stop="20270106224100 +0200" channel="vnt">
+    <title lang="bg">Новини</title>
+    <url>https://tvprograma.eu/shows/novini/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106224100 +0200" stop="20270106224700 +0200" channel="vnt">
+    <title lang="bg">Времето</title>
+    <url>https://tvprograma.eu/shows/vremeto/</url>
+    <premiere/>
+  </programme>
+  <programme start="20270106224700 +0200" stop="20270106230000 +0200" channel="vnt">
+    <title lang="bg">Информационно-развлекателен блок</title>
+    <url>https://tvprograma.eu/shows/informatsionno-razvlekatelen-blok/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106230000 +0200" stop="20270106230100 +0200" channel="vnt">
+    <title lang="bg">Реклама</title>
+    <url>https://tvprograma.eu/shows/reklama/</url>
+  </programme>
+  <programme start="20270106230100 +0200" channel="vnt">
+    <title lang="bg">Историята със Стефан Дечев</title>
+    <url>https://tvprograma.eu/shows/istoriyata-sas-stefan-dechev/</url>
+    <previously-shown/>
   </programme>
   <programme start="20261230000000 +0200" stop="20261230060000 +0200" channel="wness-tv">
     <title lang="bg">Програмна пауза</title>
