@@ -6608,6 +6608,15 @@
     <title lang="bg">Господин Боунс 2</title>
     <sub-title lang="bg">Комедия, Южна Африка</sub-title>
     <desc lang="bg">Умиращият Кунджи Баланадин подарява скъпоценен камък на Хекуле, краля на Кувукиленд. Камъкът е прокълнат и духът на пакостливия Кунджи обсебва Хекуле. Кралският знахар господин Боунс трябва да изцели краля си и да се избави от прокълнатия камък, като го върне там, откъдето идва – в индийско рибарско селище.</desc>
+    <credits>
+      <director>Gray Hofmeyr</director>
+      <actor role="Mr. Bones">Leon Schuster</actor>
+      <actor role="Reshmi / Meneshri">Leeanda Reddy</actor>
+      <actor role="Hekule">Tongayi Chirisa</actor>
+      <actor role="Kunji Balanadin">Kaseran Pillay</actor>
+      <actor role="Kerrit">Meren Reddy</actor>
+      <actor role="Eyepatch">Keith Gengadoo</actor>
+    </credits>
     <date>2008</date>
     <category lang="bg">Комедия</category>
     <length units="minutes">101</length>
