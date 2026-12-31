@@ -107129,16 +107129,10 @@
     <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско, вечерно токшоу....</desc>
     <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
   </programme>
-  <programme start="20261231230000 +0200" stop="20261231235000 +0200" channel="tivi.205">
+  <programme start="20261231230000 +0200" stop="20270101004500 +0200" channel="tivi.205">
     <title lang="bg">Шоуто на сценаристите</title>
     <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се излъчва от...</desc>
     <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
-  </programme>
-  <programme start="20261231235000 +0200" stop="20270101004500 +0200" channel="tivi.205">
-    <title lang="bg">Студио Хъ</title>
-    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
-    <url>https://tvprograma.eu/shows/studio-ha/</url>
-    <previously-shown />
   </programme>
   <programme start="20270101004500 +0200" stop="20270101014000 +0200" channel="tivi.205">
     <title lang="bg">Крум Савов Live</title>
@@ -107808,7 +107802,144 @@
     <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско, вечерно токшоу....</desc>
     <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
   </programme>
-  <programme start="20270105230000 +0200" channel="tivi.205">
+  <programme start="20270105230000 +0200" stop="20270105235000 +0200" channel="tivi.205">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се излъчва от...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
+  </programme>
+  <programme start="20270105235000 +0200" stop="20270106004500 +0200" channel="tivi.205">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106004500 +0200" stop="20270106014000 +0200" channel="tivi.205">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106014000 +0200" stop="20270106023500 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106023500 +0200" stop="20270106033000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерта на Ку-Ку Бенд</title>
+    <desc lang="bg">"Вечерта на Ку-Ку Бенд" е авторско музикално предаване....</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-ku-ku-bend/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106033000 +0200" stop="20270106043000 +0200" channel="tivi.205">
+    <title lang="bg">4</title>
+    <desc lang="bg">"4+" е седмично телевизионно предаване, което се излъчва...</desc>
+    <url>https://tvprograma.eu/shows/4/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106043000 +0200" stop="20270106052000 +0200" channel="tivi.205">
+    <title lang="bg">Tonight with Шкумбата</title>
+    <desc lang="bg">"Tonight with Шкумбата" е седмично хумористично предаване с...</desc>
+    <url>https://tvprograma.eu/shows/tonight-with-shkumbata/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106052000 +0200" stop="20270106071000 +0200" channel="tivi.205">
+    <title lang="bg">Музика</title>
+    <desc lang="bg">Музикална програма</desc>
+    <url>https://tvprograma.eu/shows/muzika/</url>
+  </programme>
+  <programme start="20270106071000 +0200" stop="20270106080500 +0200" channel="tivi.205">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106080500 +0200" stop="20270106090000 +0200" channel="tivi.205">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106090000 +0200" stop="20270106100500 +0200" channel="tivi.205">
+    <title lang="bg">4</title>
+    <desc lang="bg">"4+" е седмично телевизионно предаване, което се излъчва...</desc>
+    <url>https://tvprograma.eu/shows/4/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106100500 +0200" stop="20270106110000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106110000 +0200" stop="20270106121500 +0200" channel="tivi.205">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106121500 +0200" stop="20270106130500 +0200" channel="tivi.205">
+    <title lang="bg">Да готвим с Ради</title>
+    <desc lang="bg">"Да готвим с Ради" е кулинарно предаване, което се излъчва...</desc>
+    <url>https://tvprograma.eu/shows/da-gotvim-s-radi/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106130500 +0200" stop="20270106140000 +0200" channel="tivi.205">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106140000 +0200" stop="20270106150000 +0200" channel="tivi.205">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106150000 +0200" stop="20270106160000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерта на Северозапада</title>
+    <desc lang="bg">"Вечерта на Северозапада" е авторско забавно телевизионно...</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-severozapada/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106160000 +0200" stop="20270106170000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106170000 +0200" stop="20270106183000 +0200" channel="tivi.205">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
+    <previously-shown />
+  </programme>
+  <programme start="20270106183000 +0200" stop="20270106190000 +0200" channel="tivi.205">
+    <title lang="bg">Да готвим с Ради</title>
+    <desc lang="bg">"Да готвим с Ради" е кулинарно предаване, което се излъчва всеки делничен...</desc>
+    <url>https://tvprograma.eu/shows/da-gotvim-s-radi/</url>
+  </programme>
+  <programme start="20270106190000 +0200" stop="20270106200000 +0200" channel="tivi.205">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ журналиста...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+  </programme>
+  <programme start="20270106200000 +0200" stop="20270106210000 +0200" channel="tivi.205">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което представя на...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+  </programme>
+  <programme start="20270106210000 +0200" stop="20270106220000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерта на Ку-Ку Бенд</title>
+    <desc lang="bg">"Вечерта на Ку-Ку Бенд" е авторско музикално предаване. Излъчва се в...</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-ku-ku-bend/</url>
+  </programme>
+  <programme start="20270106220000 +0200" stop="20270106230000 +0200" channel="tivi.205">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско, вечерно токшоу....</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+  </programme>
+  <programme start="20270106230000 +0200" channel="tivi.205">
     <title lang="bg">Шоуто на сценаристите</title>
     <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се излъчва от...</desc>
     <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
@@ -121806,6 +121937,8 @@
     <icon src="https://tvprograma.eu/poster/zavinagi" />
     <url>https://tvprograma.eu/shows/zavinagi/</url>
     <country lang="bg">Турция</country>
+    <episode-num system="xmltv_ns">0..</episode-num>
+    <episode-num system="onscreen">S01</episode-num>
     <star-rating system="IMDb">
       <value>7.1/10</value>
     </star-rating>
@@ -122045,6 +122178,8 @@
     <icon src="https://tvprograma.eu/poster/zavinagi" />
     <url>https://tvprograma.eu/shows/zavinagi/</url>
     <country lang="bg">Турция</country>
+    <episode-num system="xmltv_ns">0..</episode-num>
+    <episode-num system="onscreen">S01</episode-num>
     <previously-shown />
     <star-rating system="IMDb">
       <value>7.1/10</value>
@@ -122280,6 +122415,8 @@
     <icon src="https://tvprograma.eu/poster/zavinagi" />
     <url>https://tvprograma.eu/shows/zavinagi/</url>
     <country lang="bg">Турция</country>
+    <episode-num system="xmltv_ns">0..</episode-num>
+    <episode-num system="onscreen">S01</episode-num>
     <star-rating system="IMDb">
       <value>7.1/10</value>
     </star-rating>
@@ -122519,6 +122656,8 @@
     <icon src="https://tvprograma.eu/poster/zavinagi" />
     <url>https://tvprograma.eu/shows/zavinagi/</url>
     <country lang="bg">Турция</country>
+    <episode-num system="xmltv_ns">0..</episode-num>
+    <episode-num system="onscreen">S01</episode-num>
     <previously-shown />
     <star-rating system="IMDb">
       <value>7.1/10</value>
@@ -122885,8 +123024,9 @@
   </programme>
   <programme start="20270103140000 +0200" stop="20270103160000 +0200" channel="tivi.622">
     <title lang="bg">Розамунде Пилхер: Щипка късмет</title>
-    <desc lang="bg">Коминочистачката Клеър Ридли се смята за талисман за...</desc>
+    <desc lang="bg">Коминочистачката Клеър Ридли се смята за...</desc>
     <date>2026</date>
+    <category lang="bg">Романтика</category>
     <url>https://tvprograma.eu/shows/rozamunde-pilher-shtipka-kasmet/</url>
     <premiere />
   </programme>
@@ -122956,8 +123096,9 @@
   </programme>
   <programme start="20270103220000 +0200" stop="20270104000000 +0200" channel="tivi.622">
     <title lang="bg">Розамунде Пилхер: Щипка късмет</title>
-    <desc lang="bg">Коминочистачката Клеър Ридли се смята за талисман за...</desc>
+    <desc lang="bg">Коминочистачката Клеър Ридли се смята за...</desc>
     <date>2026</date>
+    <category lang="bg">Романтика</category>
     <url>https://tvprograma.eu/shows/rozamunde-pilher-shtipka-kasmet/</url>
     <previously-shown />
   </programme>

@@ -4240,16 +4240,10 @@
     <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско, вечерно токшоу....</desc>
     <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
   </programme>
-  <programme start="20261231230000 +0200" stop="20261231235000 +0200" channel="7-8-tv">
+  <programme start="20261231230000 +0200" stop="20270101004500 +0200" channel="7-8-tv">
     <title lang="bg">Шоуто на сценаристите</title>
     <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се излъчва от...</desc>
     <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
-  </programme>
-  <programme start="20261231235000 +0200" stop="20270101004500 +0200" channel="7-8-tv">
-    <title lang="bg">Студио Хъ</title>
-    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
-    <url>https://tvprograma.eu/shows/studio-ha/</url>
-    <previously-shown/>
   </programme>
   <programme start="20270101004500 +0200" stop="20270101014000 +0200" channel="7-8-tv">
     <title lang="bg">Крум Савов Live</title>
@@ -4919,7 +4913,144 @@
     <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско, вечерно токшоу....</desc>
     <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
   </programme>
-  <programme start="20270105230000 +0200" channel="7-8-tv">
+  <programme start="20270105230000 +0200" stop="20270105235000 +0200" channel="7-8-tv">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се излъчва от...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
+  </programme>
+  <programme start="20270105235000 +0200" stop="20270106004500 +0200" channel="7-8-tv">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106004500 +0200" stop="20270106014000 +0200" channel="7-8-tv">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106014000 +0200" stop="20270106023500 +0200" channel="7-8-tv">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106023500 +0200" stop="20270106033000 +0200" channel="7-8-tv">
+    <title lang="bg">Вечерта на Ку-Ку Бенд</title>
+    <desc lang="bg">"Вечерта на Ку-Ку Бенд" е авторско музикално предаване....</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-ku-ku-bend/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106033000 +0200" stop="20270106043000 +0200" channel="7-8-tv">
+    <title lang="bg">4</title>
+    <desc lang="bg">"4+" е седмично телевизионно предаване, което се излъчва...</desc>
+    <url>https://tvprograma.eu/shows/4/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106043000 +0200" stop="20270106052000 +0200" channel="7-8-tv">
+    <title lang="bg">Tonight with Шкумбата</title>
+    <desc lang="bg">"Tonight with Шкумбата" е седмично хумористично предаване с...</desc>
+    <url>https://tvprograma.eu/shows/tonight-with-shkumbata/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106052000 +0200" stop="20270106071000 +0200" channel="7-8-tv">
+    <title lang="bg">Музика</title>
+    <desc lang="bg">Музикална програма</desc>
+    <url>https://tvprograma.eu/shows/muzika/</url>
+  </programme>
+  <programme start="20270106071000 +0200" stop="20270106080500 +0200" channel="7-8-tv">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106080500 +0200" stop="20270106090000 +0200" channel="7-8-tv">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106090000 +0200" stop="20270106100500 +0200" channel="7-8-tv">
+    <title lang="bg">4</title>
+    <desc lang="bg">"4+" е седмично телевизионно предаване, което се излъчва...</desc>
+    <url>https://tvprograma.eu/shows/4/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106100500 +0200" stop="20270106110000 +0200" channel="7-8-tv">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106110000 +0200" stop="20270106121500 +0200" channel="7-8-tv">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106121500 +0200" stop="20270106130500 +0200" channel="7-8-tv">
+    <title lang="bg">Да готвим с Ради</title>
+    <desc lang="bg">"Да готвим с Ради" е кулинарно предаване, което се излъчва...</desc>
+    <url>https://tvprograma.eu/shows/da-gotvim-s-radi/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106130500 +0200" stop="20270106140000 +0200" channel="7-8-tv">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106140000 +0200" stop="20270106150000 +0200" channel="7-8-tv">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106150000 +0200" stop="20270106160000 +0200" channel="7-8-tv">
+    <title lang="bg">Вечерта на Северозапада</title>
+    <desc lang="bg">"Вечерта на Северозапада" е авторско забавно телевизионно...</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-severozapada/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106160000 +0200" stop="20270106170000 +0200" channel="7-8-tv">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско,...</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106170000 +0200" stop="20270106183000 +0200" channel="7-8-tv">
+    <title lang="bg">Шоуто на сценаристите</title>
+    <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се...</desc>
+    <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
+    <previously-shown/>
+  </programme>
+  <programme start="20270106183000 +0200" stop="20270106190000 +0200" channel="7-8-tv">
+    <title lang="bg">Да готвим с Ради</title>
+    <desc lang="bg">"Да готвим с Ради" е кулинарно предаване, което се излъчва всеки делничен...</desc>
+    <url>https://tvprograma.eu/shows/da-gotvim-s-radi/</url>
+  </programme>
+  <programme start="20270106190000 +0200" stop="20270106200000 +0200" channel="7-8-tv">
+    <title lang="bg">Крум Савов Live</title>
+    <desc lang="bg">"Крум Савов Live" e ежедневно коментарно предаване с водещ журналиста...</desc>
+    <url>https://tvprograma.eu/shows/krum-savov-live/</url>
+  </programme>
+  <programme start="20270106200000 +0200" stop="20270106210000 +0200" channel="7-8-tv">
+    <title lang="bg">Студио Хъ</title>
+    <desc lang="bg">"Студио Хъ" е авторско публицистично предаване, което представя на...</desc>
+    <url>https://tvprograma.eu/shows/studio-ha/</url>
+  </programme>
+  <programme start="20270106210000 +0200" stop="20270106220000 +0200" channel="7-8-tv">
+    <title lang="bg">Вечерта на Ку-Ку Бенд</title>
+    <desc lang="bg">"Вечерта на Ку-Ку Бенд" е авторско музикално предаване. Излъчва се в...</desc>
+    <url>https://tvprograma.eu/shows/vecherta-na-ku-ku-bend/</url>
+  </programme>
+  <programme start="20270106220000 +0200" stop="20270106230000 +0200" channel="7-8-tv">
+    <title lang="bg">Вечерното шоу на Слави Трифонов</title>
+    <desc lang="bg">"Вечерното шоу на Слави Трифонов" е ежедневно, авторско, вечерно токшоу....</desc>
+    <url>https://tvprograma.eu/shows/vechernoto-shou-na-slavi-trifonov/</url>
+  </programme>
+  <programme start="20270106230000 +0200" channel="7-8-tv">
     <title lang="bg">Шоуто на сценаристите</title>
     <desc lang="bg">"Шоуто на сценаристите" е ежедневно предаване, което се излъчва от...</desc>
     <url>https://tvprograma.eu/shows/shouto-na-stsenaristite/</url>
@@ -6349,7 +6480,7 @@
     <star-rating system="IMDb"><value>4.2/10</value></star-rating>
     <star-rating system="TMDB"><value>4.7/10</value></star-rating>
   </programme>
-  <programme start="20270103003000 +0200" channel="amc">
+  <programme start="20270103003000 +0200" stop="20270103022500 +0200" channel="amc">
     <title lang="bg">Шпиони</title>
     <desc lang="bg">Сюзън Купър е скромна, прикована към бюрото си служителка в ЦРУ, която работи като безименен анализатор на най-опасните мисии на агенцията. Но когато нейният партньор изчезва безследно и друг топ шпионин е компрометиран, тя се явява като доброволец за агент под прикритие, който да проникне в обкръжението на смъртоносен търговец на оръжие и така да предотврати световна катастрофа.</desc>
     <credits>
@@ -6372,6 +6503,305 @@
     <episode-num system="imdb.com">title/tt3079380</episode-num>
     <star-rating system="IMDb"><value>7.0/10</value></star-rating>
     <star-rating system="TMDB"><value>6.8/10</value></star-rating>
+  </programme>
+  <programme start="20270103022500 +0200" stop="20270103035500 +0200" channel="amc">
+    <title lang="bg">Трусове</title>
+    <desc lang="bg">Точно когато Вал Маккий и Ърл Басет решават да напуснат град-гето Пърфекшън, Невада, странни подземни тътнежи осуетяват заниманието им. С помощта на добре сложен студент по сеизмология, те откриват че изоставеният им град е нападнат от гигантски човекоядни същества, които живеят под земята.</desc>
+    <credits>
+      <director>Рон Ъндърууд</director>
+      <actor role="Valentine McKee">Кевин Бейкън</actor>
+      <actor role="Earl Bassett">Fred Ward</actor>
+      <actor role="Rhonda LeBeck">Finn Carter</actor>
+      <actor role="Burt Gummer">Michael Gross</actor>
+      <actor role="Heather Gummer">Риба Макинтайър</actor>
+      <actor role="Walter Chang">Victor Wong</actor>
+    </credits>
+    <date>1990</date>
+    <category lang="bg">Ужаси</category>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Ужас</category>
+    <category lang="bg">Научна-фантастика</category>
+    <length units="minutes">92</length>
+    <icon src="https://tvprograma.eu/poster/trusove"/>
+    <url>https://tvprograma.eu/shows/trusove/</url>
+    <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt0100814</episode-num>
+    <star-rating system="IMDb"><value>7.2/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.0/10</value></star-rating>
+  </programme>
+  <programme start="20270103035500 +0200" stop="20270103051000 +0200" channel="amc">
+    <title lang="bg">Подземен свят: Пробуждане</title>
+    <desc lang="bg">Сюжетът отново разказва за борбата на Селин срещу върколаците, но този път залозите ще са много по-високи.  След като е държана в състояние на кома в продължение на 15 години, Селин се събужда и открива че има 14-годишна дъщеря, която е полу-вампир и полу-върколак.  Името на детето е Ниса и с нейна помощ Селин ще се изправи срещу компанията BioCom, която планира да създаде безпощадна армия от супер-върколаци.</desc>
+    <credits>
+      <director>Björn Stein</director>
+      <director>Måns Mårlind</director>
+      <actor role="Selene">Кейт Бекинсейл</actor>
+      <actor role="Dr. Jacob Lane">Стивън Ри</actor>
+      <actor role="Detective Sebastian">Michael Ealy</actor>
+      <actor role="David">Тео Джеймс</actor>
+      <actor role="Eve">Индиа Айсли</actor>
+      <actor role="Thomas">Чарлс Данс</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="bg">Научна фантастика</category>
+    <category lang="bg">Фентъзи</category>
+    <category lang="bg">Екшън</category>
+    <category lang="bg">Ужас</category>
+    <length units="minutes">85</length>
+    <icon src="https://tvprograma.eu/poster/podzemen-svyat-probuzhdane"/>
+    <url>https://tvprograma.eu/shows/podzemen-svyat-probuzhdane/</url>
+    <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt1496025</episode-num>
+    <star-rating system="IMDb"><value>6.3/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.3/10</value></star-rating>
+  </programme>
+  <programme start="20270103051000 +0200" stop="20270103065500 +0200" channel="amc">
+    <title lang="bg">Елизиум</title>
+    <desc lang="bg">През 2154 г. съществуват две класи: много богати, които живеят на космическа станция, създадена от хората, наречена Елизиум. Останалите са натикани в пренаселената и съсипана планета, където се опитват да се спасят от престъпността и нищетата, които раздират цялата Земя. Единственият шанс за равенство между тези два свята е Макс - обикновен човек, който отчаяно се нуждае да стигне до Елизиум. Залагайки живота си на карта, той неохотно се впуска в опасна мисия, която го изправя срещу министъра по сигурността на Елизиум - Делакорт и нейните въоръжени сили. Но ако успее, той ще спаси не само собствения си живот, но и този на милиони души по Земята.</desc>
+    <credits>
+      <director>Neill Blomkamp</director>
+      <actor role="Max">Мат Деймън</actor>
+      <actor role="Delacourt">Джоди Фостър</actor>
+      <actor role="Kruger">Sharlto Copley</actor>
+      <actor role="Julio">Диего Луна</actor>
+      <actor role="Spider">Вагнер Моура</actor>
+      <actor role="Frey">Алис Брага</actor>
+    </credits>
+    <date>2013</date>
+    <category lang="bg">Трилър</category>
+    <category lang="bg">Научна-фантастика</category>
+    <category lang="bg">Екшън</category>
+    <category lang="bg">Драма</category>
+    <length units="minutes">110</length>
+    <icon src="https://tvprograma.eu/poster/elizium"/>
+    <url>https://tvprograma.eu/shows/elizium/</url>
+    <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt1535108</episode-num>
+    <star-rating system="IMDb"><value>6.6/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103065500 +0200" stop="20270103070000 +0200" channel="amc">
+    <title lang="bg">В близък план</title>
+    <sub-title lang="bg">Кино</sub-title>
+    <desc lang="bg">Поредицата проследява интересни моменти от създаването...</desc>
+    <date>2027</date>
+    <url>https://tvprograma.eu/shows/v-blizak-plan/</url>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20270103070000 +0200" stop="20270103082000 +0200" channel="amc">
+    <title lang="bg">Черната брада</title>
+    <desc lang="bg">През 1717 г. лейтенантът от Кралския флот Робърт...</desc>
+    <date>2006</date>
+    <category lang="bg">Приключенски</category>
+    <url>https://tvprograma.eu/shows/chernata-brada/</url>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20270103082000 +0200" stop="20270103094000 +0200" channel="amc">
+    <title lang="bg">Черната брада</title>
+    <desc lang="bg">През 1717 г. лейтенантът от Кралския флот Робърт...</desc>
+    <date>2006</date>
+    <category lang="bg">Приключенски</category>
+    <url>https://tvprograma.eu/shows/chernata-brada/</url>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20270103094000 +0200" stop="20270103111500 +0200" channel="amc">
+    <title lang="bg">Господин Боунс 2</title>
+    <sub-title lang="bg">Комедия, Южна Африка</sub-title>
+    <desc lang="bg">Умиращият Кунджи Баланадин подарява скъпоценен камък на Хекуле, краля на Кувукиленд. Камъкът е прокълнат и духът на пакостливия Кунджи обсебва Хекуле. Кралският знахар господин Боунс трябва да изцели краля си и да се избави от прокълнатия камък, като го върне там, откъдето идва – в индийско рибарско селище.</desc>
+    <date>2008</date>
+    <category lang="bg">Комедия</category>
+    <length units="minutes">101</length>
+    <icon src="https://tvprograma.eu/poster/gospodin-bouns-2"/>
+    <url>https://tvprograma.eu/shows/gospodin-bouns-2/</url>
+    <episode-num system="imdb.com">title/tt0995857</episode-num>
+    <star-rating system="IMDb"><value>4.6/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.1/10</value></star-rating>
+  </programme>
+  <programme start="20270103111500 +0200" stop="20270103130000 +0200" channel="amc">
+    <title lang="bg">Мъже в черно: Глобална заплаха</title>
+    <desc lang="bg">Мъжете в черно винаги са защитавали Земята от „извънземните инвазии“ на Вселената. Екип на тайните агенти Мъже в черно (MIB), базиран в Лондон, е замесен в поредица от извънземни нападения, които ги изпращат в пътешествия по целия свят. Проблемът идва от „къртица“ в тяхната организация…</desc>
+    <credits>
+      <director>Ф. Гари Грей</director>
+      <actor role="Agent H">Крис Хемсуърт</actor>
+      <actor role="Agent M">Теса Томпсън</actor>
+      <actor role="Pawny (voice)">Kumail Nanjiani</actor>
+      <actor role="Riza">Ребека Фъргюсън</actor>
+      <actor role="Agent C">Rafe Spall</actor>
+      <actor role="Agent O">Ема Томпсън</actor>
+    </credits>
+    <date>2019</date>
+    <category lang="bg">Екшън</category>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Научна-фантастика</category>
+    <category lang="bg">Приключение</category>
+    <length units="minutes">115</length>
+    <icon src="https://tvprograma.eu/poster/mazhe-v-cherno-globalna-zaplaha"/>
+    <url>https://tvprograma.eu/shows/mazhe-v-cherno-globalna-zaplaha/</url>
+    <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt2283336</episode-num>
+    <star-rating system="IMDb"><value>5.6/10</value></star-rating>
+    <star-rating system="TMDB"><value>5.9/10</value></star-rating>
+  </programme>
+  <programme start="20270103130000 +0200" stop="20270103160000 +0200" channel="amc">
+    <title lang="bg">Горещо маце</title>
+    <desc lang="bg">Смехотворният Роб Шнайдер е бил жиголо. Бил е животно. А сега едно проклятие ще го превърне в нещо, което никога не е бил – жена! Джесика Спенсър е най-готиното и популярно момиче в гимназията. Но тя бързичко слиза на земята, когато се събужда в тялото на 30-годишен загубеняк! И осъзнава, че никак не е лесно да се харесаш, когато си момиче, на което му расте брада. Джесика трябва да намери начин да убеди приятелките си, че наистина е тя и да си върне тялото на тинейджърка.</desc>
+    <credits>
+      <director>Том Брейди</director>
+      <actor role="Jessica">Роб Шнайдер</actor>
+      <actor role="April">Ана Фарис</actor>
+      <actor role="Billy">Matthew Lawrence</actor>
+      <actor role="Jake">Eric Christian Olsen</actor>
+      <actor role="Stan">Robert Davi</actor>
+      <actor role="Carol">Melora Hardin</actor>
+    </credits>
+    <date>2002</date>
+    <category lang="bg">Научна фантастика</category>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Фентъзи</category>
+    <length units="minutes">104</length>
+    <icon src="https://tvprograma.eu/poster/goreshto-matse"/>
+    <url>https://tvprograma.eu/shows/goreshto-matse/</url>
+    <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt0302640</episode-num>
+    <star-rating system="IMDb"><value>5.6/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.4/10</value></star-rating>
+  </programme>
+  <programme start="20270103160000 +0200" stop="20270103162500 +0200" channel="amc">
+    <title lang="bg">Горещо маце</title>
+    <desc lang="bg">Смехотворният Роб Шнайдер е бил жиголо. Бил е животно. А сега едно проклятие ще го превърне в нещо, което никога не е бил – жена! Джесика Спенсър е най-готиното и популярно момиче в гимназията. Но тя бързичко слиза на земята, когато се събужда в тялото на 30-годишен загубеняк! И осъзнава, че никак не е лесно да се харесаш, когато си момиче, на което му расте брада. Джесика трябва да намери начин да убеди приятелките си, че наистина е тя и да си върне тялото на тинейджърка.</desc>
+    <credits>
+      <director>Том Брейди</director>
+      <actor role="Jessica">Роб Шнайдер</actor>
+      <actor role="April">Ана Фарис</actor>
+      <actor role="Billy">Matthew Lawrence</actor>
+      <actor role="Jake">Eric Christian Olsen</actor>
+      <actor role="Stan">Robert Davi</actor>
+      <actor role="Carol">Melora Hardin</actor>
+    </credits>
+    <date>2002</date>
+    <category lang="bg">Научна фантастика</category>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Фентъзи</category>
+    <length units="minutes">104</length>
+    <icon src="https://tvprograma.eu/poster/goreshto-matse"/>
+    <url>https://tvprograma.eu/shows/goreshto-matse/</url>
+    <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt0302640</episode-num>
+    <star-rating system="IMDb"><value>5.6/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.4/10</value></star-rating>
+  </programme>
+  <programme start="20270103162500 +0200" stop="20270103175500 +0200" channel="amc">
+    <title lang="bg">S. W. A. T. : Специален отряд</title>
+    <date>2011</date>
+    <category lang="bg">Трилър</category>
+    <url>https://tvprograma.eu/shows/s-w-a-t-spetsialen-otryad/</url>
+    <country lang="bg">САЩ</country>
+  </programme>
+  <programme start="20270103175500 +0200" stop="20270103194000 +0200" channel="amc">
+    <title lang="bg">Земята: Ново начало</title>
+    <desc lang="bg">След принудително приземяване тийнейджъра Китай Рейдж и легендарния му баща Сайфър се озовават на Земята, хиляда години след катастрофалните събития, принудили човечеството да я напусне.  Сайфър е смъртоносно ранен и Китай сам трябва да тръгне на опасно пътешествие в търсене на помощ, справяйки се с непроходимия терен, еволюиралите животински видове, властващи на планетата, и безпощадното извънземно същество, избягало при катастрофата. Баща и син трябва да се научат да работят заедно и да се доверяват един на друг, ако искат да се върнат у дома.</desc>
+    <credits>
+      <director>М. Найт Шиамалан</director>
+      <actor role="Kitai Raige">Джейдън Смит</actor>
+      <actor role="Cypher Raige">Уил Смит</actor>
+      <actor role="Faia Raige">Софи Оконедо</actor>
+      <actor role="Senshi Raige">Зоуи Кравиц</actor>
+      <actor role="Commander Velan">Glenn Morshower</actor>
+      <actor role="Security Chief">Kristofer Hivju</actor>
+    </credits>
+    <date>2013</date>
+    <category lang="bg">Научна фантастика</category>
+    <category lang="bg">Научна-фантастика</category>
+    <category lang="bg">Екшън</category>
+    <category lang="bg">Приключение</category>
+    <length units="minutes">100</length>
+    <icon src="https://tvprograma.eu/poster/zemyata-novo-nachalo"/>
+    <url>https://tvprograma.eu/shows/zemyata-novo-nachalo/</url>
+    <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt1815862</episode-num>
+    <star-rating system="IMDb"><value>4.8/10</value></star-rating>
+    <star-rating system="TMDB"><value>5.2/10</value></star-rating>
+  </programme>
+  <programme start="20270103194000 +0200" stop="20270103212000 +0200" channel="amc">
+    <title lang="bg">Лабиринтът: Невъзможно бягство</title>
+    <desc lang="bg">Действието на филма е ситуирано в постапокалиптичен свят, а в центъра на сюжета е младия Томас, който се събужда в празен асансьор без спомен за случилото се преди това. Единственото, което той си спомня е своето име.</desc>
+    <credits>
+      <director>Уес Бол</director>
+      <actor role="Thomas">Дилън О'Брайън</actor>
+      <actor role="Teresa Agnes">Кая Скоделарио</actor>
+      <actor role="Newt">Томас Сангстър</actor>
+      <actor role="Minho">Ki Hong Lee</actor>
+      <actor role="Gally">Will Poulter</actor>
+      <actor role="Alby">Aml Ameen</actor>
+    </credits>
+    <date>2014</date>
+    <category lang="bg">Мистерия</category>
+    <category lang="bg">Екшън</category>
+    <category lang="bg">Научна-фантастика</category>
+    <category lang="bg">Трилър</category>
+    <length units="minutes">113</length>
+    <icon src="https://tvprograma.eu/poster/labirintat-nevazmozhno-byagstvo"/>
+    <url>https://tvprograma.eu/shows/labirintat-nevazmozhno-byagstvo/</url>
+    <country lang="bg">Великобритания</country>
+    <episode-num system="imdb.com">title/tt1790864</episode-num>
+    <star-rating system="IMDb"><value>6.8/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.2/10</value></star-rating>
+  </programme>
+  <programme start="20270103212000 +0200" stop="20270103230000 +0200" channel="amc">
+    <title lang="bg">Бели мадами</title>
+    <desc lang="bg">Какво се случва, когато двама непохватни агенти от ФБР се дегизират като свръхбогати бели „принцеси”, за да се внедрят във висшето общество? Бам! Неистови лудории и безкрайни майтапи, докато злочестите братя извървят пътя от строгите костюми на агенти до последния модел прашки... с достойнство!</desc>
+    <credits>
+      <director>Keenen Ivory Wayans</director>
+      <actor role="Kevin Copeland">Shawn Wayans</actor>
+      <actor role="Marcus Copeland">Marlon Wayans</actor>
+      <actor role="Chief Elliott Gordon">Frankie Faison</actor>
+      <actor role="Latrell Spencer">Тери Крюз</actor>
+      <actor role="Gina Copeland">Faune Chambers Watkins</actor>
+      <actor role="Denise Porter">Рошел Айтс</actor>
+    </credits>
+    <date>2004</date>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Криминален</category>
+    <length units="minutes">110</length>
+    <icon src="https://tvprograma.eu/poster/beli-madami"/>
+    <url>https://tvprograma.eu/shows/beli-madami/</url>
+    <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt0381707</episode-num>
+    <star-rating system="IMDb"><value>6.0/10</value></star-rating>
+    <star-rating system="TMDB"><value>7.0/10</value></star-rating>
+  </programme>
+  <programme start="20270103230000 +0200" stop="20270104003500 +0200" channel="amc">
+    <title lang="bg">Добре дошли в джунглата</title>
+    <desc lang="bg">Скалата вилнее в ролята на непонасящ оръжията ловец на глави, изпратен от шефа си да открие и върне сина му от най-затънтения край на Амазонската джунгла.</desc>
+    <credits>
+      <director>Питър Бърг</director>
+      <actor role="Beck">Дуейн Джонсън</actor>
+      <actor role="Travis">Шон Уилям Скот</actor>
+      <actor role="Mariana">Росарио Доусън</actor>
+      <actor role="Hatcher">Кристофър Уокън</actor>
+      <actor role="Declan">Ewen Bremner</actor>
+      <actor role="Harvey">Джон Грийс</actor>
+    </credits>
+    <date>2003</date>
+    <category lang="bg">Екшън</category>
+    <category lang="bg">Приключение</category>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Трилър</category>
+    <length units="minutes">104</length>
+    <icon src="https://tvprograma.eu/poster/dobre-doshli-v-dzhunglata"/>
+    <url>https://tvprograma.eu/shows/dobre-doshli-v-dzhunglata/</url>
+    <country lang="bg">САЩ</country>
+    <episode-num system="imdb.com">title/tt0327850</episode-num>
+    <star-rating system="IMDb"><value>6.6/10</value></star-rating>
+    <star-rating system="TMDB"><value>6.4/10</value></star-rating>
+  </programme>
+  <programme start="20270104003500 +0200" channel="amc">
+    <title lang="bg">Хищници</title>
+    <desc lang="bg">Ройс (Ейдриън Броуди) е отвлечен от...</desc>
+    <date>2010</date>
+    <category lang="bg">Научна фантастика</category>
+    <url>https://tvprograma.eu/shows/hishtnitsi/</url>
+    <country lang="bg">САЩ</country>
   </programme>
   <programme start="20261230000000 +0200" stop="20261230010000 +0200" channel="animal-planet">
     <title lang="bg">Екзотични домашни любимци</title>
@@ -15830,20 +16260,21 @@
     <date>1997</date>
     <url>https://tvprograma.eu/shows/stargeyt/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.18.</episode-num>
-    <episode-num system="onscreen">E19</episode-num>
+    <episode-num system="xmltv_ns">0.18.</episode-num>
+    <episode-num system="onscreen">S01E19</episode-num>
   </programme>
   <programme start="20270105094500 +0200" stop="20270105103500 +0200" channel="axn-black">
     <title lang="bg">Старгейт</title>
     <date>1997</date>
     <url>https://tvprograma.eu/shows/stargeyt/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.19.</episode-num>
-    <episode-num system="onscreen">E20</episode-num>
+    <episode-num system="xmltv_ns">0.19.</episode-num>
+    <episode-num system="onscreen">S01E20</episode-num>
   </programme>
   <programme start="20270105103500 +0200" stop="20270105112500 +0200" channel="axn-black">
     <title lang="bg">Изгубеният свят</title>
-    <desc lang="bg">Сериалът е базиран на класическия приключенски роман на Сър Артър Конан Дойл "Изгубеният свят". Английска експедиция от учени и ентусиасти се заема с нелеката задача да докаже съществуването на Изгубеният свят. По пътя към целта групата се изправя пред серия от приключения. Амазонската джунгла крие безброй природни красоти, но и опасноти като непознати племена, гигантски крокодили, недоброжелателни маймуни, както и...ужасяващи динозаври.</desc>
+    <sub-title lang="bg">Изворът</sub-title>
+    <desc lang="bg">Жена, която е спасила групата от жадни раптори, ще умре, ако не се върне незабавно в пещерата с извора на младостта.</desc>
     <credits>
       <actor role="Professor George Challenger">Peter McCauley</actor>
       <actor role="Marguerite Krux">Rachel Blakely</actor>
@@ -15858,14 +16289,15 @@
     <icon src="https://tvprograma.eu/poster/izgubeniyat-svyat"/>
     <url>https://tvprograma.eu/shows/izgubeniyat-svyat/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.9.</episode-num>
-    <episode-num system="onscreen">E10</episode-num>
+    <episode-num system="xmltv_ns">1.9.</episode-num>
+    <episode-num system="onscreen">S02E10</episode-num>
     <star-rating system="IMDb"><value>7.1/10</value></star-rating>
     <star-rating system="TMDB"><value>7.2/10</value></star-rating>
   </programme>
   <programme start="20270105112500 +0200" stop="20270105121500 +0200" channel="axn-black">
     <title lang="bg">Изгубеният свят</title>
-    <desc lang="bg">Сериалът е базиран на класическия приключенски роман на Сър Артър Конан Дойл "Изгубеният свят". Английска експедиция от учени и ентусиасти се заема с нелеката задача да докаже съществуването на Изгубеният свят. По пътя към целта групата се изправя пред серия от приключения. Амазонската джунгла крие безброй природни красоти, но и опасноти като непознати племена, гигантски крокодили, недоброжелателни маймуни, както и...ужасяващи динозаври.</desc>
+    <sub-title lang="bg">Трофеи</sub-title>
+    <desc lang="bg">Маргьорит разпознава ловец на трофеи в мъж, който твърди, че е част от спасителна група на Зоологическото дружество.</desc>
     <credits>
       <actor role="Professor George Challenger">Peter McCauley</actor>
       <actor role="Marguerite Krux">Rachel Blakely</actor>
@@ -15880,14 +16312,15 @@
     <icon src="https://tvprograma.eu/poster/izgubeniyat-svyat"/>
     <url>https://tvprograma.eu/shows/izgubeniyat-svyat/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.10.</episode-num>
-    <episode-num system="onscreen">E11</episode-num>
+    <episode-num system="xmltv_ns">1.10.</episode-num>
+    <episode-num system="onscreen">S02E11</episode-num>
     <star-rating system="IMDb"><value>7.1/10</value></star-rating>
     <star-rating system="TMDB"><value>7.2/10</value></star-rating>
   </programme>
   <programme start="20270105121500 +0200" stop="20270105130000 +0200" channel="axn-black">
     <title lang="bg">Ренегат</title>
-    <desc lang="bg">Подкупното ченге "Дъч" Диксън убива приятелката на Рино Рейнс и след това го натопява за убийството. Рино е осъден и вкаран в затвора, но успява да избяга. Той се сприятелява с Боби Сикскилър и Шанел Филипс. Рино започва да работи заедно с тях като ловец на глави, докато търси единствения човек, който може да докаже невинноста му, а именно - истинския убиец на приятелката му.</desc>
+    <sub-title lang="bg">Бебето прави трима</sub-title>
+    <desc lang="bg">Рено и Боби издирват майката на бебе, оставено пред вратата на офиса им.</desc>
     <credits>
       <actor role="Reno Raines">Лоренцо Ламас</actor>
       <actor role="Bobby Sixkiller">Branscombe Richmond</actor>
@@ -15903,14 +16336,16 @@
     <icon src="https://tvprograma.eu/poster/renegat"/>
     <url>https://tvprograma.eu/shows/renegat/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.12.</episode-num>
-    <episode-num system="onscreen">E13</episode-num>
+    <episode-num system="xmltv_ns">3.12.</episode-num>
+    <episode-num system="onscreen">S04E13</episode-num>
     <star-rating system="IMDb"><value>6.0/10</value></star-rating>
     <star-rating system="TMDB"><value>6.7/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/600/4/13</image>
   </programme>
   <programme start="20270105130000 +0200" stop="20270105135500 +0200" channel="axn-black">
     <title lang="bg">Ренегат</title>
-    <desc lang="bg">Подкупното ченге "Дъч" Диксън убива приятелката на Рино Рейнс и след това го натопява за убийството. Рино е осъден и вкаран в затвора, но успява да избяга. Той се сприятелява с Боби Сикскилър и Шанел Филипс. Рино започва да работи заедно с тях като ловец на глави, докато търси единствения човек, който може да докаже невинноста му, а именно - истинския убиец на приятелката му.</desc>
+    <sub-title lang="bg">Хаунд в големия град</sub-title>
+    <desc lang="bg">Рено и Боби се отправят към Ню Йорк, за да открият Хаунд Адамс.</desc>
     <credits>
       <actor role="Reno Raines">Лоренцо Ламас</actor>
       <actor role="Bobby Sixkiller">Branscombe Richmond</actor>
@@ -15926,14 +16361,16 @@
     <icon src="https://tvprograma.eu/poster/renegat"/>
     <url>https://tvprograma.eu/shows/renegat/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.13.</episode-num>
-    <episode-num system="onscreen">E14</episode-num>
+    <episode-num system="xmltv_ns">3.13.</episode-num>
+    <episode-num system="onscreen">S04E14</episode-num>
     <star-rating system="IMDb"><value>6.0/10</value></star-rating>
     <star-rating system="TMDB"><value>6.7/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/600/4/14</image>
   </programme>
   <programme start="20270105135500 +0200" stop="20270105144500 +0200" channel="axn-black">
     <title lang="bg">Рицарят ездач</title>
-    <desc lang="bg">Майкъл Лонг вярва, че ще бъде ликвидиран от гангстери. За да го спаси, милионерът Уилтън Найт му предлага пластична операция и ново лице. С променената си самоличност Майкъл - вече с фамилия Найт - започва открита война срещу престъпния свят, която минава отвъд рамките на закона. Негов пръв помощник е... свръхинтелигентната му суперкола KITT.</desc>
+    <sub-title lang="bg">Смъртоносни маневри</sub-title>
+    <desc lang="bg">Майкъл спира, за да предложи да откара закъсала лейтенантка от армията, но когато пристигат в базата ѝ, научава, че баща ѝ е починал при мистериозни обстоятелства. Съмненията около смъртта му карат Майкъл да започне разследване.</desc>
     <credits>
       <actor role="Michael Knight">Дейвид Хаселхоф</actor>
       <actor role="Devon Miles">Edward Mulhare</actor>
@@ -15949,14 +16386,16 @@
     <icon src="https://tvprograma.eu/poster/ritsaryat-ezdach"/>
     <url>https://tvprograma.eu/shows/ritsaryat-ezdach/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.1.</episode-num>
-    <episode-num system="onscreen">E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
     <star-rating system="IMDb"><value>7.0/10</value></star-rating>
     <star-rating system="TMDB"><value>7.5/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/2384/1/2</image>
   </programme>
   <programme start="20270105144500 +0200" stop="20270105154500 +0200" channel="axn-black">
     <title lang="bg">Рицарят ездач</title>
-    <desc lang="bg">Майкъл Лонг вярва, че ще бъде ликвидиран от гангстери. За да го спаси, милионерът Уилтън Найт му предлага пластична операция и ново лице. С променената си самоличност Майкъл - вече с фамилия Найт - започва открита война срещу престъпния свят, която минава отвъд рамките на закона. Негов пръв помощник е... свръхинтелигентната му суперкола KITT.</desc>
+    <sub-title lang="bg">Хубав ден в Уайт Рок</sub-title>
+    <desc lang="bg">Майкъл и К.И.Т.Т. се отправят към тихото затънтено градче Уайт Рок, където Майкъл смята да си вземе заслужена почивка и да се покатери по скалите. Пътуването обаче не се оказва очакваната спокойна отмора, когато откриват, че градчето е тормозено от буйна мотоциклетна банда, която се готви за сблъсък със съперничещ клуб.</desc>
     <credits>
       <actor role="Michael Knight">Дейвид Хаселхоф</actor>
       <actor role="Devon Miles">Edward Mulhare</actor>
@@ -15972,10 +16411,11 @@
     <icon src="https://tvprograma.eu/poster/ritsaryat-ezdach"/>
     <url>https://tvprograma.eu/shows/ritsaryat-ezdach/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.2.</episode-num>
-    <episode-num system="onscreen">E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
     <star-rating system="IMDb"><value>7.0/10</value></star-rating>
     <star-rating system="TMDB"><value>7.5/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/2384/1/3</image>
   </programme>
   <programme start="20270105154500 +0200" stop="20270105164000 +0200" channel="axn-black">
     <title lang="bg">Уокър: Тексаският рейнджър</title>
@@ -16025,7 +16465,8 @@
   </programme>
   <programme start="20270105173000 +0200" stop="20270105182000 +0200" channel="axn-black">
     <title lang="bg">Ренегат</title>
-    <desc lang="bg">Подкупното ченге "Дъч" Диксън убива приятелката на Рино Рейнс и след това го натопява за убийството. Рино е осъден и вкаран в затвора, но успява да избяга. Той се сприятелява с Боби Сикскилър и Шанел Филипс. Рино започва да работи заедно с тях като ловец на глави, докато търси единствения човек, който може да докаже невинноста му, а именно - истинския убиец на приятелката му.</desc>
+    <sub-title lang="bg">Неподвижна мишена</sub-title>
+    <desc lang="bg">След катастрофа с мотоциклет Рино губи паметта си. Боби го издирва, но и Дъч Диксън е по следите му.</desc>
     <credits>
       <actor role="Reno Raines">Лоренцо Ламас</actor>
       <actor role="Bobby Sixkiller">Branscombe Richmond</actor>
@@ -16041,14 +16482,16 @@
     <icon src="https://tvprograma.eu/poster/renegat"/>
     <url>https://tvprograma.eu/shows/renegat/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.14.</episode-num>
-    <episode-num system="onscreen">E15</episode-num>
+    <episode-num system="xmltv_ns">3.14.</episode-num>
+    <episode-num system="onscreen">S04E15</episode-num>
     <star-rating system="IMDb"><value>6.0/10</value></star-rating>
     <star-rating system="TMDB"><value>6.7/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/600/4/15</image>
   </programme>
   <programme start="20270105182000 +0200" stop="20270105191000 +0200" channel="axn-black">
     <title lang="bg">Ренегат</title>
-    <desc lang="bg">Подкупното ченге "Дъч" Диксън убива приятелката на Рино Рейнс и след това го натопява за убийството. Рино е осъден и вкаран в затвора, но успява да избяга. Той се сприятелява с Боби Сикскилър и Шанел Филипс. Рино започва да работи заедно с тях като ловец на глави, докато търси единствения човек, който може да докаже невинноста му, а именно - истинския убиец на приятелката му.</desc>
+    <sub-title lang="bg">Рио Рино</sub-title>
+    <desc lang="bg">Докато преследва издирван срещу награда човек, Рино попада в градче като от Дивия запад, където има стари сметки за уреждане със Суийд Мейсън.</desc>
     <credits>
       <actor role="Reno Raines">Лоренцо Ламас</actor>
       <actor role="Bobby Sixkiller">Branscombe Richmond</actor>
@@ -16064,10 +16507,11 @@
     <icon src="https://tvprograma.eu/poster/renegat"/>
     <url>https://tvprograma.eu/shows/renegat/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.15.</episode-num>
-    <episode-num system="onscreen">E16</episode-num>
+    <episode-num system="xmltv_ns">3.15.</episode-num>
+    <episode-num system="onscreen">S04E16</episode-num>
     <star-rating system="IMDb"><value>6.0/10</value></star-rating>
     <star-rating system="TMDB"><value>6.7/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/600/4/16</image>
   </programme>
   <programme start="20270105191000 +0200" stop="20270105200500 +0200" channel="axn-black">
     <title lang="bg">Уокър: Тексаският рейнджър</title>
@@ -16117,7 +16561,8 @@
   </programme>
   <programme start="20270105210000 +0200" stop="20270105215500 +0200" channel="axn-black">
     <title lang="bg">Рицарят ездач</title>
-    <desc lang="bg">Майкъл Лонг вярва, че ще бъде ликвидиран от гангстери. За да го спаси, милионерът Уилтън Найт му предлага пластична операция и ново лице. С променената си самоличност Майкъл - вече с фамилия Найт - започва открита война срещу престъпния свят, която минава отвъд рамките на закона. Негов пръв помощник е... свръхинтелигентната му суперкола KITT.</desc>
+    <sub-title lang="bg">Грандиозното каскадьорско шоу на Неудържимия Сами</sub-title>
+    <desc lang="bg">Майкъл се присъединява към автомобилно каскадьорско шоу, чиито собственици, без да подозират, са взели втора ипотека от мошеник. Той устройва „злополуки“, за да завладее бизнеса им.</desc>
     <credits>
       <actor role="Michael Knight">Дейвид Хаселхоф</actor>
       <actor role="Devon Miles">Edward Mulhare</actor>
@@ -16133,14 +16578,16 @@
     <icon src="https://tvprograma.eu/poster/ritsaryat-ezdach"/>
     <url>https://tvprograma.eu/shows/ritsaryat-ezdach/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.3.</episode-num>
-    <episode-num system="onscreen">E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
     <star-rating system="IMDb"><value>7.0/10</value></star-rating>
     <star-rating system="TMDB"><value>7.5/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/2384/1/4</image>
   </programme>
   <programme start="20270105215500 +0200" stop="20270105225000 +0200" channel="axn-black">
     <title lang="bg">Рицарят ездач</title>
-    <desc lang="bg">Майкъл Лонг вярва, че ще бъде ликвидиран от гангстери. За да го спаси, милионерът Уилтън Найт му предлага пластична операция и ново лице. С променената си самоличност Майкъл - вече с фамилия Найт - започва открита война срещу престъпния свят, която минава отвъд рамките на закона. Негов пръв помощник е... свръхинтелигентната му суперкола KITT.</desc>
+    <sub-title lang="bg">Моят законопроект</sub-title>
+    <desc lang="bg">Майкъл става бодигард на борбена щатска сенаторка, която си е навлякла твърде много врагове.</desc>
     <credits>
       <actor role="Michael Knight">Дейвид Хаселхоф</actor>
       <actor role="Devon Miles">Edward Mulhare</actor>
@@ -16156,14 +16603,16 @@
     <icon src="https://tvprograma.eu/poster/ritsaryat-ezdach"/>
     <url>https://tvprograma.eu/shows/ritsaryat-ezdach/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.4.</episode-num>
-    <episode-num system="onscreen">E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
     <star-rating system="IMDb"><value>7.0/10</value></star-rating>
     <star-rating system="TMDB"><value>7.5/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/2384/1/5</image>
   </programme>
   <programme start="20270105225000 +0200" stop="20270105234000 +0200" channel="axn-black">
     <title lang="bg">Ренегат</title>
-    <desc lang="bg">Подкупното ченге "Дъч" Диксън убива приятелката на Рино Рейнс и след това го натопява за убийството. Рино е осъден и вкаран в затвора, но успява да избяга. Той се сприятелява с Боби Сикскилър и Шанел Филипс. Рино започва да работи заедно с тях като ловец на глави, докато търси единствения човек, който може да докаже невинноста му, а именно - истинския убиец на приятелката му.</desc>
+    <sub-title lang="bg">Неподвижна мишена</sub-title>
+    <desc lang="bg">След катастрофа с мотоциклет Рино губи паметта си. Боби го издирва, но и Дъч Диксън е по следите му.</desc>
     <credits>
       <actor role="Reno Raines">Лоренцо Ламас</actor>
       <actor role="Bobby Sixkiller">Branscombe Richmond</actor>
@@ -16179,14 +16628,16 @@
     <icon src="https://tvprograma.eu/poster/renegat"/>
     <url>https://tvprograma.eu/shows/renegat/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.14.</episode-num>
-    <episode-num system="onscreen">E15</episode-num>
+    <episode-num system="xmltv_ns">3.14.</episode-num>
+    <episode-num system="onscreen">S04E15</episode-num>
     <star-rating system="IMDb"><value>6.0/10</value></star-rating>
     <star-rating system="TMDB"><value>6.7/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/600/4/15</image>
   </programme>
   <programme start="20270105234000 +0200" stop="20270106003000 +0200" channel="axn-black">
     <title lang="bg">Ренегат</title>
-    <desc lang="bg">Подкупното ченге "Дъч" Диксън убива приятелката на Рино Рейнс и след това го натопява за убийството. Рино е осъден и вкаран в затвора, но успява да избяга. Той се сприятелява с Боби Сикскилър и Шанел Филипс. Рино започва да работи заедно с тях като ловец на глави, докато търси единствения човек, който може да докаже невинноста му, а именно - истинския убиец на приятелката му.</desc>
+    <sub-title lang="bg">Рио Рино</sub-title>
+    <desc lang="bg">Докато преследва издирван срещу награда човек, Рино попада в градче като от Дивия запад, където има стари сметки за уреждане със Суийд Мейсън.</desc>
     <credits>
       <actor role="Reno Raines">Лоренцо Ламас</actor>
       <actor role="Bobby Sixkiller">Branscombe Richmond</actor>
@@ -16202,26 +16653,27 @@
     <icon src="https://tvprograma.eu/poster/renegat"/>
     <url>https://tvprograma.eu/shows/renegat/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.15.</episode-num>
-    <episode-num system="onscreen">E16</episode-num>
+    <episode-num system="xmltv_ns">3.15.</episode-num>
+    <episode-num system="onscreen">S04E16</episode-num>
     <star-rating system="IMDb"><value>6.0/10</value></star-rating>
     <star-rating system="TMDB"><value>6.7/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/600/4/16</image>
   </programme>
   <programme start="20270106003000 +0200" stop="20270106012000 +0200" channel="axn-black">
     <title lang="bg">Старгейт</title>
     <date>1997</date>
     <url>https://tvprograma.eu/shows/stargeyt/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.18.</episode-num>
-    <episode-num system="onscreen">E19</episode-num>
+    <episode-num system="xmltv_ns">0.18.</episode-num>
+    <episode-num system="onscreen">S01E19</episode-num>
   </programme>
   <programme start="20270106012000 +0200" stop="20270106020500 +0200" channel="axn-black">
     <title lang="bg">Старгейт</title>
     <date>1997</date>
     <url>https://tvprograma.eu/shows/stargeyt/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.19.</episode-num>
-    <episode-num system="onscreen">E20</episode-num>
+    <episode-num system="xmltv_ns">0.19.</episode-num>
+    <episode-num system="onscreen">S01E20</episode-num>
   </programme>
   <programme start="20270106020500 +0200" stop="20270106031000 +0200" channel="axn-black">
     <title lang="bg">Шеметна надпревара Xxxvii</title>
@@ -16246,7 +16698,8 @@
   </programme>
   <programme start="20270106031000 +0200" stop="20270106035500 +0200" channel="axn-black">
     <title lang="bg">Изгубеният свят</title>
-    <desc lang="bg">Сериалът е базиран на класическия приключенски роман на Сър Артър Конан Дойл "Изгубеният свят". Английска експедиция от учени и ентусиасти се заема с нелеката задача да докаже съществуването на Изгубеният свят. По пътя към целта групата се изправя пред серия от приключения. Амазонската джунгла крие безброй природни красоти, но и опасноти като непознати племена, гигантски крокодили, недоброжелателни маймуни, както и...ужасяващи динозаври.</desc>
+    <sub-title lang="bg">Изворът</sub-title>
+    <desc lang="bg">Жена, която е спасила групата от жадни раптори, ще умре, ако не се върне незабавно в пещерата с извора на младостта.</desc>
     <credits>
       <actor role="Professor George Challenger">Peter McCauley</actor>
       <actor role="Marguerite Krux">Rachel Blakely</actor>
@@ -16261,14 +16714,15 @@
     <icon src="https://tvprograma.eu/poster/izgubeniyat-svyat"/>
     <url>https://tvprograma.eu/shows/izgubeniyat-svyat/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.9.</episode-num>
-    <episode-num system="onscreen">E10</episode-num>
+    <episode-num system="xmltv_ns">1.9.</episode-num>
+    <episode-num system="onscreen">S02E10</episode-num>
     <star-rating system="IMDb"><value>7.1/10</value></star-rating>
     <star-rating system="TMDB"><value>7.2/10</value></star-rating>
   </programme>
   <programme start="20270106035500 +0200" stop="20270106044000 +0200" channel="axn-black">
     <title lang="bg">Изгубеният свят</title>
-    <desc lang="bg">Сериалът е базиран на класическия приключенски роман на Сър Артър Конан Дойл "Изгубеният свят". Английска експедиция от учени и ентусиасти се заема с нелеката задача да докаже съществуването на Изгубеният свят. По пътя към целта групата се изправя пред серия от приключения. Амазонската джунгла крие безброй природни красоти, но и опасноти като непознати племена, гигантски крокодили, недоброжелателни маймуни, както и...ужасяващи динозаври.</desc>
+    <sub-title lang="bg">Трофеи</sub-title>
+    <desc lang="bg">Маргьорит разпознава ловец на трофеи в мъж, който твърди, че е част от спасителна група на Зоологическото дружество.</desc>
     <credits>
       <actor role="Professor George Challenger">Peter McCauley</actor>
       <actor role="Marguerite Krux">Rachel Blakely</actor>
@@ -16283,14 +16737,15 @@
     <icon src="https://tvprograma.eu/poster/izgubeniyat-svyat"/>
     <url>https://tvprograma.eu/shows/izgubeniyat-svyat/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.10.</episode-num>
-    <episode-num system="onscreen">E11</episode-num>
+    <episode-num system="xmltv_ns">1.10.</episode-num>
+    <episode-num system="onscreen">S02E11</episode-num>
     <star-rating system="IMDb"><value>7.1/10</value></star-rating>
     <star-rating system="TMDB"><value>7.2/10</value></star-rating>
   </programme>
   <programme start="20270106044000 +0200" stop="20270106053000 +0200" channel="axn-black">
     <title lang="bg">Ренегат</title>
-    <desc lang="bg">Подкупното ченге "Дъч" Диксън убива приятелката на Рино Рейнс и след това го натопява за убийството. Рино е осъден и вкаран в затвора, но успява да избяга. Той се сприятелява с Боби Сикскилър и Шанел Филипс. Рино започва да работи заедно с тях като ловец на глави, докато търси единствения човек, който може да докаже невинноста му, а именно - истинския убиец на приятелката му.</desc>
+    <sub-title lang="bg">Неподвижна мишена</sub-title>
+    <desc lang="bg">След катастрофа с мотоциклет Рино губи паметта си. Боби го издирва, но и Дъч Диксън е по следите му.</desc>
     <credits>
       <actor role="Reno Raines">Лоренцо Ламас</actor>
       <actor role="Bobby Sixkiller">Branscombe Richmond</actor>
@@ -16306,10 +16761,11 @@
     <icon src="https://tvprograma.eu/poster/renegat"/>
     <url>https://tvprograma.eu/shows/renegat/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.14.</episode-num>
-    <episode-num system="onscreen">E15</episode-num>
+    <episode-num system="xmltv_ns">3.14.</episode-num>
+    <episode-num system="onscreen">S04E15</episode-num>
     <star-rating system="IMDb"><value>6.0/10</value></star-rating>
     <star-rating system="TMDB"><value>6.7/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/600/4/15</image>
   </programme>
   <programme start="20270106053000 +0200" stop="20270106063000 +0200" channel="axn-black">
     <title lang="bg">Телешоп</title>
@@ -19516,7 +19972,8 @@
   </programme>
   <programme start="20270105091000 +0200" stop="20270105095500 +0200" channel="axn-white">
     <title lang="bg">Спешно отделение</title>
-    <desc lang="bg">Д-р Марк Грийн е опитен лекар, който е разкъсван между професионалните си задължения и личния си живот, който много често страда от липсата на свободно време. Уравновесен и изключително отдаден на работата си, д-р Грийн е винаги готов да се нагърби с проблемите на останалите и е първият човек, към когото всеки се обръща за помощ в “Спешно отделение”. Д-р Питър Бентън е съсредоточен, но наглед лишен от емоции лекар, който има навика да изисква много от колегите си, но още повече от самия себе си. Брилянтен хирург, д-р Бентън е невероятен перфекционист с нулева толерантност към грешките на останалите.</desc>
+    <sub-title lang="bg">Греховете на бащите</sub-title>
+    <desc lang="bg">Хатауей се сприятелява с Мег, сервитьорка без работа. Бременна в седмия месец, Мег не може да си позволи предродилни грижи. Хатауей я кани в болницата, прави ѝ безплатни изследвания и ѝ помага да се яви на интервю за работа в кафенето.</desc>
     <credits>
       <actor role="Kerry Weaver">Laura Innes</actor>
       <actor role="John Carter">Ноа Уайли</actor>
@@ -19530,14 +19987,16 @@
     <icon src="https://tvprograma.eu/poster/speshno-otdelenie"/>
     <url>https://tvprograma.eu/shows/speshno-otdelenie/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.3.</episode-num>
-    <episode-num system="onscreen">E04</episode-num>
+    <episode-num system="xmltv_ns">5.3.</episode-num>
+    <episode-num system="onscreen">S06E04</episode-num>
     <star-rating system="IMDb"><value>7.9/10</value></star-rating>
     <star-rating system="TMDB"><value>7.8/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/4588/6/4</image>
   </programme>
   <programme start="20270105095500 +0200" stop="20270105104500 +0200" channel="axn-white">
     <title lang="bg">Родина</title>
-    <desc lang="bg">Многопоколенческа сага, поставена в Албърта, Канада - един род се развива във времето, като преминава и през добри, и през трудни времена. Разположена на фона на величествените гледки на скалистите планини на Албърта, семейната драма проследява живота на повелителката на конете Ейми Флеминг - през върховете и спадовете в живота на семейството й в ранчо за развъждане на коне.</desc>
+    <sub-title lang="bg">Завръщане у дома</sub-title>
+    <desc lang="bg">Ейми и Лу Флеминг и дядо им Джак се опитват да се справят с живота след смъртта на майката на двете сестри, докато новият работник Тай Бордън пристига, за да живее и работи в ранчото Хартланд.</desc>
     <credits>
       <actor role="Amy Fleming">Amber Marshall</actor>
       <actor role="Ty Borden">Graham Wardle</actor>
@@ -19553,14 +20012,16 @@
     <icon src="https://tvprograma.eu/poster/rodina"/>
     <url>https://tvprograma.eu/shows/rodina/</url>
     <country lang="bg">Канада</country>
-    <episode-num system="xmltv_ns">.0.</episode-num>
-    <episode-num system="onscreen">E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
     <star-rating system="IMDb"><value>8.4/10</value></star-rating>
     <star-rating system="TMDB"><value>8.3/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/14929/1/1</image>
   </programme>
   <programme start="20270105104500 +0200" stop="20270105113000 +0200" channel="axn-white">
     <title lang="bg">Родина</title>
-    <desc lang="bg">Многопоколенческа сага, поставена в Албърта, Канада - един род се развива във времето, като преминава и през добри, и през трудни времена. Разположена на фона на величествените гледки на скалистите планини на Албърта, семейната драма проследява живота на повелителката на конете Ейми Флеминг - през върховете и спадовете в живота на семейството й в ранчо за развъждане на коне.</desc>
+    <sub-title lang="bg">След бурята</sub-title>
+    <desc lang="bg">Лу връща неизлекуван кон на собственика му, което предизвиква напрежение между нея и Ейми. Тай построява за Ейми манеж за прескачане на препятствия, а Джак решава да го задържи на работа в Хартланд.</desc>
     <credits>
       <actor role="Amy Fleming">Amber Marshall</actor>
       <actor role="Ty Borden">Graham Wardle</actor>
@@ -19576,14 +20037,16 @@
     <icon src="https://tvprograma.eu/poster/rodina"/>
     <url>https://tvprograma.eu/shows/rodina/</url>
     <country lang="bg">Канада</country>
-    <episode-num system="xmltv_ns">.1.</episode-num>
-    <episode-num system="onscreen">E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
     <star-rating system="IMDb"><value>8.4/10</value></star-rating>
     <star-rating system="TMDB"><value>8.3/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/14929/1/2</image>
   </programme>
   <programme start="20270105113000 +0200" stop="20270105122500 +0200" channel="axn-white">
     <title lang="bg">Убийство по сценарий</title>
-    <desc lang="bg">Джесика Флетчър е вдовица, която намира призванието като писателка на криминални романи. След няколко бестселъра нейната популярност нараства и тя е канена за лектор на много места извън малкото градче, в което живее. Странното е , че там където се появи Джесика се извършва убийство. Полицията задържа първия заподозрян, но писателката методично и с лекота стига до истинския престъпник, защото задава въпроси, за които никой друг не си е помислял.</desc>
+    <sub-title lang="bg">Много добра година за убийство</sub-title>
+    <desc lang="bg">Семейство Гамбини се събира, за да отпразнува 75-ия рожден ден на патриарха и едно убийство.</desc>
     <credits>
       <actor role="Jessica Fletcher">Анджела Лансбъри</actor>
       <actor role="Seth Hazlitt">William Windom</actor>
@@ -19599,30 +20062,32 @@
     <icon src="https://tvprograma.eu/poster/ubiystvo-po-stsenariy"/>
     <url>https://tvprograma.eu/shows/ubiystvo-po-stsenariy/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.16.</episode-num>
-    <episode-num system="onscreen">E17</episode-num>
+    <episode-num system="xmltv_ns">3.16.</episode-num>
+    <episode-num system="onscreen">S04E17</episode-num>
     <star-rating system="IMDb"><value>7.3/10</value></star-rating>
     <star-rating system="TMDB"><value>7.5/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/484/4/17</image>
   </programme>
   <programme start="20270105122500 +0200" stop="20270105132000 +0200" channel="axn-white">
     <title lang="bg">Комисар Рекс</title>
     <date>2000</date>
     <url>https://tvprograma.eu/shows/komisar-reks/</url>
     <country lang="bg">Австрия</country>
-    <episode-num system="xmltv_ns">.10.</episode-num>
-    <episode-num system="onscreen">E11</episode-num>
+    <episode-num system="xmltv_ns">6.10.</episode-num>
+    <episode-num system="onscreen">S07E11</episode-num>
   </programme>
   <programme start="20270105132000 +0200" stop="20270105141000 +0200" channel="axn-white">
     <title lang="bg">Комисар Рекс</title>
     <date>2000</date>
     <url>https://tvprograma.eu/shows/komisar-reks/</url>
     <country lang="bg">Австрия</country>
-    <episode-num system="xmltv_ns">.11.</episode-num>
-    <episode-num system="onscreen">E12</episode-num>
+    <episode-num system="xmltv_ns">6.11.</episode-num>
+    <episode-num system="onscreen">S07E12</episode-num>
   </programme>
   <programme start="20270105141000 +0200" stop="20270105150000 +0200" channel="axn-white">
     <title lang="bg">Спешно отделение</title>
-    <desc lang="bg">Д-р Марк Грийн е опитен лекар, който е разкъсван между професионалните си задължения и личния си живот, който много често страда от липсата на свободно време. Уравновесен и изключително отдаден на работата си, д-р Грийн е винаги готов да се нагърби с проблемите на останалите и е първият човек, към когото всеки се обръща за помощ в “Спешно отделение”. Д-р Питър Бентън е съсредоточен, но наглед лишен от емоции лекар, който има навика да изисква много от колегите си, но още повече от самия себе си. Брилянтен хирург, д-р Бентън е невероятен перфекционист с нулева толерантност към грешките на останалите.</desc>
+    <sub-title lang="bg">Позеленял от завист</sub-title>
+    <desc lang="bg">Благодарение на препоръка от Уивър Джийни получава временно одобрение да стане приемен родител на бебето Карлос. Реджи и Джийни се женят. Луси и Ковач разговарят с млада жена, чийто съпруг според тях е много опасен.</desc>
     <credits>
       <actor role="Kerry Weaver">Laura Innes</actor>
       <actor role="John Carter">Ноа Уайли</actor>
@@ -19636,14 +20101,16 @@
     <icon src="https://tvprograma.eu/poster/speshno-otdelenie"/>
     <url>https://tvprograma.eu/shows/speshno-otdelenie/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.2.</episode-num>
-    <episode-num system="onscreen">E03</episode-num>
+    <episode-num system="xmltv_ns">5.2.</episode-num>
+    <episode-num system="onscreen">S06E03</episode-num>
     <star-rating system="IMDb"><value>7.9/10</value></star-rating>
     <star-rating system="TMDB"><value>7.8/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/4588/6/3</image>
   </programme>
   <programme start="20270105150000 +0200" stop="20270105155000 +0200" channel="axn-white">
     <title lang="bg">Спешно отделение</title>
-    <desc lang="bg">Д-р Марк Грийн е опитен лекар, който е разкъсван между професионалните си задължения и личния си живот, който много често страда от липсата на свободно време. Уравновесен и изключително отдаден на работата си, д-р Грийн е винаги готов да се нагърби с проблемите на останалите и е първият човек, към когото всеки се обръща за помощ в “Спешно отделение”. Д-р Питър Бентън е съсредоточен, но наглед лишен от емоции лекар, който има навика да изисква много от колегите си, но още повече от самия себе си. Брилянтен хирург, д-р Бентън е невероятен перфекционист с нулева толерантност към грешките на останалите.</desc>
+    <sub-title lang="bg">Греховете на бащите</sub-title>
+    <desc lang="bg">Хатауей се сприятелява с Мег, сервитьорка без работа. Бременна в седмия месец, Мег не може да си позволи предродилни грижи. Хатауей я кани в болницата, прави ѝ безплатни изследвания и ѝ помага да се яви на интервю за работа в кафенето.</desc>
     <credits>
       <actor role="Kerry Weaver">Laura Innes</actor>
       <actor role="John Carter">Ноа Уайли</actor>
@@ -19657,14 +20124,16 @@
     <icon src="https://tvprograma.eu/poster/speshno-otdelenie"/>
     <url>https://tvprograma.eu/shows/speshno-otdelenie/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.3.</episode-num>
-    <episode-num system="onscreen">E04</episode-num>
+    <episode-num system="xmltv_ns">5.3.</episode-num>
+    <episode-num system="onscreen">S06E04</episode-num>
     <star-rating system="IMDb"><value>7.9/10</value></star-rating>
     <star-rating system="TMDB"><value>7.8/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/4588/6/4</image>
   </programme>
   <programme start="20270105155000 +0200" stop="20270105164000 +0200" channel="axn-white">
     <title lang="bg">Родина</title>
-    <desc lang="bg">Многопоколенческа сага, поставена в Албърта, Канада - един род се развива във времето, като преминава и през добри, и през трудни времена. Разположена на фона на величествените гледки на скалистите планини на Албърта, семейната драма проследява живота на повелителката на конете Ейми Флеминг - през върховете и спадовете в живота на семейството й в ранчо за развъждане на коне.</desc>
+    <sub-title lang="bg">На свобода</sub-title>
+    <desc lang="bg">Известната развъдчица на коне Лиза Стилман моли Ейми да ѝ помогне с коня ѝ Промис. Лу организира ден на отворените врати в Хартланд, за да привлече клиенти.</desc>
     <credits>
       <actor role="Amy Fleming">Amber Marshall</actor>
       <actor role="Ty Borden">Graham Wardle</actor>
@@ -19680,14 +20149,16 @@
     <icon src="https://tvprograma.eu/poster/rodina"/>
     <url>https://tvprograma.eu/shows/rodina/</url>
     <country lang="bg">Канада</country>
-    <episode-num system="xmltv_ns">.2.</episode-num>
-    <episode-num system="onscreen">E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
     <star-rating system="IMDb"><value>8.4/10</value></star-rating>
     <star-rating system="TMDB"><value>8.3/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/14929/1/3</image>
   </programme>
   <programme start="20270105164000 +0200" stop="20270105172500 +0200" channel="axn-white">
     <title lang="bg">Родина</title>
-    <desc lang="bg">Многопоколенческа сага, поставена в Албърта, Канада - един род се развива във времето, като преминава и през добри, и през трудни времена. Разположена на фона на величествените гледки на скалистите планини на Албърта, семейната драма проследява живота на повелителката на конете Ейми Флеминг - през върховете и спадовете в живота на семейството й в ранчо за развъждане на коне.</desc>
+    <sub-title lang="bg">Поемане на риск</sub-title>
+    <desc lang="bg">Бен Стилман пристига в Хартланд и отношението му към коня му Ред разгневява всички. Ашли примамва Тай в Брайър Ридж с предложение за работа.</desc>
     <credits>
       <actor role="Amy Fleming">Amber Marshall</actor>
       <actor role="Ty Borden">Graham Wardle</actor>
@@ -19703,14 +20174,16 @@
     <icon src="https://tvprograma.eu/poster/rodina"/>
     <url>https://tvprograma.eu/shows/rodina/</url>
     <country lang="bg">Канада</country>
-    <episode-num system="xmltv_ns">.3.</episode-num>
-    <episode-num system="onscreen">E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
     <star-rating system="IMDb"><value>8.4/10</value></star-rating>
     <star-rating system="TMDB"><value>8.3/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/14929/1/4</image>
   </programme>
   <programme start="20270105172500 +0200" stop="20270105181500 +0200" channel="axn-white">
     <title lang="bg">Убийство по сценарий</title>
-    <desc lang="bg">Джесика Флетчър е вдовица, която намира призванието като писателка на криминални романи. След няколко бестселъра нейната популярност нараства и тя е канена за лектор на много места извън малкото градче, в което живее. Странното е , че там където се появи Джесика се извършва убийство. Полицията задържа първия заподозрян, но писателката методично и с лекота стига до истинския престъпник, защото задава въпроси, за които никой друг не си е помислял.</desc>
+    <sub-title lang="bg">Бенедикт Арнолд се е подхлъзнал тук</sub-title>
+    <desc lang="bg">Някой е готов да убие заради старата историческа къща и предполагаемото съкровище, скрито в нея, а Джесика е изпълнител на завещанието на покойния ѝ собственик.</desc>
     <credits>
       <actor role="Jessica Fletcher">Анджела Лансбъри</actor>
       <actor role="Seth Hazlitt">William Windom</actor>
@@ -19726,26 +20199,27 @@
     <icon src="https://tvprograma.eu/poster/ubiystvo-po-stsenariy"/>
     <url>https://tvprograma.eu/shows/ubiystvo-po-stsenariy/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.17.</episode-num>
-    <episode-num system="onscreen">E18</episode-num>
+    <episode-num system="xmltv_ns">3.17.</episode-num>
+    <episode-num system="onscreen">S04E18</episode-num>
     <star-rating system="IMDb"><value>7.3/10</value></star-rating>
     <star-rating system="TMDB"><value>7.5/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/484/4/18</image>
   </programme>
   <programme start="20270105181500 +0200" stop="20270105191000 +0200" channel="axn-white">
     <title lang="bg">Комисар Рекс</title>
     <date>2000</date>
     <url>https://tvprograma.eu/shows/komisar-reks/</url>
     <country lang="bg">Австрия</country>
-    <episode-num system="xmltv_ns">.12.</episode-num>
-    <episode-num system="onscreen">E13</episode-num>
+    <episode-num system="xmltv_ns">6.12.</episode-num>
+    <episode-num system="onscreen">S07E13</episode-num>
   </programme>
   <programme start="20270105191000 +0200" stop="20270105200000 +0200" channel="axn-white">
     <title lang="bg">Комисар Рекс</title>
     <date>2000</date>
     <url>https://tvprograma.eu/shows/komisar-reks/</url>
     <country lang="bg">Австрия</country>
-    <episode-num system="xmltv_ns">.13.</episode-num>
-    <episode-num system="onscreen">E14</episode-num>
+    <episode-num system="xmltv_ns">6.13.</episode-num>
+    <episode-num system="onscreen">S07E14</episode-num>
   </programme>
   <programme start="20270105200000 +0200" stop="20270105214000 +0200" channel="axn-white">
     <title lang="bg">Таен Дядо Коледа</title>
@@ -19779,7 +20253,8 @@
   </programme>
   <programme start="20270105231000 +0200" stop="20270106000000 +0200" channel="axn-white">
     <title lang="bg">Незабравимо</title>
-    <desc lang="bg">Някои моменти се помнят завинаги, а загадъчната бивша детективка Кари Уелс не може да забрави нищо, колкото и да се опитва - тя страда от изключително рядко медицинско състояние, което прави паметта й безупречна. Всяко място, всеки разговор, всеки красив момент и всяка трагедия, случващи се около нея, остават запечатани в съзнанието й до най-малкия детайл. Кари ни повежда на вълнуващо разследване. Паметта й я прави перфектна в разрешаването на криминални мистерии, а случайна среща с бившия й приятел-детектив Ал Бърнс я провокира да се върне към полицейската работа и разследването на убийства.</desc>
+    <sub-title lang="bg">Залагам всичко</sub-title>
+    <desc lang="bg">За Кари става напечено, когато стара любов и разследване на убийство отвеждат екипа за тежки престъпления в Атлантик Сити, Ню Джърси.</desc>
     <credits>
       <actor role="Carrie Wells">Попи Монтгомъри</actor>
       <actor role="Al Burns">Дилън Уолш</actor>
@@ -19795,14 +20270,16 @@
     <icon src="https://tvprograma.eu/poster/nezabravimo"/>
     <url>https://tvprograma.eu/shows/nezabravimo/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.4.</episode-num>
-    <episode-num system="onscreen">E05</episode-num>
+    <episode-num system="xmltv_ns">3.4.</episode-num>
+    <episode-num system="onscreen">S04E05</episode-num>
     <star-rating system="IMDb"><value>6.8/10</value></star-rating>
     <star-rating system="TMDB"><value>7.2/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/39276/4/5</image>
   </programme>
   <programme start="20270106000000 +0200" stop="20270106004500 +0200" channel="axn-white">
     <title lang="bg">Незабравимо</title>
-    <desc lang="bg">Някои моменти се помнят завинаги, а загадъчната бивша детективка Кари Уелс не може да забрави нищо, колкото и да се опитва - тя страда от изключително рядко медицинско състояние, което прави паметта й безупречна. Всяко място, всеки разговор, всеки красив момент и всяка трагедия, случващи се около нея, остават запечатани в съзнанието й до най-малкия детайл. Кари ни повежда на вълнуващо разследване. Паметта й я прави перфектна в разрешаването на криминални мистерии, а случайна среща с бившия й приятел-детектив Ал Бърнс я провокира да се върне към полицейската работа и разследването на убийства.</desc>
+    <sub-title lang="bg">Завръщането на Еди</sub-title>
+    <desc lang="bg">Кари и Ал подозират, че смъртта на оператор по време на обир на квартален магазин може да не е просто случаен акт на насилие.</desc>
     <credits>
       <actor role="Carrie Wells">Попи Монтгомъри</actor>
       <actor role="Al Burns">Дилън Уолш</actor>
@@ -19818,30 +20295,32 @@
     <icon src="https://tvprograma.eu/poster/nezabravimo"/>
     <url>https://tvprograma.eu/shows/nezabravimo/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.5.</episode-num>
-    <episode-num system="onscreen">E06</episode-num>
+    <episode-num system="xmltv_ns">3.5.</episode-num>
+    <episode-num system="onscreen">S04E06</episode-num>
     <star-rating system="IMDb"><value>6.8/10</value></star-rating>
     <star-rating system="TMDB"><value>7.2/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/39276/4/6</image>
   </programme>
   <programme start="20270106004500 +0200" stop="20270106013500 +0200" channel="axn-white">
     <title lang="bg">Комисар Рекс</title>
     <date>2000</date>
     <url>https://tvprograma.eu/shows/komisar-reks/</url>
     <country lang="bg">Австрия</country>
-    <episode-num system="xmltv_ns">.12.</episode-num>
-    <episode-num system="onscreen">E13</episode-num>
+    <episode-num system="xmltv_ns">6.12.</episode-num>
+    <episode-num system="onscreen">S07E13</episode-num>
   </programme>
   <programme start="20270106013500 +0200" stop="20270106022000 +0200" channel="axn-white">
     <title lang="bg">Комисар Рекс</title>
     <date>2000</date>
     <url>https://tvprograma.eu/shows/komisar-reks/</url>
     <country lang="bg">Австрия</country>
-    <episode-num system="xmltv_ns">.13.</episode-num>
-    <episode-num system="onscreen">E14</episode-num>
+    <episode-num system="xmltv_ns">6.13.</episode-num>
+    <episode-num system="onscreen">S07E14</episode-num>
   </programme>
   <programme start="20270106022000 +0200" stop="20270106031000 +0200" channel="axn-white">
     <title lang="bg">Убийство по сценарий</title>
-    <desc lang="bg">Джесика Флетчър е вдовица, която намира призванието като писателка на криминални романи. След няколко бестселъра нейната популярност нараства и тя е канена за лектор на много места извън малкото градче, в което живее. Странното е , че там където се появи Джесика се извършва убийство. Полицията задържа първия заподозрян, но писателката методично и с лекота стига до истинския престъпник, защото задава въпроси, за които никой друг не си е помислял.</desc>
+    <sub-title lang="bg">Бенедикт Арнолд се е подхлъзнал тук</sub-title>
+    <desc lang="bg">Някой е готов да убие заради старата историческа къща и предполагаемото съкровище, скрито в нея, а Джесика е изпълнител на завещанието на покойния ѝ собственик.</desc>
     <credits>
       <actor role="Jessica Fletcher">Анджела Лансбъри</actor>
       <actor role="Seth Hazlitt">William Windom</actor>
@@ -19857,14 +20336,16 @@
     <icon src="https://tvprograma.eu/poster/ubiystvo-po-stsenariy"/>
     <url>https://tvprograma.eu/shows/ubiystvo-po-stsenariy/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.17.</episode-num>
-    <episode-num system="onscreen">E18</episode-num>
+    <episode-num system="xmltv_ns">3.17.</episode-num>
+    <episode-num system="onscreen">S04E18</episode-num>
     <star-rating system="IMDb"><value>7.3/10</value></star-rating>
     <star-rating system="TMDB"><value>7.5/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/484/4/18</image>
   </programme>
   <programme start="20270106031000 +0200" stop="20270106035000 +0200" channel="axn-white">
     <title lang="bg">Спешно отделение</title>
-    <desc lang="bg">Д-р Марк Грийн е опитен лекар, който е разкъсван между професионалните си задължения и личния си живот, който много често страда от липсата на свободно време. Уравновесен и изключително отдаден на работата си, д-р Грийн е винаги готов да се нагърби с проблемите на останалите и е първият човек, към когото всеки се обръща за помощ в “Спешно отделение”. Д-р Питър Бентън е съсредоточен, но наглед лишен от емоции лекар, който има навика да изисква много от колегите си, но още повече от самия себе си. Брилянтен хирург, д-р Бентън е невероятен перфекционист с нулева толерантност към грешките на останалите.</desc>
+    <sub-title lang="bg">Позеленял от завист</sub-title>
+    <desc lang="bg">Благодарение на препоръка от Уивър Джийни получава временно одобрение да стане приемен родител на бебето Карлос. Реджи и Джийни се женят. Луси и Ковач разговарят с млада жена, чийто съпруг според тях е много опасен.</desc>
     <credits>
       <actor role="Kerry Weaver">Laura Innes</actor>
       <actor role="John Carter">Ноа Уайли</actor>
@@ -19878,14 +20359,16 @@
     <icon src="https://tvprograma.eu/poster/speshno-otdelenie"/>
     <url>https://tvprograma.eu/shows/speshno-otdelenie/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.2.</episode-num>
-    <episode-num system="onscreen">E03</episode-num>
+    <episode-num system="xmltv_ns">5.2.</episode-num>
+    <episode-num system="onscreen">S06E03</episode-num>
     <star-rating system="IMDb"><value>7.9/10</value></star-rating>
     <star-rating system="TMDB"><value>7.8/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/4588/6/3</image>
   </programme>
   <programme start="20270106035000 +0200" stop="20270106043500 +0200" channel="axn-white">
     <title lang="bg">Спешно отделение</title>
-    <desc lang="bg">Д-р Марк Грийн е опитен лекар, който е разкъсван между професионалните си задължения и личния си живот, който много често страда от липсата на свободно време. Уравновесен и изключително отдаден на работата си, д-р Грийн е винаги готов да се нагърби с проблемите на останалите и е първият човек, към когото всеки се обръща за помощ в “Спешно отделение”. Д-р Питър Бентън е съсредоточен, но наглед лишен от емоции лекар, който има навика да изисква много от колегите си, но още повече от самия себе си. Брилянтен хирург, д-р Бентън е невероятен перфекционист с нулева толерантност към грешките на останалите.</desc>
+    <sub-title lang="bg">Греховете на бащите</sub-title>
+    <desc lang="bg">Хатауей се сприятелява с Мег, сервитьорка без работа. Бременна в седмия месец, Мег не може да си позволи предродилни грижи. Хатауей я кани в болницата, прави ѝ безплатни изследвания и ѝ помага да се яви на интервю за работа в кафенето.</desc>
     <credits>
       <actor role="Kerry Weaver">Laura Innes</actor>
       <actor role="John Carter">Ноа Уайли</actor>
@@ -19899,14 +20382,16 @@
     <icon src="https://tvprograma.eu/poster/speshno-otdelenie"/>
     <url>https://tvprograma.eu/shows/speshno-otdelenie/</url>
     <country lang="bg">САЩ</country>
-    <episode-num system="xmltv_ns">.3.</episode-num>
-    <episode-num system="onscreen">E04</episode-num>
+    <episode-num system="xmltv_ns">5.3.</episode-num>
+    <episode-num system="onscreen">S06E04</episode-num>
     <star-rating system="IMDb"><value>7.9/10</value></star-rating>
     <star-rating system="TMDB"><value>7.8/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/4588/6/4</image>
   </programme>
   <programme start="20270106043500 +0200" stop="20270106053000 +0200" channel="axn-white">
     <title lang="bg">Родина</title>
-    <desc lang="bg">Многопоколенческа сага, поставена в Албърта, Канада - един род се развива във времето, като преминава и през добри, и през трудни времена. Разположена на фона на величествените гледки на скалистите планини на Албърта, семейната драма проследява живота на повелителката на конете Ейми Флеминг - през върховете и спадовете в живота на семейството й в ранчо за развъждане на коне.</desc>
+    <sub-title lang="bg">На свобода</sub-title>
+    <desc lang="bg">Известната развъдчица на коне Лиза Стилман моли Ейми да ѝ помогне с коня ѝ Промис. Лу организира ден на отворените врати в Хартланд, за да привлече клиенти.</desc>
     <credits>
       <actor role="Amy Fleming">Amber Marshall</actor>
       <actor role="Ty Borden">Graham Wardle</actor>
@@ -19922,10 +20407,11 @@
     <icon src="https://tvprograma.eu/poster/rodina"/>
     <url>https://tvprograma.eu/shows/rodina/</url>
     <country lang="bg">Канада</country>
-    <episode-num system="xmltv_ns">.2.</episode-num>
-    <episode-num system="onscreen">E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
     <star-rating system="IMDb"><value>8.4/10</value></star-rating>
     <star-rating system="TMDB"><value>8.3/10</value></star-rating>
+    <image type="still">https://tvprograma.eu/still/14929/1/3</image>
   </programme>
   <programme start="20270106053000 +0200" stop="20270106063000 +0200" channel="axn-white">
     <title lang="bg">Телешоп</title>
@@ -56706,7 +57192,870 @@
     <star-rating system="IMDb"><value>8.5/10</value></star-rating>
     <star-rating system="TMDB"><value>8.6/10</value></star-rating>
   </programme>
-  <programme start="20270102184000 +0200" channel="cartoon-network">
+  <programme start="20270102184000 +0200" stop="20270102185500 +0200" channel="cartoon-network">
+    <title lang="bg">Великолепният чуден свят на Гъмбол</title>
+    <desc lang="bg">Най-щурият град отново е в действие. Добре дошли обратно в Елмор – мястото, където законите на реалността са просто шега, а семейният живот е всичко друго, но не и обикновен. С още по-диви истории, неочаквани обрати и сюрреалистичен хумор – сериалът е толкова невероятен, че на създателите му дори им се налага да го прекръстят.</desc>
+    <credits>
+      <actor role="Gumball Watterson (voice)">Alkaio Thiele</actor>
+      <actor role="Darwin Watterson (voice)">Hero Hunter</actor>
+      <actor role="Anais Watterson (voice)">Kinza Khan</actor>
+      <actor role="Nicole Watterson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson (voice)">Дан Ръсел</actor>
+      <actor role="Frankie Watterson (voice)">Rich Fulcher</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="bg">Филм</category>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Комедия</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <icon src="https://tvprograma.eu/poster/velikolepniyat-chuden-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/velikolepniyat-chuden-svyat-na-gambol/</url>
+    <country lang="bg">Великобритания</country>
+    <star-rating system="IMDb"><value>8.5/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.6/10</value></star-rating>
+  </programme>
+  <programme start="20270102185500 +0200" stop="20270102191000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270102191000 +0200" stop="20270102192500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270102192500 +0200" stop="20270102193500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270102193500 +0200" stop="20270103001000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103001000 +0200" stop="20270103002000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103002000 +0200" stop="20270103003000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103003000 +0200" stop="20270103004000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103004000 +0200" stop="20270103005500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103005500 +0200" stop="20270103010500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103010500 +0200" stop="20270103011500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103011500 +0200" stop="20270103013000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103013000 +0200" stop="20270103014000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103014000 +0200" stop="20270103015500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103015500 +0200" stop="20270103020500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103020500 +0200" stop="20270103021500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103021500 +0200" stop="20270103022500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103022500 +0200" stop="20270103023500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103023500 +0200" stop="20270103024500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103024500 +0200" stop="20270103025500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103025500 +0200" stop="20270103030500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103030500 +0200" stop="20270103032000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103032000 +0200" stop="20270103033000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103033000 +0200" stop="20270103034000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103034000 +0200" stop="20270103035000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103035000 +0200" stop="20270103040000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103040000 +0200" stop="20270103041000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103041000 +0200" stop="20270103042000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103042000 +0200" stop="20270103043500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103043500 +0200" stop="20270103044500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103044500 +0200" stop="20270103045500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103045500 +0200" stop="20270103050500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103050500 +0200" stop="20270103051500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103051500 +0200" stop="20270103052500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103052500 +0200" stop="20270103053500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103053500 +0200" stop="20270103054500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103054500 +0200" stop="20270103060000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103060000 +0200" stop="20270103061000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103061000 +0200" stop="20270103062500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103062500 +0200" stop="20270103063500 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103063500 +0200" stop="20270103065000 +0200" channel="cartoon-network">
+    <title lang="bg">Невероятният свят на Гъмбол</title>
+    <desc lang="bg">Проследяват се приключенията на 12-годишния Гъмбол и неговото семейство в странния и прекрасен град Елмор. Компания на главния герой правят неговите закачливи приятели от училище – тиранозавър, фъстъче и банан.</desc>
+    <credits>
+      <actor role="Anais Watterson (voice)">Kyla Kowalewski</actor>
+      <actor role="Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice)">Teresa Gallagher</actor>
+      <actor role="Richard Watterson / Patrick Fitzgerald (voice)">Дан Ръсел</actor>
+      <actor role="Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice)">Kerry Shale</actor>
+      <actor role="Gumball Watterson (voice)">Джейкъб Хопкинс</actor>
+      <actor role="Darwin Watterson (voice)">Terrell Ransom Jr.</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="bg">Анимация</category>
+    <category lang="bg">Семеен</category>
+    <category lang="bg">Научна-фантастика и фентъзи</category>
+    <category lang="bg">Комедия</category>
+    <icon src="https://tvprograma.eu/poster/neveroyatniyat-svyat-na-gambol"/>
+    <url>https://tvprograma.eu/shows/neveroyatniyat-svyat-na-gambol/</url>
+    <star-rating system="IMDb"><value>8.4/10</value></star-rating>
+    <star-rating system="TMDB"><value>8.5/10</value></star-rating>
+  </programme>
+  <programme start="20270103065000 +0200" channel="cartoon-network">
     <title lang="bg">Великолепният чуден свят на Гъмбол</title>
     <desc lang="bg">Най-щурият град отново е в действие. Добре дошли обратно в Елмор – мястото, където законите на реалността са просто шега, а семейният живот е всичко друго, но не и обикновен. С още по-диви истории, неочаквани обрати и сюрреалистичен хумор – сериалът е толкова невероятен, че на създателите му дори им се налага да го прекръстят.</desc>
     <credits>
@@ -87312,6 +88661,8 @@
     <icon src="https://tvprograma.eu/poster/zavinagi"/>
     <url>https://tvprograma.eu/shows/zavinagi/</url>
     <country lang="bg">Турция</country>
+    <episode-num system="xmltv_ns">0..</episode-num>
+    <episode-num system="onscreen">S01</episode-num>
     <star-rating system="IMDb"><value>7.1/10</value></star-rating>
     <star-rating system="TMDB"><value>7.5/10</value></star-rating>
   </programme>
@@ -87515,6 +88866,8 @@
     <icon src="https://tvprograma.eu/poster/zavinagi"/>
     <url>https://tvprograma.eu/shows/zavinagi/</url>
     <country lang="bg">Турция</country>
+    <episode-num system="xmltv_ns">0..</episode-num>
+    <episode-num system="onscreen">S01</episode-num>
     <previously-shown/>
     <star-rating system="IMDb"><value>7.1/10</value></star-rating>
     <star-rating system="TMDB"><value>7.5/10</value></star-rating>
@@ -87722,6 +89075,8 @@
     <icon src="https://tvprograma.eu/poster/zavinagi"/>
     <url>https://tvprograma.eu/shows/zavinagi/</url>
     <country lang="bg">Турция</country>
+    <episode-num system="xmltv_ns">0..</episode-num>
+    <episode-num system="onscreen">S01</episode-num>
     <star-rating system="IMDb"><value>7.1/10</value></star-rating>
     <star-rating system="TMDB"><value>7.5/10</value></star-rating>
   </programme>
@@ -87925,6 +89280,8 @@
     <icon src="https://tvprograma.eu/poster/zavinagi"/>
     <url>https://tvprograma.eu/shows/zavinagi/</url>
     <country lang="bg">Турция</country>
+    <episode-num system="xmltv_ns">0..</episode-num>
+    <episode-num system="onscreen">S01</episode-num>
     <previously-shown/>
     <star-rating system="IMDb"><value>7.1/10</value></star-rating>
     <star-rating system="TMDB"><value>7.5/10</value></star-rating>
@@ -88251,8 +89608,9 @@
   </programme>
   <programme start="20270103140000 +0200" stop="20270103160000 +0200" channel="diema-family">
     <title lang="bg">Розамунде Пилхер: Щипка късмет</title>
-    <desc lang="bg">Коминочистачката Клеър Ридли се смята за талисман за...</desc>
+    <desc lang="bg">Коминочистачката Клеър Ридли се смята за...</desc>
     <date>2026</date>
+    <category lang="bg">Романтика</category>
     <url>https://tvprograma.eu/shows/rozamunde-pilher-shtipka-kasmet/</url>
     <premiere/>
   </programme>
@@ -88314,8 +89672,9 @@
   </programme>
   <programme start="20270103220000 +0200" stop="20270104000000 +0200" channel="diema-family">
     <title lang="bg">Розамунде Пилхер: Щипка късмет</title>
-    <desc lang="bg">Коминочистачката Клеър Ридли се смята за талисман за...</desc>
+    <desc lang="bg">Коминочистачката Клеър Ридли се смята за...</desc>
     <date>2026</date>
+    <category lang="bg">Романтика</category>
     <url>https://tvprograma.eu/shows/rozamunde-pilher-shtipka-kasmet/</url>
     <previously-shown/>
   </programme>
@@ -151159,12 +152518,140 @@
     <url>https://tvprograma.eu/shows/lisa-batiashvili-mnchner-philharmoniker-lahav-shani-beethoven-rachmaninov/</url>
     <country lang="bg">Германия</country>
   </programme>
-  <programme start="20270103011500 +0200" channel="mezzo">
+  <programme start="20270103011500 +0200" stop="20270103024500 +0200" channel="mezzo">
     <title lang="bg">Berliner Philharmoniker, Franois-Xavier Roth: Stravinsky, Bach</title>
     <desc lang="bg">Stravinsky and Bach meet in a...</desc>
     <date>2022</date>
     <category lang="bg">Класическа музика</category>
     <url>https://tvprograma.eu/shows/berliner-philharmoniker-franois-xavier-roth-stravinsky-bach/</url>
+    <country lang="bg">Германия</country>
+  </programme>
+  <programme start="20270103024500 +0200" stop="20270103030000 +0200" channel="mezzo">
+    <title lang="bg">InterMezzo</title>
+    <desc lang="bg">Musical interludes: a chance to see some of the...</desc>
+    <date>2027</date>
+    <category lang="bg">Новини</category>
+    <url>https://tvprograma.eu/shows/intermezzo/</url>
+    <country lang="bg">Франция</country>
+  </programme>
+  <programme start="20270103030000 +0200" stop="20270103050200 +0200" channel="mezzo">
+    <title lang="bg">Bizet : The Pearl Fishers - Vienna Staatsoper</title>
+    <desc lang="bg">Les pcheurs de perles (The Pearl Fishers) Opera in...</desc>
+    <date>2026</date>
+    <category lang="bg">Опера</category>
+    <url>https://tvprograma.eu/shows/bizet-the-pearl-fishers-vienna-staatsoper/</url>
+    <country lang="bg">Австрия</country>
+  </programme>
+  <programme start="20270103050200 +0200" stop="20270103062400 +0200" channel="mezzo">
+    <title lang="bg">Wiener Philharmoniker, Riccardo Muti: Beethoven 9</title>
+    <desc lang="bg">Wiener Philharmoniker, Riccardo Muti...</desc>
+    <date>2024</date>
+    <category lang="bg">Класическа музика</category>
+    <url>https://tvprograma.eu/shows/wiener-philharmoniker-riccardo-muti-beethoven-9/</url>
+    <country lang="bg">Австрия</country>
+  </programme>
+  <programme start="20270103062400 +0200" stop="20270103070000 +0200" channel="mezzo">
+    <title lang="bg">InterMezzo</title>
+    <desc lang="bg">Musical interludes: a chance to see some of the...</desc>
+    <date>2027</date>
+    <category lang="bg">Новини</category>
+    <url>https://tvprograma.eu/shows/intermezzo/</url>
+    <country lang="bg">Франция</country>
+  </programme>
+  <programme start="20270103070000 +0200" stop="20270103083700 +0200" channel="mezzo">
+    <title lang="bg">Avishai Cohen Quintet</title>
+    <sub-title lang="bg">Jazz in Marciac - Джаз</sub-title>
+    <desc lang="bg">Avishai Cohen Quintet Avishai Cohen (double bass,...</desc>
+    <date>2024</date>
+    <url>https://tvprograma.eu/shows/avishai-cohen-quintet/</url>
+    <country lang="bg">Франция</country>
+  </programme>
+  <programme start="20270103083700 +0200" stop="20270103100900 +0200" channel="mezzo">
+    <title lang="bg">James Carter Trane: A Centennial Supreme - Jazz in Marciac</title>
+    <sub-title lang="bg">Джаз</sub-title>
+    <desc lang="bg">James Carter Trane : A Centennial Supreme James...</desc>
+    <date>2026</date>
+    <url>https://tvprograma.eu/shows/james-carter-trane-a-centennial-supreme-jazz-in-marciac/</url>
+    <country lang="bg">Франция</country>
+  </programme>
+  <programme start="20270103100900 +0200" stop="20270103103000 +0200" channel="mezzo">
+    <title lang="bg">InterMezzo</title>
+    <desc lang="bg">Musical interludes: a chance to see some of the...</desc>
+    <date>2027</date>
+    <category lang="bg">Новини</category>
+    <url>https://tvprograma.eu/shows/intermezzo/</url>
+    <country lang="bg">Франция</country>
+  </programme>
+  <programme start="20270103103000 +0200" stop="20270103131100 +0200" channel="mezzo">
+    <title lang="bg">Wagner: Das Rheingold - Opernhaus Zurich</title>
+    <desc lang="bg">Das Rheingold Prologue in 1 act of Der Ring des...</desc>
+    <date>2024</date>
+    <category lang="bg">Опера</category>
+    <url>https://tvprograma.eu/shows/wagner-das-rheingold-opernhaus-zurich/</url>
+    <country lang="bg">Швейцария</country>
+  </programme>
+  <programme start="20270103131100 +0200" stop="20270103140000 +0200" channel="mezzo">
+    <title lang="bg">InterMezzo</title>
+    <desc lang="bg">Musical interludes: a chance to see some of the...</desc>
+    <date>2027</date>
+    <category lang="bg">Новини</category>
+    <url>https://tvprograma.eu/shows/intermezzo/</url>
+    <country lang="bg">Франция</country>
+  </programme>
+  <programme start="20270103140000 +0200" stop="20270103153000 +0200" channel="mezzo">
+    <title lang="bg">Pygmalion, Raphal Pichon: Haendel, Bach, Scarlatti</title>
+    <desc lang="bg">Pygmalion, Raphal Pichon (conductor)...</desc>
+    <date>2026</date>
+    <category lang="bg">Класическа музика</category>
+    <url>https://tvprograma.eu/shows/pygmalion-raphal-pichon-haendel-bach-scarlatti/</url>
+    <country lang="bg">Германия</country>
+  </programme>
+  <programme start="20270103153000 +0200" stop="20270103164900 +0200" channel="mezzo">
+    <title lang="bg">Bach: Missae breves - Ensemble Pygmalion, Raphal Pichon</title>
+    <desc lang="bg">Pygmalion, Raphal Pichon (Conductor)...</desc>
+    <date>2024</date>
+    <category lang="bg">Класическа музика</category>
+    <url>https://tvprograma.eu/shows/bach-missae-breves-ensemble-pygmalion-raphal-pichon/</url>
+    <country lang="bg">Франция</country>
+  </programme>
+  <programme start="20270103164900 +0200" stop="20270103180000 +0200" channel="mezzo">
+    <title lang="bg">Danish National Symphony Orchestra, Fabio Luisi: Orff, Carmina Burana</title>
+    <desc lang="bg">Danish National Symphony Orchestra, Fabio...</desc>
+    <date>2018</date>
+    <category lang="bg">Класическа музика</category>
+    <url>https://tvprograma.eu/shows/danish-national-symphony-orchestra-fabio-luisi-orff-carmina-burana/</url>
+    <country lang="bg">Дания</country>
+  </programme>
+  <programme start="20270103180000 +0200" stop="20270103203800 +0200" channel="mezzo">
+    <title lang="bg">Anna Karenina by John Neumeier</title>
+    <sub-title lang="bg">Hamburg Ballet</sub-title>
+    <desc lang="bg">Anna Karnine John Neumeier's ballet, inspired by...</desc>
+    <date>2022</date>
+    <category lang="bg">Балет</category>
+    <url>https://tvprograma.eu/shows/anna-karenina-by-john-neumeier/</url>
+    <country lang="bg">Германия</country>
+  </programme>
+  <programme start="20270103203800 +0200" stop="20270103220000 +0200" channel="mezzo">
+    <title lang="bg">Alexandre Kantorow, Daniel Lozakovich, Gautier Capuon: Mendelssohn, Brahms</title>
+    <desc lang="bg">Kantorow, Lozakovich and Capuon perform...</desc>
+    <date>2025</date>
+    <category lang="bg">Класическа музика</category>
+    <url>https://tvprograma.eu/shows/alexandre-kantorow-daniel-lozakovich-gautier-capuon-mendelssohn-brahms/</url>
+    <country lang="bg">Франция</country>
+  </programme>
+  <programme start="20270103220000 +0200" stop="20270104010000 +0200" channel="mezzo">
+    <title lang="bg">Berlioz: La Damnation de Faust - Pene Pati, Aude Extremo</title>
+    <sub-title lang="bg">Monte-Carlo - Класическа музика, Монако</sub-title>
+    <desc lang="bg">La Damnation de Faust Lgende dramatique...</desc>
+    <date>2022</date>
+    <url>https://tvprograma.eu/shows/berlioz-la-damnation-de-faust-pene-pati-aude-extremo/</url>
+  </programme>
+  <programme start="20270104010000 +0200" channel="mezzo">
+    <title lang="bg">Berliner Philharmoniker, Jakub Hr? a, Seong-Jin Cho: Jan? ek, Beethoven, Bartk</title>
+    <desc lang="bg">Berliner Philharmoniker, Jakub Hr? a...</desc>
+    <date>2025</date>
+    <category lang="bg">Класическа музика</category>
+    <url>https://tvprograma.eu/shows/berliner-philharmoniker-jakub-hr-a-seong-jin-cho-jan-ek-beethoven-bartk/</url>
     <country lang="bg">Германия</country>
   </programme>
   <programme start="20261230003500 +0200" stop="20261230024500 +0200" channel="moviestar">
